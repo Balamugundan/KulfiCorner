@@ -105,7 +105,7 @@
                 <div class="hero-buttons">
 
                     <a href="#our-kulfis" class="hero-btn primary-btn">
-                        EXPLORE KULFIS
+                        EXPLORE PRODUCTS
                     </a>
 
                     <a href="#our-story" class="hero-btn secondary-btn">
@@ -158,7 +158,7 @@
                 </p>
 
                 <h2>
-                    Our Kulfis
+                    Our Products
                 </h2>
 
                 <p class="kulfis-intro">
@@ -175,12 +175,12 @@
                 <!-- FORMAT 1: STICK KULFI -->
                 <div class="format-card" data-target-tab="stick">
                     <div class="format-card-icon-wrap">
-                        <span class="format-icon">🍦</span>
-                        <span class="format-count-badge">19 Flavours</span>
+                        <span class="format-icon"><img src="stick.png" alt="Stick Kulfi"></span>
+                        <span class="format-count-badge">20 Flavours</span>
                     </div>
                     <h3>Stick Kulfi</h3>
-                    <p>The iconic handheld delicacy on wooden sticks, crafted in 19 authentic royal flavours.</p>
-                    <button type="button" class="format-select-btn active-btn" onclick="switchKulfiTab('stick')">
+                    <p>The iconic handheld delicacy on wooden sticks, crafted in 20 authentic royal flavours.</p>
+                    <button type="button" class="format-select-btn active-btn" onclick="switchKulfiTab('stick', true)">
                         VIEW STICK KULFIS →
                     </button>
                 </div>
@@ -188,12 +188,12 @@
                 <!-- FORMAT 2: POT KULFI -->
                 <div class="format-card" data-target-tab="pot">
                     <div class="format-card-icon-wrap">
-                        <span class="format-icon">🏺</span>
+                        <span class="format-icon"><img src="pot.png" alt="Pot Kulfi"></span>
                         <span class="format-count-badge">Earthen Matka</span>
                     </div>
                     <h3>Pot Kulfi</h3>
                     <p>Slow-cooked rich kulfi served in rustic clay pots that infuse natural earthy aroma.</p>
-                    <button type="button" class="format-select-btn" onclick="switchKulfiTab('pot')">
+                    <button type="button" class="format-select-btn" onclick="switchKulfiTab('pot', true)">
                         VIEW POT KULFIS →
                     </button>
                 </div>
@@ -201,12 +201,12 @@
                 <!-- FORMAT 3: SLICE KULFI -->
                 <div class="format-card" data-target-tab="slice">
                     <div class="format-card-icon-wrap">
-                        <span class="format-icon">🍰</span>
+                        <span class="format-icon"><img src="slice.png" alt="Slice Kulfi"></span>
                         <span class="format-count-badge">Classic Roll</span>
                     </div>
                     <h3>Slice Kulfi</h3>
                     <p>Traditional cylindrical kulfi logs cut into rich, creamy round slices garnished with nuts.</p>
-                    <button type="button" class="format-select-btn" onclick="switchKulfiTab('slice')">
+                    <button type="button" class="format-select-btn" onclick="switchKulfiTab('slice', true)">
                         VIEW SLICE KULFIS →
                     </button>
                 </div>
@@ -214,12 +214,12 @@
                 <!-- FORMAT 4: TUB KULFI -->
                 <div class="format-card" data-target-tab="tub">
                     <div class="format-card-icon-wrap">
-                        <span class="format-icon">🍨</span>
+                        <span class="format-icon"><img src="tub.png" alt="Tub Kulfi"></span>
                         <span class="format-count-badge">Family Pack</span>
                     </div>
                     <h3>Tub Kulfi</h3>
                     <p>Generous party and family tubs perfect for celebrations, gatherings, and home dining.</p>
-                    <button type="button" class="format-select-btn" onclick="switchKulfiTab('tub')">
+                    <button type="button" class="format-select-btn" onclick="switchKulfiTab('tub', true)">
                         VIEW TUB KULFIS →
                     </button>
                 </div>
@@ -231,16 +231,16 @@
             <div class="category-tabs-container reveal">
                 <div class="category-tabs" id="kulfiTabs" role="tablist">
                     <button class="tab-btn active" data-format="stick" onclick="switchKulfiTab('stick')">
-                        🍦 STICK KULFI <span class="tab-count">(19)</span>
+                        <img src="stick.png" alt="Stick Kulfi" class="tab-inline-icon"> STICK KULFI <span class="tab-count">(20)</span>
                     </button>
                     <button class="tab-btn" data-format="pot" onclick="switchKulfiTab('pot')">
-                        🏺 POT KULFI
+                        <img src="pot.png" alt="Pot Kulfi" class="tab-inline-icon"> POT KULFI
                     </button>
                     <button class="tab-btn" data-format="slice" onclick="switchKulfiTab('slice')">
-                        🍰 SLICE KULFI
+                        <img src="slice.png" alt="Slice Kulfi" class="tab-inline-icon"> SLICE KULFI
                     </button>
                     <button class="tab-btn" data-format="tub" onclick="switchKulfiTab('tub')">
-                        🍨 TUB KULFI
+                        <img src="tub.png" alt="Tub Kulfi" class="tab-inline-icon"> TUB KULFI
                     </button>
                 </div>
             </div>
@@ -254,7 +254,7 @@
 
                 <div class="top-selling-title reveal">
                     <span></span>
-                    <h3>Stick Kulfi Collection (19 Flavours)</h3>
+                    <h3>Stick Kulfi Collection (20 Flavours)</h3>
                     <span></span>
                 </div>
 
@@ -263,12 +263,12 @@
                     <!-- 01 DRY FRUITS & NUTS -->
                     <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="Pista padam.png" alt="Dry Fruits & Nuts Kulfi">
+                            <img src="Dry Fruits & Nuts.png" alt="Dry Fruits & Nuts Kulfi">
                             <span class="kulfi-tag">ROYAL CRUNCH</span>
                         </div>
                         <div class="kulfi-details">
                             <span class="kulfi-no">01</span>
-                            <h3>Dry Fruits & Nuts – Large</h3>
+                            <h3>Dry Fruits & Nuts</h3>
                             <p>Rich creamy kulfi loaded with roasted cashews, almonds and pistachios.</p>
                             <div class="kulfi-footer">
                                 <span class="kulfi-badge-format">Stick Kulfi</span>
@@ -282,12 +282,12 @@
                     <!-- 02 PAAN MASALA -->
                     <div class="kulfi-card reveal reveal-delay-2">
                         <div class="kulfi-photo">
-                            <img src="Hero section.png" alt="Paan Masala Kulfi">
+                            <img src="paan-masala-kulfi-50kb.png" alt="Paan Masala Kulfi">
                             <span class="kulfi-tag">HERBAL REFRESH</span>
                         </div>
                         <div class="kulfi-details">
                             <span class="kulfi-no">02</span>
-                            <h3>Paan Masala – Large</h3>
+                            <h3>Paan Masala</h3>
                             <p>Authentic refreshing cooling flavours of betel leaves and fragrant gulkand.</p>
                             <div class="kulfi-footer">
                                 <span class="kulfi-badge-format">Stick Kulfi</span>
@@ -301,7 +301,7 @@
                     <!-- 03 BUTTERSCOTCH -->
                     <div class="kulfi-card reveal reveal-delay-3">
                         <div class="kulfi-photo">
-                            <img src="Kesar.png" alt="Butterscotch Kulfi">
+                            <img src="01-butterscotch-kulfi.png" alt="Butterscotch Kulfi">
                             <span class="kulfi-tag">SWEET CRUNCH</span>
                         </div>
                         <div class="kulfi-details">
@@ -320,12 +320,12 @@
                     <!-- 04 ELAICHI SPECIAL -->
                     <div class="kulfi-card reveal reveal-delay-4">
                         <div class="kulfi-photo">
-                            <img src="Malai.png" alt="Elaichi Special Kulfi">
+                            <img src="02-elaichi-special.png" alt="Elaichi Special Kulfi">
                             <span class="kulfi-tag">HERITAGE CLASSIC</span>
                         </div>
                         <div class="kulfi-details">
                             <span class="kulfi-no">04</span>
-                            <h3>Elaichi Special – Large</h3>
+                            <h3>Elaichi Special</h3>
                             <p>Infused with aromatic, hand-crushed green cardamom and simmered cream.</p>
                             <div class="kulfi-footer">
                                 <span class="kulfi-badge-format">Stick Kulfi</span>
@@ -339,12 +339,12 @@
                     <!-- 05 ALPHONSO MANGO MALAI -->
                     <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="Kesar.png" alt="Alphonso Mango Malai Kulfi">
+                            <img src="03-alphonso-mango-malai.png" alt="Alphonso Mango Malai Kulfi">
                             <span class="kulfi-tag">SEASONAL FAVORITE</span>
                         </div>
                         <div class="kulfi-details">
                             <span class="kulfi-no">05</span>
-                            <h3>Alphonso Mango Malai – Large</h3>
+                            <h3>Alphonso Mango Malai</h3>
                             <p>Ripe Ratnagiri Alphonso mango pulp blended with thick simmered malai.</p>
                             <div class="kulfi-footer">
                                 <span class="kulfi-badge-format">Stick Kulfi</span>
@@ -358,12 +358,12 @@
                     <!-- 06 LITCHI -->
                     <div class="kulfi-card reveal reveal-delay-2">
                         <div class="kulfi-photo">
-                            <img src="Malai.png" alt="Litchi Kulfi">
+                            <img src="04-litchi-kulfi.png" alt="Litchi Kulfi">
                             <span class="kulfi-tag">GOURMET TWIST</span>
                         </div>
                         <div class="kulfi-details">
                             <span class="kulfi-no">06</span>
-                            <h3>Litchi Kulfi – Large</h3>
+                            <h3>Litchi Kulfi</h3>
                             <p>Delicate litchi sweetness and velvety smooth kulfi texture.</p>
                             <div class="kulfi-footer">
                                 <span class="kulfi-badge-format">Stick Kulfi</span>
@@ -377,12 +377,12 @@
                     <!-- 07 CARAMEL COFFEE -->
                     <div class="kulfi-card reveal reveal-delay-3">
                         <div class="kulfi-photo">
-                            <img src="Pista padam.png" alt="Caramel Coffee Kulfi">
+                            <img src="05-caramel-coffee.png" alt="Caramel Coffee Kulfi">
                             <span class="kulfi-tag">MODERN BLEND</span>
                         </div>
                         <div class="kulfi-details">
                             <span class="kulfi-no">07</span>
-                            <h3>Caramel Coffee – Large</h3>
+                            <h3>Caramel Coffee</h3>
                             <p>Bold roasted South Indian coffee with sweet golden caramel ribbons.</p>
                             <div class="kulfi-footer">
                                 <span class="kulfi-badge-format">Stick Kulfi</span>
@@ -396,12 +396,12 @@
                     <!-- 08 STRAWBERRY -->
                     <div class="kulfi-card reveal reveal-delay-4">
                         <div class="kulfi-photo">
-                            <img src="Hero section.png" alt="Strawberry Kulfi">
+                            <img src="06-strawberry-kulfi.png" alt="Strawberry Kulfi">
                             <span class="kulfi-tag">FRUITY DELIGHT</span>
                         </div>
                         <div class="kulfi-details">
                             <span class="kulfi-no">08</span>
-                            <h3>Strawberry Kulfi – Large</h3>
+                            <h3>Strawberry Kulfi</h3>
                             <p>Fragrant strawberry fruit essence blended harmoniously with thick kulfi.</p>
                             <div class="kulfi-footer">
                                 <span class="kulfi-badge-format">Stick Kulfi</span>
@@ -415,12 +415,12 @@
                     <!-- 09 TENDER COCONUT -->
                     <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="Malai.png" alt="Tender Coconut Kulfi">
+                            <img src="07-tender-coconut.png" alt="Tender Coconut Kulfi">
                             <span class="kulfi-tag">COASTAL SPECIAL</span>
                         </div>
                         <div class="kulfi-details">
                             <span class="kulfi-no">09</span>
-                            <h3>Tender Coconut – Large</h3>
+                            <h3>Tender Coconut</h3>
                             <p>Fresh tender coconut malai bits giving a refreshing tropical bite.</p>
                             <div class="kulfi-footer">
                                 <span class="kulfi-badge-format">Stick Kulfi</span>
@@ -434,12 +434,12 @@
                     <!-- 10 MALAI -->
                     <div class="kulfi-card reveal reveal-delay-2">
                         <div class="kulfi-photo">
-                            <img src="Malai.png" alt="Malai Kulfi">
+                            <img src="08-malai-kulfi.png" alt="Malai Kulfi">
                             <span class="kulfi-tag">BEST SELLER</span>
                         </div>
                         <div class="kulfi-details">
                             <span class="kulfi-no">10</span>
-                            <h3>Malai Kulfi – Large</h3>
+                            <h3>Malai Kulfi</h3>
                             <p>Rich, creamy and traditionally made with pure simmered milk.</p>
                             <div class="kulfi-footer">
                                 <span class="kulfi-badge-format">Stick Kulfi</span>
@@ -453,12 +453,12 @@
                     <!-- 11 KESAR KHAJOOR -->
                     <div class="kulfi-card reveal reveal-delay-3">
                         <div class="kulfi-photo">
-                            <img src="Kesar.png" alt="Kesar Khajoor Kulfi">
+                            <img src="09-kesar-khajoor.png" alt="Kesar Khajoor Kulfi">
                             <span class="kulfi-tag">ROYAL BLEND</span>
                         </div>
                         <div class="kulfi-details">
                             <span class="kulfi-no">11</span>
-                            <h3>Kesar Khajoor – Large</h3>
+                            <h3>Kesar Khajoor</h3>
                             <p>Natural Arabian dates paired with fragrant saffron strands.</p>
                             <div class="kulfi-footer">
                                 <span class="kulfi-badge-format">Stick Kulfi</span>
@@ -472,12 +472,12 @@
                     <!-- 12 SHAHI GULAB / GULKAND -->
                     <div class="kulfi-card reveal reveal-delay-4">
                         <div class="kulfi-photo">
-                            <img src="Hero section.png" alt="Shahi Gulab Kulfi">
+                            <img src="10-shahi-gulab-gulkand.png" alt="Shahi Gulab Kulfi">
                             <span class="kulfi-tag">FLORAL ESSENCE</span>
                         </div>
                         <div class="kulfi-details">
                             <span class="kulfi-no">12</span>
-                            <h3>Shahi Gulab / Gulkand – Large</h3>
+                            <h3>Shahi Gulab / Gulkand</h3>
                             <p>Sun-cooked Damascus rose petal preserve (gulkand) and floral essence.</p>
                             <div class="kulfi-footer">
                                 <span class="kulfi-badge-format">Stick Kulfi</span>
@@ -488,19 +488,19 @@
                         </div>
                     </div>
 
-                    <!-- 13 PANEER ROSE PETALS -->
+                    <!-- 13 OREO KULFI -->
                     <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="Malai.png" alt="Paneer Rose Petals Kulfi">
-                            <span class="kulfi-tag">SIGNATURE</span>
+                            <img src="11-oreo-kulfi.png" alt="Oreo Kulfi">
+                            <span class="kulfi-tag">COOKIE CRUNCH</span>
                         </div>
                         <div class="kulfi-details">
                             <span class="kulfi-no">13</span>
-                            <h3>Paneer Rose Petals – Large</h3>
-                            <p>Soft cottage cheese crumbles infused with edible rose petals.</p>
+                            <h3>Oreo Kulfi</h3>
+                            <p>Rich creamy kulfi loaded with crunchy Oreo cookie crumbles in every bite.</p>
                             <div class="kulfi-footer">
                                 <span class="kulfi-badge-format">Stick Kulfi</span>
-                                <a href="product.html?product=paneerRose" class="details-btn">
+                                <a href="product.html?product=oreoKulfi" class="details-btn">
                                     VIEW DETAILS <span>→</span>
                                 </a>
                             </div>
@@ -510,12 +510,12 @@
                     <!-- 14 BLACK CURRANT -->
                     <div class="kulfi-card reveal reveal-delay-2">
                         <div class="kulfi-photo">
-                            <img src="Hero section.png" alt="Black Currant Kulfi">
+                            <img src="12-black-currant.png" alt="Black Currant Kulfi">
                             <span class="kulfi-tag">EXOTIC BERRY</span>
                         </div>
                         <div class="kulfi-details">
                             <span class="kulfi-no">14</span>
-                            <h3>Black Currant – Large</h3>
+                            <h3>Black Currant</h3>
                             <p>Tangy-sweet wild black currants blended into rich traditional kulfi.</p>
                             <div class="kulfi-footer">
                                 <span class="kulfi-badge-format">Stick Kulfi</span>
@@ -529,12 +529,12 @@
                     <!-- 15 CHOCOLATE -->
                     <div class="kulfi-card reveal reveal-delay-3">
                         <div class="kulfi-photo">
-                            <img src="Pista padam.png" alt="Chocolate Kulfi">
+                            <img src="13-chocolate-kulfi.png" alt="Chocolate Kulfi">
                             <span class="kulfi-tag">INDULGENT COCOA</span>
                         </div>
                         <div class="kulfi-details">
                             <span class="kulfi-no">15</span>
-                            <h3>Chocolate Kulfi – Large</h3>
+                            <h3>Chocolate Kulfi</h3>
                             <p>Premium rich cocoa meets dense, slow-cooked Indian kulfi cream.</p>
                             <div class="kulfi-footer">
                                 <span class="kulfi-badge-format">Stick Kulfi</span>
@@ -548,12 +548,12 @@
                     <!-- 16 PISTA BADAM -->
                     <div class="kulfi-card reveal reveal-delay-4">
                         <div class="kulfi-photo">
-                            <img src="Pista padam.png" alt="Pista Badam Kulfi">
+                            <img src="14-pista-badam.png" alt="Pista Badam Kulfi">
                             <span class="kulfi-tag">NUT ENRICHED</span>
                         </div>
                         <div class="kulfi-details">
                             <span class="kulfi-no">16</span>
-                            <h3>Pista Badam – Large</h3>
+                            <h3>Pista Badam</h3>
                             <p>Creamy kulfi enriched with pistachios and premium almonds.</p>
                             <div class="kulfi-footer">
                                 <span class="kulfi-badge-format">Stick Kulfi</span>
@@ -567,12 +567,12 @@
                     <!-- 17 ROYAL KESAR PISTA -->
                     <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="Kesar pista .png" alt="Royal Kesar Pista Kulfi">
+                            <img src="15-royal-kesar-pista.png" alt="Royal Kesar Pista Kulfi">
                             <span class="kulfi-tag">PREMIUM SAFFRON</span>
                         </div>
                         <div class="kulfi-details">
                             <span class="kulfi-no">17</span>
-                            <h3>Royal Kesar Pista – Large</h3>
+                            <h3>Royal Kesar Pista</h3>
                             <p>Aromatic saffron and crunchy pistachios with smooth kulfi base.</p>
                             <div class="kulfi-footer">
                                 <span class="kulfi-badge-format">Stick Kulfi</span>
@@ -586,12 +586,12 @@
                     <!-- 18 KESAR BADAM -->
                     <div class="kulfi-card reveal reveal-delay-2">
                         <div class="kulfi-photo">
-                            <img src="Kesar.png" alt="Kesar Badam Kulfi">
+                            <img src="16-kesar-badam.png" alt="Kesar Badam Kulfi">
                             <span class="kulfi-tag">POPULAR</span>
                         </div>
                         <div class="kulfi-details">
                             <span class="kulfi-no">18</span>
-                            <h3>Kesar Badam – Large</h3>
+                            <h3>Kesar Badam</h3>
                             <p>Fragrant saffron blended with premium crunchy almonds.</p>
                             <div class="kulfi-footer">
                                 <span class="kulfi-badge-format">Stick Kulfi</span>
@@ -605,7 +605,7 @@
                     <!-- 19 PINKY GUAVA -->
                     <div class="kulfi-card reveal reveal-delay-3">
                         <div class="kulfi-photo">
-                            <img src="Hero section.png" alt="Pinky Guava Kulfi">
+                            <img src="17-pinky-guava-kulfi.png" alt="Pinky Guava Kulfi">
                             <span class="kulfi-tag">TROPICAL PUNCH</span>
                         </div>
                         <div class="kulfi-details">
@@ -615,6 +615,25 @@
                             <div class="kulfi-footer">
                                 <span class="kulfi-badge-format">Stick Kulfi</span>
                                 <a href="product.html?product=pinkyGuava" class="details-btn">
+                                    VIEW DETAILS <span>→</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 20 KITKAT KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-4">
+                        <div class="kulfi-photo">
+                            <img src="18-kitkat-kulfi.png" alt="KitKat Kulfi">
+                            <span class="kulfi-tag">WAFER DELIGHT</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">20</span>
+                            <h3>KitKat Kulfi</h3>
+                            <p>Creamy kulfi with crispy KitKat wafer bits for a chocolatey, crunchy indulgence.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Stick Kulfi</span>
+                                <a href="product.html?product=kitkatKulfi" class="details-btn">
                                     VIEW DETAILS <span>→</span>
                                 </a>
                             </div>
@@ -643,7 +662,7 @@
                     <!-- CONFIRMED POT KULFI PRODUCT CARD -->
                     <div class="kulfi-card">
                         <div class="kulfi-photo">
-                            <img src="Hero section.png" alt="Pot Kulfi">
+                            <img src="pot-kulfi-card.png" alt="Authentic Matka Pot Kulfi">
                             <span class="kulfi-tag">CLAY MATKA</span>
                         </div>
                         <div class="kulfi-details">
@@ -668,9 +687,9 @@
                             The natural clay infuses a rustic earthy aroma that elevates the sweetness and keeps the dessert delightfully cool.
                         </p>
                         <div class="editorial-features">
-                            <div>🏺 Traditional Earthen Pots</div>
-                            <div>🌿 Infused with Saffron & Nuts</div>
-                            <div>❄️ Natural Cool Retention</div>
+                            <div><img src="pot.png" alt="Earthen Pot" class="feat-inline-icon"> Traditional Earthen Pots</div>
+                            <div><img src="why-ingredients.png" alt="Saffron & Nuts" class="feat-inline-icon"> Infused with Saffron & Nuts</div>
+                            <div><img src="step-04-freeze.png" alt="Cool Retention" class="feat-inline-icon"> Natural Cool Retention</div>
                         </div>
                         <a href="#contact" class="editorial-enquiry-btn">ENQUIRE FOR POT KULFI</a>
                     </div>
@@ -701,9 +720,9 @@
                             Crafted in traditional cylindrical moulds, our Slice Kulfis are served by slicing the chilled log into thick, velvety round discs, garnished generously with slivered pistachios, almonds, and rose syrup. Perfect for catering, dinner parties, and special dessert platters.
                         </p>
                         <div class="editorial-features">
-                            <div>🍰 Traditional Roll-Cut Slices</div>
-                            <div>✨ Classic Malai, Pista & Dry Fruit Flavours</div>
-                            <div>🎉 Ideal for Events & Dining Platters</div>
+                            <div><img src="slice.png" alt="Roll-Cut Slices" class="feat-inline-icon"> Traditional Roll-Cut Slices</div>
+                            <div><img src="why-flavours.png" alt="Classic Flavours" class="feat-inline-icon"> Classic Malai, Pista & Dry Fruit Flavours</div>
+                            <div><img src="feat-celebration.png" alt="Events Platters" class="feat-inline-icon"> Ideal for Events & Dining Platters</div>
                         </div>
                         <a href="#contact" class="editorial-enquiry-btn">ENQUIRE FOR SLICE KULFI</a>
                     </div>
@@ -734,11 +753,83 @@
                             Enjoy Kulfi Corner together with family and friends. Our Tub Kulfi format brings the same dense, slow-cooked authentic taste in generous 500ml and 1000ml tubs designed for easy scooping, family celebrations, and festive dessert tables.
                         </p>
                         <div class="editorial-features">
-                            <div>🍨 500ml & 1000ml Party Tubs</div>
-                            <div>🏠 Perfect for Home Freezers & Gatherings</div>
-                            <div>📦 Pre-order for Weddings & Banquets</div>
+                            <div><img src="tub.png" alt="Party Tubs" class="feat-inline-icon"> 500ml & 1000ml Party Tubs</div>
+                            <div><img src="why-fresh.png" alt="Family Gatherings" class="feat-inline-icon"> Perfect for Home Freezers & Gatherings</div>
+                            <div><img src="mini-kulfi-events.png" alt="Banquets & Weddings" class="feat-inline-icon"> Pre-order for Weddings & Banquets</div>
                         </div>
                         <a href="#contact" class="editorial-enquiry-btn">ENQUIRE FOR TUB KULFI</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             2B. MINI KULFI FOR EVENTS (PREMIUM SERVICE)
+        ====================================================== -->
+
+        <section class="events-service-section" id="events-service">
+
+            <div class="events-service-inner">
+
+                <div class="events-service-card reveal">
+
+                    <div class="events-service-content">
+                        <span class="events-badge">PREMIUM SERVICE OFFERING</span>
+                        <h2 class="events-title">Mini Kulfi for Events</h2>
+                        <p class="events-lead">
+                            Authentic Indian tradition crafted in delightful miniature portions for your celebrations.
+                        </p>
+                        <p class="events-text">
+                            Kulfi Corner provides handcrafted mini kulfis specially prepared for events and celebrations. Made with 100% pure full-cream milk and authentic natural ingredients, our bite-sized mini kulfis bring the timeless taste of royal kulfi in an elegant catering format perfect for weddings, receptions, birthday celebrations, and family gatherings.
+                        </p>
+
+                        <div class="events-features-list">
+                            <div class="event-feat-item">
+                                <span class="event-feat-icon"><img src="feat-celebration.png" alt="Events & Celebrations"></span>
+                                <div>
+                                    <strong>Events & Celebrations</strong>
+                                    <span>Memorable traditional dessert experience for all your guests</span>
+                                </div>
+                            </div>
+                            <div class="event-feat-item">
+                                <span class="event-feat-icon"><img src="feat-mini.png" alt="Mini Kulfi Format"></span>
+                                <div>
+                                    <strong>Mini Kulfi Format</strong>
+                                    <span>Delightful handheld mini size crafted with rich density</span>
+                                </div>
+                            </div>
+                            <div class="event-feat-item">
+                                <span class="event-feat-icon"><img src="feat-pure.png" alt="Pure & Authentic"></span>
+                                <div>
+                                    <strong>Pure & Authentic</strong>
+                                    <span>100% pure milk, natural dry fruits, and classic recipes</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="events-actions">
+                            <a href="#contact" class="events-enquiry-btn">
+                                ENQUIRE FOR EVENTS <span>→</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="events-service-visual">
+                        <div class="events-img-wrap">
+                            <img src="mini-kulfi-events.png" alt="Handcrafted Mini Kulfi for Events and Celebrations — Kulfi Corner" class="events-img">
+                            <div class="events-floating-tag">
+                                <span class="tag-star">★</span>
+                                <div>
+                                    <strong>Mini Kulfi For Events</strong>
+                                    <small>Special Celebrations & Banquets</small>
+                                </div>
+                            </div>
+                        </div>
                     </div>
 
                 </div>
@@ -889,7 +980,7 @@
 
                     <div class="why-card reveal reveal-delay-1">
                         <div class="why-card-icon-wrap">
-                            <div class="why-card-icon">🏺</div>
+                            <div class="why-card-icon"><img src="why-traditional.png" alt="Traditional Taste"></div>
                         </div>
                         <h3>Traditional Taste</h3>
                         <p>Every kulfi is crafted following authentic Indian recipes — the way kulfi was always meant to taste.</p>
@@ -897,7 +988,7 @@
 
                     <div class="why-card reveal reveal-delay-2">
                         <div class="why-card-icon-wrap">
-                            <div class="why-card-icon">⭐</div>
+                            <div class="why-card-icon"><img src="why-ingredients.png" alt="Premium Ingredients"></div>
                         </div>
                         <h3>Premium Ingredients</h3>
                         <p>Only the finest — pure full-cream milk, real saffron, quality nuts and natural flavours. No artificial additives.</p>
@@ -905,7 +996,7 @@
 
                     <div class="why-card reveal reveal-delay-3">
                         <div class="why-card-icon-wrap">
-                            <div class="why-card-icon">🌅</div>
+                            <div class="why-card-icon"><img src="why-fresh.png" alt="Freshly Made Every Day"></div>
                         </div>
                         <h3>Freshly Made</h3>
                         <p>Every batch is prepared fresh each day so you always get kulfi at its very best — never old, never stale.</p>
@@ -913,7 +1004,7 @@
 
                     <div class="why-card reveal reveal-delay-4">
                         <div class="why-card-icon-wrap">
-                            <div class="why-card-icon">🍯</div>
+                            <div class="why-card-icon"><img src="why-flavours.png" alt="Authentic Kulfi Heritage Flavours"></div>
                         </div>
                         <h3>Authentic Flavours</h3>
                         <p>From classic Malai to Kesar Badam to Paan Masala — every flavour is rooted in India's rich kulfi heritage.</p>
@@ -935,10 +1026,81 @@
                     Explore our full range of authentic Indian kulfis — made fresh, made with love.
                 </p>
                 <div class="cta-banner-btns">
-                    <a href="#our-kulfis" class="cta-banner-primary">EXPLORE OUR KULFIS</a>
+                    <a href="#our-kulfis" class="cta-banner-primary">EXPLORE OUR PRODUCTS</a>
                     <a href="#how-we-make" class="cta-banner-secondary">HOW WE MAKE IT <span>→</span></a>
                 </div>
             </div>
+        </section>
+
+
+
+        <!-- =====================================================
+             3B. OUR MANAGEMENT TEAM SECTION
+        ====================================================== -->
+
+        <section class="management-section" id="management-team">
+
+            <div class="management-inner">
+
+                <div class="management-header reveal">
+                    <div class="management-badge">LEADERSHIP & MANAGEMENT</div>
+                    <h2 class="management-heading">Our Management Team</h2>
+                    <p class="management-intro">
+                        Driven by dedication to authenticity, premium quality, and operational excellence, our leadership team ensures the highest standards across every aspect of Kulfi Corner.
+                    </p>
+                </div>
+
+                <div class="management-grid">
+
+                    <!-- MEMBER 1 -->
+                    <div class="management-card reveal reveal-delay-1">
+                        <div class="management-avatar">
+                            <span class="management-initials">BN</span>
+                            <div class="management-avatar-ring"></div>
+                        </div>
+                        <h3 class="management-name">Balakrishnan Natarajan</h3>
+                        <div class="management-role-badge">
+                            Marketing and Franchise Control
+                        </div>
+                        <p class="management-desc">
+                            Overseeing marketing strategies, brand presence, and franchise operations across all business territories.
+                        </p>
+                    </div>
+
+                    <!-- MEMBER 2 -->
+                    <div class="management-card reveal reveal-delay-2">
+                        <div class="management-avatar">
+                            <span class="management-initials">IB</span>
+                            <div class="management-avatar-ring"></div>
+                        </div>
+                        <h3 class="management-name">Imamansari Basha A</h3>
+                        <div class="management-role-badge">
+                            Purchase and Manufacturing Control
+                        </div>
+                        <p class="management-desc">
+                            Directing procurement of pure ingredients and supervising authentic, slow-cooked kulfi manufacturing processes.
+                        </p>
+                    </div>
+
+                    <!-- MEMBER 3 -->
+                    <div class="management-card reveal reveal-delay-3">
+                        <div class="management-avatar">
+                            <span class="management-initials">NM</span>
+                            <div class="management-avatar-ring"></div>
+                        </div>
+                        <h3 class="management-name">Nazer Mohideen A</h3>
+                        <div class="management-role-badge">
+                            Stock Management and Admin Control
+                        </div>
+                        <p class="management-desc">
+                            Managing supply chain logistics, inventory coordination, and corporate administrative control across all outlets.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
         </section>
 
 
@@ -982,7 +1144,7 @@
                         </div>
                         <div class="step-content">
                             <div class="step-icon-wrap">
-                                <span class="step-icon">🌾</span>
+                                <span class="step-icon"><img src="step-01-ingredients.png" alt="Select Quality Ingredients"></span>
                             </div>
                             <div class="step-body">
                                 <span class="step-num-label">STEP 01</span>
@@ -1005,7 +1167,7 @@
                         </div>
                         <div class="step-content">
                             <div class="step-icon-wrap">
-                                <span class="step-icon">🥛</span>
+                                <span class="step-icon"><img src="step-02-milk.png" alt="Prepare and Simmer Milk"></span>
                             </div>
                             <div class="step-body">
                                 <span class="step-num-label">STEP 02</span>
@@ -1028,7 +1190,7 @@
                         </div>
                         <div class="step-content">
                             <div class="step-icon-wrap">
-                                <span class="step-icon">🌸</span>
+                                <span class="step-icon"><img src="step-03-flavours.png" alt="Blend Authentic Indian Flavours"></span>
                             </div>
                             <div class="step-body">
                                 <span class="step-num-label">STEP 03</span>
@@ -1051,7 +1213,7 @@
                         </div>
                         <div class="step-content">
                             <div class="step-icon-wrap">
-                                <span class="step-icon">❄️</span>
+                                <span class="step-icon"><img src="step-04-freeze.png" alt="Slow Traditional Freezing"></span>
                             </div>
                             <div class="step-body">
                                 <span class="step-num-label">STEP 04</span>
@@ -1073,7 +1235,7 @@
                         </div>
                         <div class="step-content">
                             <div class="step-icon-wrap">
-                                <span class="step-icon">✨</span>
+                                <span class="step-icon"><img src="step-05-serve.png" alt="Serve Fresh Authentic Kulfi"></span>
                             </div>
                             <div class="step-body">
                                 <span class="step-num-label">STEP 05</span>
@@ -1115,7 +1277,7 @@
                         carries the authentic taste of India.
                     </p>
                     <a href="#our-kulfis" class="promise-btn">
-                        EXPLORE OUR KULFIS
+                        EXPLORE OUR PRODUCTS
                     </a>
                 </div>
 
@@ -1135,26 +1297,245 @@
 
 
         <!-- =====================================================
-             5. STORE / LOCATIONS SECTION
+             4B. FRANCHISE OPPORTUNITIES SECTION
         ====================================================== -->
 
-                <!-- =====================================================
-             5. STORE / LOCATIONS SECTION
+        <section class="franchise-section" id="franchise">
+
+            <div class="franchise-inner">
+
+                <div class="franchise-header reveal">
+                    <p class="franchise-label">BUSINESS PARTNERSHIP</p>
+                    <h2 class="franchise-title">Kulfi Corner Franchise Opportunities</h2>
+                    <p class="franchise-intro">
+                        Franchise opportunities are available with different mobile vending vehicle options. Partner with Kulfi Corner and choose the mobile vending format that best suits your location and business goals.
+                    </p>
+                </div>
+
+                <div class="franchise-grid">
+
+                    <!-- 1. COUNTER CART -->
+                    <div class="franchise-card reveal reveal-delay-1">
+                        <div class="franchise-visual">
+                            <svg class="franchise-svg" viewBox="0 0 160 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M20 38 L140 38 L132 18 L28 18 Z" fill="#D9541E" />
+                                <path d="M36 38 L52 38 L48 18 L36 18 Z" fill="#F4B942" />
+                                <path d="M68 38 L84 38 L80 18 L68 18 Z" fill="#F4B942" />
+                                <path d="M100 38 L116 38 L112 18 L100 18 Z" fill="#F4B942" />
+                                <path d="M20 38 Q28 46 36 38 Q44 46 52 38 Q60 46 68 38 Q76 46 84 38 Q92 46 100 38 Q108 46 116 38 Q124 46 132 38 Q136 44 140 38" fill="#D9541E" stroke="#C74312" stroke-width="1.5" />
+                                <rect x="28" y="38" width="5" height="34" fill="#61341E" rx="1.5" />
+                                <rect x="127" y="38" width="5" height="34" fill="#61341E" rx="1.5" />
+                                <rect x="22" y="70" width="116" height="36" rx="6" fill="#FFF9E8" stroke="#F4B942" stroke-width="2.5" />
+                                <rect x="28" y="75" width="104" height="15" rx="3" fill="#FFE27A" opacity="0.6" />
+                                <text x="80" y="86" font-family="sans-serif" font-size="8" font-weight="bold" fill="#3D2114" text-anchor="middle">KULFI CORNER</text>
+                                <ellipse cx="45" cy="74" rx="7" ry="2.5" fill="#D9541E" />
+                                <ellipse cx="65" cy="74" rx="7" ry="2.5" fill="#D9541E" />
+                                <ellipse cx="95" cy="74" rx="7" ry="2.5" fill="#D9541E" />
+                                <ellipse cx="115" cy="74" rx="7" ry="2.5" fill="#D9541E" />
+                                <rect x="26" y="104" width="108" height="6" fill="#61341E" rx="2" />
+                                <circle cx="42" cy="116" r="10" fill="#3D2114" stroke="#F4B942" stroke-width="3" />
+                                <circle cx="42" cy="116" r="3" fill="#FFF" />
+                                <circle cx="118" cy="116" r="10" fill="#3D2114" stroke="#F4B942" stroke-width="3" />
+                                <circle cx="118" cy="116" r="3" fill="#FFF" />
+                            </svg>
+                        </div>
+                        <div class="franchise-body">
+                            <span class="franchise-vehicle-badge">OPTION 01</span>
+                            <h3>Counter Cart</h3>
+                            <p>
+                                A premium stationary vending counter setup designed for high-footfall spots such as mall kiosks, commercial complexes, and retail walkways.
+                            </p>
+                            <a href="#contact" class="franchise-enquire-btn">
+                                ENQUIRE NOW <span>→</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- 2. CYCLE CART -->
+                    <div class="franchise-card reveal reveal-delay-2">
+                        <div class="franchise-visual">
+                            <svg class="franchise-svg" viewBox="0 0 160 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M40 38 Q80 10 120 38 Z" fill="#D9541E" />
+                                <path d="M60 38 Q80 18 100 38 Z" fill="#F4B942" />
+                                <line x1="80" y1="20" x2="80" y2="60" stroke="#61341E" stroke-width="3" stroke-linecap="round" />
+                                <rect x="22" y="60" width="62" height="38" rx="6" fill="#FFF9E8" stroke="#F4B942" stroke-width="2.5" />
+                                <rect x="28" y="66" width="50" height="12" rx="3" fill="#D9541E" />
+                                <text x="53" y="75" font-family="sans-serif" font-size="6.5" font-weight="bold" fill="#FFF" text-anchor="middle">KULFI</text>
+                                <rect x="42" y="82" width="22" height="4" rx="2" fill="#61341E" />
+                                <line x1="84" y1="78" x2="114" y2="78" stroke="#D9541E" stroke-width="3.5" stroke-linecap="round" />
+                                <line x1="114" y1="78" x2="135" y2="108" stroke="#D9541E" stroke-width="3.5" stroke-linecap="round" />
+                                <line x1="102" y1="64" x2="114" y2="78" stroke="#D9541E" stroke-width="3.5" stroke-linecap="round" />
+                                <line x1="114" y1="78" x2="108" y2="98" stroke="#D9541E" stroke-width="3.5" stroke-linecap="round" />
+                                <ellipse cx="102" cy="62" rx="8" ry="3" fill="#3D2114" />
+                                <path d="M78 54 L84 62 L88 62" stroke="#3D2114" stroke-width="3" stroke-linecap="round" fill="none" />
+                                <circle cx="36" cy="108" r="13" fill="none" stroke="#3D2114" stroke-width="4" />
+                                <circle cx="36" cy="108" r="2.5" fill="#F4B942" />
+                                <circle cx="70" cy="108" r="13" fill="none" stroke="#3D2114" stroke-width="4" />
+                                <circle cx="70" cy="108" r="2.5" fill="#F4B942" />
+                                <circle cx="135" cy="108" r="15" fill="none" stroke="#3D2114" stroke-width="4" />
+                                <circle cx="135" cy="108" r="3" fill="#D9541E" />
+                            </svg>
+                        </div>
+                        <div class="franchise-body">
+                            <span class="franchise-vehicle-badge">OPTION 02</span>
+                            <h3>Cycle Cart</h3>
+                            <p>
+                                The traditional eco-friendly pedal cart fitted with an insulated cold compartment, ideal for parks, beach promenades, and lively street corners.
+                            </p>
+                            <a href="#contact" class="franchise-enquire-btn">
+                                ENQUIRE NOW <span>→</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- 3. BIKE CART -->
+                    <div class="franchise-card reveal reveal-delay-3">
+                        <div class="franchise-visual">
+                            <svg class="franchise-svg" viewBox="0 0 160 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M96 95 L112 68 L126 68 L138 95 Z" fill="#D9541E" />
+                                <circle cx="136" cy="104" r="14" fill="none" stroke="#3D2114" stroke-width="4.5" />
+                                <circle cx="136" cy="104" r="3" fill="#F4B942" />
+                                <path d="M124 64 L128 46 L134 46" stroke="#FFE27A" stroke-width="2.5" fill="none" />
+                                <circle cx="135" cy="64" r="5" fill="#FFF4C9" stroke="#F4B942" stroke-width="1.5" />
+                                <path d="M100 68 Q110 65 120 68" stroke="#3D2114" stroke-width="5" stroke-linecap="round" />
+                                <rect x="76" y="84" width="24" height="6" fill="#61341E" rx="2" />
+                                <rect x="22" y="52" width="60" height="46" rx="8" fill="#FFF9E8" stroke="#F4B942" stroke-width="2.5" />
+                                <path d="M20 52 L84 52 L78 38 L26 38 Z" fill="#D9541E" />
+                                <rect x="28" y="62" width="48" height="15" rx="3" fill="#FFE27A" />
+                                <text x="52" y="73" font-family="sans-serif" font-size="7" font-weight="bold" fill="#3D2114" text-anchor="middle">KULFI EXPRESS</text>
+                                <circle cx="36" cy="105" r="14" fill="none" stroke="#3D2114" stroke-width="4.5" />
+                                <circle cx="36" cy="105" r="3" fill="#F4B942" />
+                                <circle cx="70" cy="105" r="14" fill="none" stroke="#3D2114" stroke-width="4.5" />
+                                <circle cx="70" cy="105" r="3" fill="#F4B942" />
+                            </svg>
+                        </div>
+                        <div class="franchise-body">
+                            <span class="franchise-vehicle-badge">OPTION 03</span>
+                            <h3>Bike Cart</h3>
+                            <p>
+                                A motorized vending vehicle designed for high mobility and wide neighborhood reach, bringing kulfi directly to community events and markets.
+                            </p>
+                            <a href="#contact" class="franchise-enquire-btn">
+                                ENQUIRE NOW <span>→</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- 4. EV CART -->
+                    <div class="franchise-card reveal reveal-delay-4">
+                        <div class="franchise-visual">
+                            <svg class="franchise-svg" viewBox="0 0 160 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M102 46 L124 58 L136 78 L136 100 L24 100 L24 46 Z" fill="#FFF9E8" stroke="#F4B942" stroke-width="2.5" />
+                                <path d="M18 42 L138 42 L130 30 L26 30 Z" fill="#2E7D32" />
+                                <rect x="34" y="32" width="84" height="7" rx="2" fill="#81C784" opacity="0.8" />
+                                <path d="M104 50 L122 60 L122 76 L104 76 Z" fill="#C8E6C9" stroke="#2E7D32" stroke-width="1.5" />
+                                <circle cx="112" cy="62" r="4" fill="#3D2114" />
+                                <rect x="32" y="52" width="62" height="34" rx="4" fill="#FFF4CE" stroke="#D9541E" stroke-width="1.5" />
+                                <text x="63" y="66" font-family="sans-serif" font-size="7.5" font-weight="bold" fill="#D9541E" text-anchor="middle">KULFI CORNER</text>
+                                <rect x="42" y="72" width="42" height="10" rx="5" fill="#2E7D32" />
+                                <text x="63" y="80" font-family="sans-serif" font-size="6" font-weight="bold" fill="#FFF" text-anchor="middle">⚡ 100% ELECTRIC</text>
+                                <rect x="134" y="88" width="6" height="8" rx="2" fill="#FFE27A" stroke="#F4B942" stroke-width="1" />
+                                <circle cx="132" cy="84" r="3" fill="#FFEB3B" />
+                                <circle cx="44" cy="105" r="13" fill="#3D2114" stroke="#F4B942" stroke-width="4" />
+                                <circle cx="44" cy="105" r="3" fill="#81C784" />
+                                <circle cx="116" cy="105" r="13" fill="#3D2114" stroke="#F4B942" stroke-width="4" />
+                                <circle cx="116" cy="105" r="3" fill="#81C784" />
+                            </svg>
+                        </div>
+                        <div class="franchise-body">
+                            <span class="franchise-vehicle-badge">OPTION 04</span>
+                            <h3>EV Cart</h3>
+                            <p>
+                                A modern eco-friendly electric vehicle vending cart with integrated battery cooling, built for sustainable, zero-emission urban mobile selling.
+                            </p>
+                            <a href="#contact" class="franchise-enquire-btn">
+                                ENQUIRE NOW <span>→</span>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             5. STORE / LOCATIONS & BUSINESS PRESENCE SECTION
         ====================================================== -->
 
         <div id="store" class="section-anchor"></div>
 
         <section class="store-hero reveal">
             <div class="store-hero-inner">
-                <p class="store-hero-badge">KULFI CORNER</p>
-                <h2 class="store-hero-title">Our Stores</h2>
+                <p class="store-hero-badge">PAN-SOUTH INDIA PRESENCE</p>
+                <h2 class="store-hero-title">Our Business Presence</h2>
                 <p class="store-hero-subtitle">
-                    Find Kulfi Corner Near You
+                    120+ Outlets Across South India
                 </p>
                 <p class="store-hero-text">
-                    We are present across Tamil Nadu — bringing authentic kulfi
-                    closer to you. Visit us and experience the real taste of tradition.
+                    Kulfi Corner currently operates across <strong>Tamil Nadu, Andhra Pradesh, Karnataka, and Kerala</strong> with over <strong>120+ outlets</strong> across the business. Individual cities feature multiple outlets bringing pure, authentic traditional kulfi closer to you.
                 </p>
+            </div>
+        </section>
+
+
+        <!-- BUSINESS PRESENCE STATS & OPERATING STATES -->
+        <section class="presence-stats-section reveal">
+            <div class="presence-stats-inner">
+
+                <div class="presence-stats-grid">
+                    <div class="presence-stat-card presence-stat-highlight">
+                        <div class="stat-number">120+</div>
+                        <div class="stat-title">Outlets Across the Business</div>
+                        <p class="stat-desc">Total network of operating outlets serving authentic kulfi daily</p>
+                    </div>
+                    <div class="presence-stat-card">
+                        <div class="stat-number">4</div>
+                        <div class="stat-title">Operating States</div>
+                        <p class="stat-desc">Tamil Nadu • Andhra Pradesh • Karnataka • Kerala</p>
+                    </div>
+                </div>
+
+                                <div class="presence-states-row">
+                    <div class="state-card">
+                        <div class="state-photo-wrap">
+                            <img src="state-tamil-nadu.png" alt="Tamil Nadu Cultural Heritage Architecture" class="state-photo">
+                        </div>
+                        <h4>Tamil Nadu</h4>
+                        <span class="state-tag">Active State</span>
+                    </div>
+                    <div class="state-card">
+                        <div class="state-photo-wrap">
+                            <img src="state-andhra-pradesh.png" alt="Andhra Pradesh Historic Temple Architecture" class="state-photo">
+                        </div>
+                        <h4>Andhra Pradesh</h4>
+                        <span class="state-tag">Active State</span>
+                    </div>
+                    <div class="state-card">
+                        <div class="state-photo-wrap">
+                            <img src="state-karnataka.png" alt="Karnataka Mysore Palace Royal Architecture" class="state-photo">
+                        </div>
+                        <h4>Karnataka</h4>
+                        <span class="state-tag">Active State</span>
+                    </div>
+                    <div class="state-card">
+                        <div class="state-photo-wrap">
+                            <img src="state-kerala.png" alt="Kerala Backwaters and Tropical Landscape" class="state-photo">
+                        </div>
+                        <h4>Kerala</h4>
+                        <span class="state-tag">Active State</span>
+                    </div>
+                </div>
+                </div>
+
+                <div class="presence-note">
+                    <span class="presence-note-icon">ℹ️</span>
+                    <span><strong>Important Note:</strong> 120+ represents the total number of outlets across the entire business. Individual cities can have multiple outlets.</span>
+                </div>
+
             </div>
         </section>
 
@@ -1167,7 +1548,7 @@
                 <!-- STORE SECTION HEADER -->
                 <div class="store-locations-header reveal">
                     <span class="store-loc-line"></span>
-                    <span class="store-loc-label">STORE / OUR LOCATIONS <span class="store-count-pill">54 TOTAL</span></span>
+                    <span class="store-loc-label">STORE / OUR LOCATIONS <span class="store-count-pill">58 TOTAL</span></span>
                     <span class="store-loc-line"></span>
                 </div>
 
@@ -1193,7 +1574,7 @@
                 <div class="store-group-wrap" id="currentGroup">
                     <div class="store-sub-header">
                         <span class="store-sub-line"></span>
-                        <span class="store-sub-label">CURRENT LOCATIONS <span class="store-count-pill">43</span></span>
+                        <span class="store-sub-label">CURRENT LOCATIONS <span class="store-count-pill">53</span></span>
                         <span class="store-sub-line"></span>
                     </div>
                     <div class="loc-cards-grid" id="currentLocationsList">
@@ -1670,6 +2051,116 @@
                             </div>
                             <a href="https://maps.google.com/?q=Anna%20Nagar%2C%20Tamil%20Nadu" target="_blank" rel="noopener" class="loc-view-btn">VIEW LOCATION <span>&rarr;</span></a>
                         </div>
+                        <!-- 44 Sivaganga -->
+                        <div class="loc-card loc-extra is-hidden" data-city="Sivaganga" data-status="current">
+                            <div class="loc-card-header">
+                                <span class="loc-pin">📍</span>
+                                <div class="loc-card-text">
+                                    <h4 class="loc-card-title">Sivaganga</h4>
+                                    <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
+                                </div>
+                            </div>
+                            <a href="https://maps.google.com/?q=Sivaganga%2C%20Tamil%20Nadu" target="_blank" rel="noopener" class="loc-view-btn">VIEW LOCATION <span>&rarr;</span></a>
+                        </div>
+                        <!-- 45 Tiruppur -->
+                        <div class="loc-card loc-extra is-hidden" data-city="Tiruppur" data-status="current">
+                            <div class="loc-card-header">
+                                <span class="loc-pin">📍</span>
+                                <div class="loc-card-text">
+                                    <h4 class="loc-card-title">Tiruppur</h4>
+                                    <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
+                                </div>
+                            </div>
+                            <a href="https://maps.google.com/?q=Tiruppur%2C%20Tamil%20Nadu" target="_blank" rel="noopener" class="loc-view-btn">VIEW LOCATION <span>&rarr;</span></a>
+                        </div>
+                        <!-- 46 Aduthurai -->
+                        <div class="loc-card loc-extra is-hidden" data-city="Aduthurai" data-status="current">
+                            <div class="loc-card-header">
+                                <span class="loc-pin">📍</span>
+                                <div class="loc-card-text">
+                                    <h4 class="loc-card-title">Aduthurai</h4>
+                                    <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
+                                </div>
+                            </div>
+                            <a href="https://maps.google.com/?q=Aduthurai%2C%20Tamil%20Nadu" target="_blank" rel="noopener" class="loc-view-btn">VIEW LOCATION <span>&rarr;</span></a>
+                        </div>
+                        <!-- 47 Thirumangalam -->
+                        <div class="loc-card loc-extra is-hidden" data-city="Thirumangalam" data-status="current">
+                            <div class="loc-card-header">
+                                <span class="loc-pin">📍</span>
+                                <div class="loc-card-text">
+                                    <h4 class="loc-card-title">Thirumangalam</h4>
+                                    <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
+                                </div>
+                            </div>
+                            <a href="https://maps.google.com/?q=Thirumangalam%2C%20Tamil%20Nadu" target="_blank" rel="noopener" class="loc-view-btn">VIEW LOCATION <span>&rarr;</span></a>
+                        </div>
+                        <!-- 48 Aruppukottai -->
+                        <div class="loc-card loc-extra is-hidden" data-city="Aruppukottai" data-status="current">
+                            <div class="loc-card-header">
+                                <span class="loc-pin">📍</span>
+                                <div class="loc-card-text">
+                                    <h4 class="loc-card-title">Aruppukottai</h4>
+                                    <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
+                                </div>
+                            </div>
+                            <a href="https://maps.google.com/?q=Aruppukottai%2C%20Tamil%20Nadu" target="_blank" rel="noopener" class="loc-view-btn">VIEW LOCATION <span>&rarr;</span></a>
+                        </div>
+                        <!-- 49 Sankagiri -->
+                        <div class="loc-card loc-extra is-hidden" data-city="Sankagiri" data-status="current">
+                            <div class="loc-card-header">
+                                <span class="loc-pin">📍</span>
+                                <div class="loc-card-text">
+                                    <h4 class="loc-card-title">Sankagiri</h4>
+                                    <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
+                                </div>
+                            </div>
+                            <a href="https://maps.google.com/?q=Sankagiri%2C%20Tamil%20Nadu" target="_blank" rel="noopener" class="loc-view-btn">VIEW LOCATION <span>&rarr;</span></a>
+                        </div>
+                        <!-- 50 Erode -->
+                        <div class="loc-card loc-extra is-hidden" data-city="Erode" data-status="current">
+                            <div class="loc-card-header">
+                                <span class="loc-pin">📍</span>
+                                <div class="loc-card-text">
+                                    <h4 class="loc-card-title">Erode</h4>
+                                    <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
+                                </div>
+                            </div>
+                            <a href="https://maps.google.com/?q=Erode%2C%20Tamil%20Nadu" target="_blank" rel="noopener" class="loc-view-btn">VIEW LOCATION <span>&rarr;</span></a>
+                        </div>
+                        <!-- 51 Vellore -->
+                        <div class="loc-card loc-extra is-hidden" data-city="Vellore" data-status="current">
+                            <div class="loc-card-header">
+                                <span class="loc-pin">📍</span>
+                                <div class="loc-card-text">
+                                    <h4 class="loc-card-title">Vellore</h4>
+                                    <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
+                                </div>
+                            </div>
+                            <a href="https://maps.google.com/?q=Vellore%2C%20Tamil%20Nadu" target="_blank" rel="noopener" class="loc-view-btn">VIEW LOCATION <span>&rarr;</span></a>
+                        </div>
+                        <!-- 52 T Nagar -->
+                        <div class="loc-card loc-extra is-hidden" data-city="T Nagar" data-status="current">
+                            <div class="loc-card-header">
+                                <span class="loc-pin">📍</span>
+                                <div class="loc-card-text">
+                                    <h4 class="loc-card-title">T Nagar</h4>
+                                    <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
+                                </div>
+                            </div>
+                            <a href="https://maps.google.com/?q=T%20Nagar%2C%20Tamil%20Nadu" target="_blank" rel="noopener" class="loc-view-btn">VIEW LOCATION <span>&rarr;</span></a>
+                        </div>
+                        <!-- 53 Maraimalai Nagar -->
+                        <div class="loc-card loc-extra is-hidden" data-city="Maraimalai Nagar" data-status="current">
+                            <div class="loc-card-header">
+                                <span class="loc-pin">📍</span>
+                                <div class="loc-card-text">
+                                    <h4 class="loc-card-title">Maraimalai Nagar</h4>
+                                    <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
+                                </div>
+                            </div>
+                            <a href="https://maps.google.com/?q=Maraimalai%20Nagar%2C%20Tamil%20Nadu" target="_blank" rel="noopener" class="loc-view-btn">VIEW LOCATION <span>&rarr;</span></a>
+                        </div>
                     </div>
 
                     <!-- VIEW ALL CURRENT LOCATIONS BUTTON -->
@@ -1684,33 +2175,11 @@
                 <div class="store-group-wrap" id="upcomingGroup">
                     <div class="store-sub-header">
                         <span class="store-sub-line"></span>
-                        <span class="store-sub-label upcoming-label">UPCOMING LOCATIONS <span class="store-count-pill">11</span></span>
+                        <span class="store-sub-label upcoming-label">UPCOMING LOCATIONS <span class="store-count-pill">5</span></span>
                         <span class="store-sub-line"></span>
                     </div>
                     <div class="loc-cards-grid" id="upcomingLocationsList">
-                        <!-- 01 Thirumangalam -->
-                        <div class="loc-card upcoming" data-city="Thirumangalam" data-status="upcoming">
-                            <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
-                                <div class="loc-card-text">
-                                    <h4 class="loc-card-title">Thirumangalam</h4>
-                                    <p class="loc-card-status upcoming-status"><span class="status-dot-amber"></span> Upcoming</p>
-                                </div>
-                            </div>
-                            <span class="loc-view-btn upcoming-btn">COMING SOON</span>
-                        </div>
-                        <!-- 02 Aruppukottai -->
-                        <div class="loc-card upcoming" data-city="Aruppukottai" data-status="upcoming">
-                            <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
-                                <div class="loc-card-text">
-                                    <h4 class="loc-card-title">Aruppukottai</h4>
-                                    <p class="loc-card-status upcoming-status"><span class="status-dot-amber"></span> Upcoming</p>
-                                </div>
-                            </div>
-                            <span class="loc-view-btn upcoming-btn">COMING SOON</span>
-                        </div>
-                        <!-- 03 Kovilpatti -->
+                        <!-- 01 Kovilpatti -->
                         <div class="loc-card upcoming" data-city="Kovilpatti" data-status="upcoming">
                             <div class="loc-card-header">
                                 <span class="loc-pin">📍</span>
@@ -1721,41 +2190,8 @@
                             </div>
                             <span class="loc-view-btn upcoming-btn">COMING SOON</span>
                         </div>
-                        <!-- 04 Sankagiri -->
-                        <div class="loc-card upcoming" data-city="Sankagiri" data-status="upcoming">
-                            <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
-                                <div class="loc-card-text">
-                                    <h4 class="loc-card-title">Sankagiri</h4>
-                                    <p class="loc-card-status upcoming-status"><span class="status-dot-amber"></span> Upcoming</p>
-                                </div>
-                            </div>
-                            <span class="loc-view-btn upcoming-btn">COMING SOON</span>
-                        </div>
-                        <!-- 05 Erode -->
-                        <div class="loc-card upcoming" data-city="Erode" data-status="upcoming">
-                            <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
-                                <div class="loc-card-text">
-                                    <h4 class="loc-card-title">Erode</h4>
-                                    <p class="loc-card-status upcoming-status"><span class="status-dot-amber"></span> Upcoming</p>
-                                </div>
-                            </div>
-                            <span class="loc-view-btn upcoming-btn">COMING SOON</span>
-                        </div>
-                        <!-- 06 Vellore -->
-                        <div class="loc-card upcoming" data-city="Vellore" data-status="upcoming">
-                            <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
-                                <div class="loc-card-text">
-                                    <h4 class="loc-card-title">Vellore</h4>
-                                    <p class="loc-card-status upcoming-status"><span class="status-dot-amber"></span> Upcoming</p>
-                                </div>
-                            </div>
-                            <span class="loc-view-btn upcoming-btn">COMING SOON</span>
-                        </div>
-                        <!-- 07 Katpadi -->
-                        <div class="loc-card upcoming loc-extra is-hidden" data-city="Katpadi" data-status="upcoming">
+                        <!-- 02 Katpadi -->
+                        <div class="loc-card upcoming" data-city="Katpadi" data-status="upcoming">
                             <div class="loc-card-header">
                                 <span class="loc-pin">📍</span>
                                 <div class="loc-card-text">
@@ -1765,8 +2201,8 @@
                             </div>
                             <span class="loc-view-btn upcoming-btn">COMING SOON</span>
                         </div>
-                        <!-- 08 Perambalur -->
-                        <div class="loc-card upcoming loc-extra is-hidden" data-city="Perambalur" data-status="upcoming">
+                        <!-- 03 Perambalur -->
+                        <div class="loc-card upcoming" data-city="Perambalur" data-status="upcoming">
                             <div class="loc-card-header">
                                 <span class="loc-pin">📍</span>
                                 <div class="loc-card-text">
@@ -1776,34 +2212,23 @@
                             </div>
                             <span class="loc-view-btn upcoming-btn">COMING SOON</span>
                         </div>
-                        <!-- 09 T Nagar -->
-                        <div class="loc-card upcoming loc-extra is-hidden" data-city="T Nagar" data-status="upcoming">
-                            <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
-                                <div class="loc-card-text">
-                                    <h4 class="loc-card-title">T Nagar</h4>
-                                    <p class="loc-card-status upcoming-status"><span class="status-dot-amber"></span> Upcoming</p>
-                                </div>
-                            </div>
-                            <span class="loc-view-btn upcoming-btn">COMING SOON</span>
-                        </div>
-                        <!-- 10 Maraimalai Nagar -->
-                        <div class="loc-card upcoming loc-extra is-hidden" data-city="Maraimalai Nagar" data-status="upcoming">
-                            <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
-                                <div class="loc-card-text">
-                                    <h4 class="loc-card-title">Maraimalai Nagar</h4>
-                                    <p class="loc-card-status upcoming-status"><span class="status-dot-amber"></span> Upcoming</p>
-                                </div>
-                            </div>
-                            <span class="loc-view-btn upcoming-btn">COMING SOON</span>
-                        </div>
-                        <!-- 11 Mahindra City -->
-                        <div class="loc-card upcoming loc-extra is-hidden" data-city="Mahindra City" data-status="upcoming">
+                        <!-- 04 Mahindra City -->
+                        <div class="loc-card upcoming" data-city="Mahindra City" data-status="upcoming">
                             <div class="loc-card-header">
                                 <span class="loc-pin">📍</span>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Mahindra City</h4>
+                                    <p class="loc-card-status upcoming-status"><span class="status-dot-amber"></span> Upcoming</p>
+                                </div>
+                            </div>
+                            <span class="loc-view-btn upcoming-btn">COMING SOON</span>
+                        </div>
+                        <!-- 05 Sudhara Perumal Kovil -->
+                        <div class="loc-card upcoming" data-city="Sudhara Perumal Kovil" data-status="upcoming">
+                            <div class="loc-card-header">
+                                <span class="loc-pin">📍</span>
+                                <div class="loc-card-text">
+                                    <h4 class="loc-card-title">Sudhara Perumal Kovil</h4>
                                     <p class="loc-card-status upcoming-status"><span class="status-dot-amber"></span> Upcoming</p>
                                 </div>
                             </div>
@@ -1872,13 +2297,25 @@
                         <h2 class="contact-info-heading">We're Always Here<br>for Kulfi Lovers</h2>
                     </div>
 
-                    <div class="contact-info-items">
+                                        <div class="contact-info-items">
+
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">📍</div>
+                            <div class="contact-info-text">
+                                <span class="info-type">Main Business Address</span>
+                                <span class="info-value">No: 779, New Housing Unit,<br>Opposite to Serfoji College,<br>Trichy Highway,<br>Thanjavur - 613005.</span>
+                            </div>
+                        </div>
 
                         <div class="contact-info-item">
                             <div class="contact-info-icon">📞</div>
                             <div class="contact-info-text">
                                 <span class="info-type">Phone</span>
-                                <a href="tel:+919942257422" class="info-value">+91 99422 57422</a>
+                                <div class="contact-phone-links">
+                                    <a href="tel:+919942257422" class="info-value">+91 99422 57422</a>
+                                    <a href="tel:+919840086782" class="info-value">+91 9840086782</a>
+                                    <a href="tel:+916374467520" class="info-value">+91 6374467520</a>
+                                </div>
                             </div>
                         </div>
 
@@ -1891,10 +2328,10 @@
                         </div>
 
                         <div class="contact-info-item">
-                            <div class="contact-info-icon">📍</div>
+                            <div class="contact-info-icon">🏪</div>
                             <div class="contact-info-text">
                                 <span class="info-type">Locations</span>
-                                <span class="info-value">43+ Locations Across Tamil Nadu</span>
+                                <span class="info-value">120+ Outlets Across 4 States</span>
                             </div>
                         </div>
 
@@ -1902,13 +2339,13 @@
                             <div class="contact-info-icon">🕐</div>
                             <div class="contact-info-text">
                                 <span class="info-type">Store Hours</span>
-                                <span class="info-value">Daily: 10:00 AM – 7:30 PM</span>
+                                <span class="info-value">Daily: 7:00 AM – 12:00 PM</span>
                             </div>
                         </div>
 
                     </div>
 
-                    <!-- WHATSAPP BUTTON -->
+                <!-- WHATSAPP BUTTON -->
                     <a
                         href="https://wa.me/919942257422?text=Hi%20Kulfi%20Corner!%20I%20have%20an%20enquiry."
                         target="_blank"
@@ -2170,7 +2607,7 @@
                 <div class="footer-col">
                     <h4>Kulfi Formats</h4>
                     <ul class="footer-links">
-                        <li><a href="#our-kulfis" onclick="switchKulfiTab('stick')">Stick Kulfi (19 Flavours)</a></li>
+                        <li><a href="#our-kulfis" onclick="switchKulfiTab('stick')">Stick Kulfi (20 Flavours)</a></li>
                         <li><a href="#our-kulfis" onclick="switchKulfiTab('pot')">Pot Kulfi (Matka)</a></li>
                         <li><a href="#our-kulfis" onclick="switchKulfiTab('slice')">Slice Kulfi (Roll Cut)</a></li>
                         <li><a href="#our-kulfis" onclick="switchKulfiTab('tub')">Tub Kulfi (Family Packs)</a></li>
@@ -2181,9 +2618,17 @@
                 <div class="footer-col">
                     <h4>Get In Touch</h4>
                     <p class="footer-contact-text">
-                        <strong>Phone:</strong> +91 99422 57422<br>
+                        <strong>Main Business Address:</strong><br>
+                        No: 779, New Housing Unit,<br>
+                        Opposite to Serfoji College,<br>
+                        Trichy Highway,<br>
+                        Thanjavur - 613005.<br><br>
+                        <strong>Phone:</strong><br>
+                        <a href="tel:+919942257422" style="color:inherit;text-decoration:none;">+91 99422 57422</a><br>
+                        <a href="tel:+919840086782" style="color:inherit;text-decoration:none;">+91 9840086782</a><br>
+                        <a href="tel:+916374467520" style="color:inherit;text-decoration:none;">+91 6374467520</a><br>
                         <strong>Email:</strong> kulficorner.official@gmail.com<br>
-                        <strong>Hours:</strong> 10:00 AM – 7:30 PM
+                        <strong>Hours:</strong> 7:00 AM – 12:00 PM
                     </p>
                     <a
                         href="https://wa.me/919942257422?text=Hi%20Kulfi%20Corner!"

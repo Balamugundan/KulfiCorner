@@ -6,15 +6,15 @@
 const kulfis = {
 
     // =====================================================
-    // 1. STICK KULFI (19 CONFIRMED PRODUCTS)
+    // 1. STICK KULFI (20 CONFIRMED PRODUCTS)
     // =====================================================
 
     dryFruitsNuts: {
         number: "01",
         category: "Stick Kulfi",
         format: "stick",
-        name: "Dry Fruits & Nuts Kulfi – Large",
-        image: "Pista padam.png",
+        name: "Dry Fruits & Nuts Kulfi",
+        image: "Dry Fruits & Nuts.png",
         description: "A royal blend of rich creamy kulfi loaded with handpicked dry fruits and crunchy roasted nuts.",
         ingredients: "Pure full-cream milk, cashew nuts, almonds, pistachios, cardamom, sugar and natural extracts.",
         speciality: "Generously studded with crunchy roasted nuts in every bite for a truly rich, royal texture."
@@ -24,8 +24,8 @@ const kulfis = {
         number: "02",
         category: "Stick Kulfi",
         format: "stick",
-        name: "Paan Masala Kulfi – Large",
-        image: "Hero section.png",
+        name: "Paan Masala Kulfi",
+        image: "paan-masala-kulfi-50kb.png",
         description: "A refreshing after-meal dessert infused with authentic cooling flavours of traditional betel leaves and aromatic spices.",
         ingredients: "Pure full-cream milk, fresh paan extract, gulkand, fennel, cardamom and natural sweetness.",
         speciality: "Authentic refreshing paan flavour perfectly balancing sweetness with a cooling herbal finish."
@@ -36,7 +36,7 @@ const kulfis = {
         category: "Stick Kulfi",
         format: "stick",
         name: "Butterscotch Kulfi",
-        image: "Kesar.png",
+        image: "01-butterscotch-kulfi.png",
         description: "Rich traditional kulfi loaded with sweet caramelized butterscotch crunch and natural buttery aroma.",
         ingredients: "Pure full-cream milk, butterscotch pralines, brown sugar, cardamom and natural flavours.",
         speciality: "Irresistible contrast of velvety frozen kulfi and crispy golden butterscotch pralines."
@@ -46,8 +46,8 @@ const kulfis = {
         number: "04",
         category: "Stick Kulfi",
         format: "stick",
-        name: "Elaichi Special Kulfi – Large",
-        image: "Malai.png",
+        name: "Elaichi Special Kulfi",
+        image: "02-elaichi-special.png",
         description: "The timeless Indian classic infused with aromatic, hand-crushed green cardamom seeds and simmered cream.",
         ingredients: "Pure full-cream milk, freshly ground green cardamom, saffron strands, cream and sugar.",
         speciality: "Pure fragrant cardamom aroma that defines authentic royal Indian dessert heritage."
@@ -57,10 +57,10 @@ const kulfis = {
         number: "05",
         category: "Stick Kulfi",
         format: "stick",
-        name: "Alphonso Mango Malai Kulfi – Large",
-        image: "Kesar.png",
+        name: "Alphonso Mango Malai Kulfi",
+        image: "03-alphonso-mango-malai.png",
         description: "Crafted with the king of mangoes, combining luscious Alphonso mango pulp with thick slow-simmered malai.",
-        ingredients: "Pure full-cream milk, Alphonso mango pulp, condensed milk, cardamom and sugar.",
+        ingredients: "Pure full-cream milk, Alphonso mango pulp, Fresh milk, cardamom and sugar.",
         speciality: "Naturally sweet tropical richness of ripe Alphonso mangoes blended into slow-cooked malai."
     },
 
@@ -68,8 +68,8 @@ const kulfis = {
         number: "06",
         category: "Stick Kulfi",
         format: "stick",
-        name: "Litchi Kulfi – Large",
-        image: "Malai.png",
+        name: "Litchi Kulfi",
+        image: "04-litchi-kulfi.png",
         description: "A delightful, refreshing fusion of delicate litchi fruit sweetness and traditional creamy kulfi texture.",
         ingredients: "Pure full-cream milk, natural litchi pulp, cardamom, sugar and thick cream.",
         speciality: "Subtle fruity aroma and light natural sweetness for a refreshing gourmet experience."
@@ -79,8 +79,8 @@ const kulfis = {
         number: "07",
         category: "Stick Kulfi",
         format: "stick",
-        name: "Caramel Coffee Kulfi – Large",
-        image: "Pista padam.png",
+        name: "Caramel Coffee Kulfi",
+        image: "05-caramel-coffee.png",
         description: "A modern favourite pairing bold roasted South Indian coffee with sweet golden caramel ribbons.",
         ingredients: "Pure full-cream milk, premium roasted coffee extract, golden caramel, sugar and cream.",
         speciality: "Bold roasted coffee depth softened by sweet, velvety slow-cooked milk."
@@ -90,8 +90,8 @@ const kulfis = {
         number: "08",
         category: "Stick Kulfi",
         format: "stick",
-        name: "Strawberry Kulfi – Large",
-        image: "Hero section.png",
+        name: "Strawberry Kulfi",
+        image: "06-strawberry-kulfi.png",
         description: "Ripe, fragrant strawberry essence blended harmoniously with thick slow-simmered Indian kulfi.",
         ingredients: "Pure full-cream milk, natural strawberry fruit blend, cream, cardamom and sugar.",
         speciality: "Vibrant fruit flavour with a wonderfully smooth, velvety pink kulfi finish."
@@ -101,8 +101,8 @@ const kulfis = {
         number: "09",
         category: "Stick Kulfi",
         format: "stick",
-        name: "Tender Coconut Kulfi – Large",
-        image: "Malai.png",
+        name: "Tender Coconut Kulfi",
+        image: "07-tender-coconut.png",
         description: "Inspired by coastal South India, made with freshly grated tender coconut malai and natural coconut essence.",
         ingredients: "Pure full-cream milk, fresh tender coconut malai, natural coconut extract and sugar.",
         speciality: "Naturally refreshing tender coconut bits giving a soothing, light texture in every bite."
@@ -112,8 +112,8 @@ const kulfis = {
         number: "10",
         category: "Stick Kulfi",
         format: "stick",
-        name: "Malai Kulfi – Large",
-        image: "Malai.png",
+        name: "Malai Kulfi",
+        image: "08-malai-kulfi.png",
         description: "A rich and creamy traditional kulfi made with pure milk. Slow preparation gives it a smooth texture and authentic Indian taste.",
         ingredients: "Pure milk, sugar, cardamom, cream and selected natural ingredients.",
         speciality: "Our classic signature flavour. Simple, creamy and made for people who love traditional kulfi."
@@ -123,8 +123,8 @@ const kulfis = {
         number: "11",
         category: "Stick Kulfi",
         format: "stick",
-        name: "Kesar Khajoor Kulfi – Large",
-        image: "Kesar.png",
+        name: "Kesar Khajoor Kulfi",
+        image: "09-kesar-khajoor.png",
         description: "Rich natural dates (khajoor) paired with fragrant royal saffron and thick slow-boiled milk.",
         ingredients: "Pure full-cream milk, premium Arabian dates, Kashmiri saffron, cardamom and sugar.",
         speciality: "Deep earthy date sweetness combined with the regal aroma of pure saffron strands."
@@ -134,30 +134,30 @@ const kulfis = {
         number: "12",
         category: "Stick Kulfi",
         format: "stick",
-        name: "Shahi Gulab / Gulkand Kulfi – Large",
-        image: "Hero section.png",
+        name: "Shahi Gulab / Gulkand Kulfi",
+        image: "10-shahi-gulab-gulkand.png",
         description: "A royal blend infused with sun-cooked Damascus rose petal preserve (gulkand) and pure floral essence.",
         ingredients: "Pure full-cream milk, organic gulkand, rose water, cardamom and sugar.",
         speciality: "A fragrant, naturally cooling delicacy inspired by classic royal Indian banquets."
     },
 
-    paneerRose: {
+    oreoKulfi: {
         number: "13",
         category: "Stick Kulfi",
         format: "stick",
-        name: "Paneer Rose Petals Kulfi – Large",
-        image: "Malai.png",
-        description: "Soft cottage cheese (paneer) crumbles infused with fragrant rose petals and rich condensed milk.",
-        ingredients: "Pure full-cream milk, soft paneer, edible rose petals, cardamom and sugar.",
-        speciality: "Unique melt-in-mouth texture with delicate floral undertones."
+        name: "Oreo Kulfi",
+        image: "11-oreo-kulfi.png",
+        description: "A delightful fusion of rich creamy kulfi with crunchy Oreo cookie crumbles blended in every bite.",
+        ingredients: "Pure full-cream milk, Oreo cookie crumbles, cream, sugar and natural flavours.",
+        speciality: "Irresistible crunch of Oreo cookies perfectly paired with our dense, slow-cooked kulfi base."
     },
 
     blackCurrant: {
         number: "14",
         category: "Stick Kulfi",
         format: "stick",
-        name: "Black Currant Kulfi – Large",
-        image: "Hero section.png",
+        name: "Black Currant Kulfi",
+        image: "12-black-currant.png",
         description: "Tangy-sweet wild black currants blended seamlessly into rich, creamy traditional kulfi.",
         ingredients: "Pure full-cream milk, wild black currant fruit crush, cream and sugar.",
         speciality: "Zesty berry notes perfectly balancing the rich density of slow-reduced milk."
@@ -167,8 +167,8 @@ const kulfis = {
         number: "15",
         category: "Stick Kulfi",
         format: "stick",
-        name: "Chocolate Kulfi – Large",
-        image: "Pista padam.png",
+        name: "Chocolate Kulfi",
+        image: "13-chocolate-kulfi.png",
         description: "A decadent fusion of premium rich cocoa and dense, slow-cooked Indian kulfi cream.",
         ingredients: "Pure full-cream milk, rich cocoa solids, dark chocolate blend, sugar and cream.",
         speciality: "Deep chocolate indulgence meeting traditional dense rabri-style texture."
@@ -178,8 +178,8 @@ const kulfis = {
         number: "16",
         category: "Stick Kulfi",
         format: "stick",
-        name: "Pista Badam Kulfi – Large",
-        image: "Pista padam.png",
+        name: "Pista Badam Kulfi",
+        image: "14-pista-badam.png",
         description: "Creamy kulfi enriched with premium pistachios and almonds for a delicious nutty flavour.",
         ingredients: "Pure milk, pistachios, almonds, sugar, cardamom and natural ingredients.",
         speciality: "A rich nut-filled kulfi combining the flavour of pistachios and almonds."
@@ -189,8 +189,8 @@ const kulfis = {
         number: "17",
         category: "Stick Kulfi",
         format: "stick",
-        name: "Royal Kesar Pista – Large",
-        image: "Kesar pista .png",
+        name: "Royal Kesar Pista",
+        image: "15-royal-kesar-pista.png",
         description: "A delicious blend of aromatic saffron and crunchy pistachios with a smooth traditional kulfi base.",
         ingredients: "Pure milk, saffron, pistachios, sugar, cardamom and natural ingredients.",
         speciality: "The perfect balance of saffron aroma and pistachio richness in every bite."
@@ -200,8 +200,8 @@ const kulfis = {
         number: "18",
         category: "Stick Kulfi",
         format: "stick",
-        name: "Kesar Badam – Large",
-        image: "Kesar.png",
+        name: "Kesar Badam",
+        image: "16-kesar-badam.png",
         description: "A luxurious combination of fragrant saffron and premium almonds blended into rich and creamy kulfi.",
         ingredients: "Pure milk, saffron, almonds, sugar, cardamom and natural ingredients.",
         speciality: "Premium saffron and crunchy almonds give this kulfi its rich aroma and distinctive taste."
@@ -212,10 +212,21 @@ const kulfis = {
         category: "Stick Kulfi",
         format: "stick",
         name: "Pinky Guava Kulfi",
-        image: "Hero section.png",
+        image: "17-pinky-guava-kulfi.png",
         description: "A tropical sensation made from ripe pink guava pulp with a hint of mild masala sweetness.",
         ingredients: "Pure full-cream milk, ripe pink guava pulp, cream, subtle spice salt and sugar.",
         speciality: "Authentic tropical pink guava punch with a creamy frozen kulfi twist."
+    },
+
+    kitkatKulfi: {
+        number: "20",
+        category: "Stick Kulfi",
+        format: "stick",
+        name: "KitKat Kulfi",
+        image: "18-kitkat-kulfi.png",
+        description: "Creamy traditional kulfi meets the iconic crispy wafer layers of KitKat in this indulgent frozen treat.",
+        ingredients: "Pure full-cream milk, KitKat wafer pieces, chocolate, cream and sugar.",
+        speciality: "Crispy KitKat wafer bits hidden inside dense, creamy kulfi for a satisfying chocolatey crunch."
     },
 
     // =====================================================
@@ -227,7 +238,7 @@ const kulfis = {
         category: "Pot Kulfi",
         format: "pot",
         name: "Pot Kulfi",
-        image: "Hero section.png",
+        image: "pot-kulfi-card.png",
         description: "Traditional slow-cooked kulfi served in an authentic earthen clay pot (matka) for natural cool retention and rustic aroma.",
         ingredients: "Pure full-cream milk, Kashmiri saffron, almonds, pistachios, cardamom and sugar.",
         speciality: "The earthen pot imparts a distinctive natural earthy aroma that elevates the rich, creamy kulfi."

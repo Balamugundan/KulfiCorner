@@ -1735,3 +1735,40 @@ html {
     }
 }
 
+
+
+/* Image Quality & Sizing Mobile Overrides */
+@media (max-width: 768px) {
+    .format-icon img {
+        width: 36px;
+        height: 36px;
+    }
+    .event-feat-icon img {
+        width: 26px;
+        height: 26px;
+    }
+    .feat-inline-icon {
+        width: 18px;
+        height: 18px;
+        vertical-align: -3px;
+        margin-right: 6px;
+    }
+    .tab-inline-icon {
+        width: 18px;
+        height: 18px;
+    }
+}
+
+
+/* State Cards Responsive Photo Heights */
+@media (max-width: 768px) {
+    .state-photo-wrap {
+        height: 105px;
+    }
+}
+
+@media (max-width: 480px) {
+    .state-photo-wrap {
+        height: 110px;
+    }
+}

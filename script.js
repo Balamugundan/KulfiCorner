@@ -4,7 +4,7 @@
    ========================================================================== */
 
 /* Global Category / Format Switcher */
-window.switchKulfiTab = function (format) {
+window.switchKulfiTab = function (format, shouldScroll) {
     // 1. Update Tab Buttons
     const tabBtns = document.querySelectorAll('.tab-btn');
     tabBtns.forEach(function (btn) {
@@ -43,6 +43,19 @@ window.switchKulfiTab = function (format) {
                 el.classList.add('is-visible');
             }, Math.min(index * 35, 250));
         });
+    }
+
+    // 4. Smooth scroll to the product section (only when called from format-card buttons)
+    if (shouldScroll) {
+        var scrollTarget = document.querySelector('.category-tabs-container');
+        if (!scrollTarget) scrollTarget = document.getElementById('kulfiTabs');
+        if (!scrollTarget && targetPanel) scrollTarget = targetPanel;
+        if (scrollTarget) {
+            var navbar = document.querySelector('.navbar');
+            var navH = navbar ? navbar.offsetHeight : 80;
+            var top = scrollTarget.getBoundingClientRect().top + window.pageYOffset - navH - 16;
+            window.scrollTo({ top: top, behavior: 'smooth' });
+        }
     }
 };
 
@@ -215,7 +228,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     /* ==========================================================================
        5. STORE LOCATIONS INTERACTIVITY & SEARCH
-       Single Data Source: window.KULFI_LOCATIONS (43 Current + 11 Upcoming = 54)
+       Single Data Source: window.KULFI_LOCATIONS (53 Current + 5 Upcoming = 58)
        ========================================================================== */
 
     const searchInput = document.getElementById("locSearchInput");
@@ -230,8 +243,32 @@ document.addEventListener("DOMContentLoaded", function () {
     const viewAllLocBtn = document.getElementById("viewAllLocBtn");
     const allCards = document.querySelectorAll(".loc-card");
 
+    // Automatically calculate and update displayed counts from single source of data
+    if (window.KULFI_LOCATIONS) {
+        const curCount = Array.isArray(window.KULFI_LOCATIONS.current) ? window.KULFI_LOCATIONS.current.length : 0;
+        const upCount = Array.isArray(window.KULFI_LOCATIONS.upcoming) ? window.KULFI_LOCATIONS.upcoming.length : 0;
+        const totCount = curCount + upCount;
+
+        const totalPill = document.querySelector(".store-loc-label .store-count-pill");
+        if (totalPill) totalPill.textContent = totCount + " TOTAL";
+
+        const currentPill = document.querySelector("#currentGroup .store-count-pill");
+        if (currentPill) currentPill.textContent = curCount.toString();
+
+        const upcomingPill = document.querySelector("#upcomingGroup .store-count-pill");
+        if (upcomingPill) upcomingPill.textContent = upCount.toString();
+    }
+
     let isCurrentExpanded = false;
     let isUpcomingExpanded = false;
+
+    // Check if upcoming has extras; if all fit initial view, hide button
+    if (upcomingGroupEl && upcomingViewAllWrap) {
+        const upcomingExtras = upcomingGroupEl.querySelectorAll(".loc-card.loc-extra");
+        if (upcomingExtras.length === 0) {
+            upcomingViewAllWrap.style.display = "none";
+        }
+    }
 
     // Toggle Current Locations (Initial 12 -> 43 -> 12)
     if (viewAllCurrentBtn) {
@@ -544,12 +581,17 @@ document.addEventListener("DOMContentLoaded", function () {
 
             const payload = {
                 access_key: WEB3FORMS_ACCESS_KEY,
+                to: "kulficorner.official@gmail.com",
+                recipient: "kulficorner.official@gmail.com",
                 subject: "New Customer Review - Kulfi Corner",
                 from_name: "Kulfi Corner Website",
+                "Customer Name": name,
+                "Selected Star Rating": ratingText,
+                "Customer Review": message,
                 name: name,
                 rating: ratingText,
                 review: message,
-                message: `KULFI CORNER — CUSTOMER REVIEW\n\nName: ${name}\nRating: ${ratingText}\nReview: ${message}`
+                message: `KULFI CORNER — CUSTOMER REVIEW\n\nCustomer Name: ${name}\nSelected Star Rating: ${ratingText}\nCustomer Review: ${message}`
             };
 
             try {
