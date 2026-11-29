@@ -780,8 +780,143 @@ document.addEventListener("DOMContentLoaded", function () {
                 }
             });
         }, { threshold: 0.1 });
-        
         processSteps.forEach(step => processObserver.observe(step));
+    } 
+    /* ==========================================================================
+       8. ADVANCED UI/UX: FLAVOUR LIVE SEARCH & CATEGORY PILLS FILTER
+       ========================================================================== */
+    const flavourSearchInput = document.getElementById("flavourSearchInput");
+    const flavourSearchClear = document.getElementById("flavourSearchClear");
+    const flavourPills = document.querySelectorAll(".flavour-pill");
+    const stickGrid = document.getElementById("stickKulfiGrid");
+    const flavourNoResults = document.getElementById("flavourNoResults");
+    const flavourResetLink = document.getElementById("flavourResetLink");
+
+    let currentFlavourCat = "all";
+    let currentFlavourQuery = "";
+
+    function filterFlavours() {
+        if (!stickGrid) return;
+        const cards = stickGrid.querySelectorAll(".kulfi-card");
+        let visibleCount = 0;
+
+        cards.forEach(function (card) {
+            const cat = card.getAttribute("data-flavour-cat") || "";
+            const name = card.getAttribute("data-flavour-name") || "";
+            const textContent = card.textContent.toLowerCase();
+
+            const matchesCat = currentFlavourCat === "all" || cat === currentFlavourCat;
+            const matchesQuery = !currentFlavourQuery || name.includes(currentFlavourQuery) || textContent.includes(currentFlavourQuery);
+
+            if (matchesCat && matchesQuery) {
+                card.style.display = "";
+                card.classList.add("is-visible");
+                visibleCount++;
+            } else {
+                card.style.display = "none";
+            }
+        });
+
+        if (flavourNoResults) {
+            flavourNoResults.style.display = visibleCount === 0 ? "block" : "none";
+        }
     }
 
-})();
+    if (flavourSearchInput) {
+        flavourSearchInput.addEventListener("input", function () {
+            currentFlavourQuery = this.value.trim().toLowerCase();
+            if (flavourSearchClear) {
+                flavourSearchClear.style.display = currentFlavourQuery ? "flex" : "none";
+            }
+            filterFlavours();
+        });
+    }
+
+    if (flavourSearchClear) {
+        flavourSearchClear.addEventListener("click", function () {
+            if (flavourSearchInput) {
+                flavourSearchInput.value = "";
+                currentFlavourQuery = "";
+                flavourSearchClear.style.display = "none";
+                flavourSearchInput.focus();
+                filterFlavours();
+            }
+        });
+    }
+
+    flavourPills.forEach(function (pill) {
+        pill.addEventListener("click", function () {
+            flavourPills.forEach(function (p) { p.classList.remove("active"); });
+            this.classList.add("active");
+            currentFlavourCat = this.getAttribute("data-filter") || "all";
+            filterFlavours();
+        });
+    });
+
+    if (flavourResetLink) {
+        flavourResetLink.addEventListener("click", function () {
+            if (flavourSearchInput) flavourSearchInput.value = "";
+            currentFlavourQuery = "";
+            currentFlavourCat = "all";
+            if (flavourSearchClear) flavourSearchClear.style.display = "none";
+            flavourPills.forEach(function (p) {
+                p.classList.toggle("active", p.getAttribute("data-filter") === "all");
+            });
+            filterFlavours();
+        });
+    }
+
+    /* ==========================================================================
+       9. READING PROGRESS BAR & FLOATING BACK TO TOP
+       ========================================================================== */
+    const scrollBar = document.getElementById("scrollProgressBar");
+    const backToTopBtn = document.getElementById("backToTopBtn");
+
+    window.addEventListener("scroll", function () {
+        const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
+        const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        const scrolled = height > 0 ? (winScroll / height) * 100 : 0;
+
+        if (scrollBar) {
+            scrollBar.style.width = scrolled + "%";
+        }
+
+        if (backToTopBtn) {
+            if (winScroll > 400) {
+                backToTopBtn.classList.add("show");
+            } else {
+                backToTopBtn.classList.remove("show");
+            }
+        }
+    }, { passive: true });
+
+    if (backToTopBtn) {
+        backToTopBtn.addEventListener("click", function () {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+    }
+
+    /* ==========================================================================
+       10. GLOBAL TOAST NOTIFICATION & ONE-TAP COPY
+       ========================================================================== */
+    const toastEl = document.getElementById("kcToast");
+    let toastTimeout = null;
+
+    function showKcToast(message) {
+        if (!toastEl) return;
+        toastEl.textContent = message;
+        toastEl.classList.add("show");
+        if (toastTimeout) clearTimeout(toastTimeout);
+        toastTimeout = setTimeout(function () {
+            toastEl.classList.remove("show");
+        }, 3200);
+    }
+    window.showKcToast = showKcToast;
+
+    // Enhance phone numbers and address with one-tap copy
+    const phoneLinks = document.querySelectorAll(".contact-phone-links a, .contact-info-item a[href^='tel:']");
+    phoneLinks.forEach(function (link) {
+        link.title = "Click to call or copy";
+    });
+
+});

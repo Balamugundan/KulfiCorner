@@ -6,24 +6,40 @@
     <!-- Basic Settings -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kulfi Corner — Authentic Indian Kulfi</title>
+    <title>Kulfi Corner — Authentic Indian Kulfi | 20+ Flavours Across South India</title>
+
+    <!-- SEO Meta -->
+    <meta name="description" content="Kulfi Corner offers authentic Indian kulfi in 20+ flavours across Stick, Pot, Slice and Tub formats. Made with pure milk and natural ingredients. 120+ outlets across South India.">
+    <meta name="theme-color" content="#D9541E">
+    <meta property="og:title" content="Kulfi Corner — Authentic Indian Kulfi">
+    <meta property="og:description" content="Traditional kulfi made with pure milk and natural ingredients. 20+ flavours, 120+ outlets across South India.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_IN">
+    <link rel="canonical" href="https://kulfi-corner.vercel.app/">
+
+    <!-- Preload critical assets -->
+    <link rel="preload" as="image" href="KULF CORNER.png">
+    <link rel="preload" as="image" href="Hero section.png">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@400;500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Poppins:wght@400;500;600;700&display=swap"
         rel="stylesheet"
     >
 
     <!-- Main Stylesheet -->
     <link rel="stylesheet" href="./style.css">
     <link rel="stylesheet" href="./mobile.css">
+    <link rel="stylesheet" href="./premium-enhancements.css">
+    <link rel="stylesheet" href="./premium-mobile.css">
 
 </head>
 
 
 <body>
+    <div id="scrollProgressBar" class="scroll-progress-bar" aria-hidden="true"></div>
 
 
     <!-- =====================================
@@ -46,7 +62,7 @@
             <!-- DESKTOP NAVIGATION -->
             <nav class="nav-menu" id="navMenu">
                 <a href="#home" class="nav-link active">HOME</a>
-                <a href="#our-kulfis" class="nav-link">OUR KULFIS</a>
+                <a href="#our-kulfis" class="nav-link">OUR PRODUCTS</a>
                 <a href="#our-story" class="nav-link">OUR STORY</a>
                 <a href="#how-we-make" class="nav-link">HOW WE MAKE</a>
                 <a href="#store" class="nav-link">STORE</a>
@@ -105,7 +121,7 @@
                 <div class="hero-buttons">
 
                     <a href="#our-kulfis" class="hero-btn primary-btn">
-                        EXPLORE PRODUCTS
+                        EXPLORE OUR PRODUCTS
                     </a>
 
                     <a href="#our-story" class="hero-btn secondary-btn">
@@ -175,7 +191,7 @@
                 <!-- FORMAT 1: STICK KULFI -->
                 <div class="format-card" data-target-tab="stick">
                     <div class="format-card-icon-wrap">
-                        <span class="format-icon"><img src="stick.png" alt="Stick Kulfi"></span>
+                        <span class="format-icon"><img src="stick.png" alt="Stick Kulfi" loading="lazy"></span>
                         <span class="format-count-badge">20 Flavours</span>
                     </div>
                     <h3>Stick Kulfi</h3>
@@ -188,7 +204,7 @@
                 <!-- FORMAT 2: POT KULFI -->
                 <div class="format-card" data-target-tab="pot">
                     <div class="format-card-icon-wrap">
-                        <span class="format-icon"><img src="pot.png" alt="Pot Kulfi"></span>
+                        <span class="format-icon"><img src="pot.png" alt="Pot Kulfi" loading="lazy"></span>
                         <span class="format-count-badge">Earthen Matka</span>
                     </div>
                     <h3>Pot Kulfi</h3>
@@ -201,7 +217,7 @@
                 <!-- FORMAT 3: SLICE KULFI -->
                 <div class="format-card" data-target-tab="slice">
                     <div class="format-card-icon-wrap">
-                        <span class="format-icon"><img src="slice.png" alt="Slice Kulfi"></span>
+                        <span class="format-icon"><img src="slice.png" alt="Slice Kulfi" loading="lazy"></span>
                         <span class="format-count-badge">Classic Roll</span>
                     </div>
                     <h3>Slice Kulfi</h3>
@@ -214,7 +230,7 @@
                 <!-- FORMAT 4: TUB KULFI -->
                 <div class="format-card" data-target-tab="tub">
                     <div class="format-card-icon-wrap">
-                        <span class="format-icon"><img src="tub.png" alt="Tub Kulfi"></span>
+                        <span class="format-icon"><img src="tub.png" alt="Tub Kulfi" loading="lazy"></span>
                         <span class="format-count-badge">Family Pack</span>
                     </div>
                     <h3>Tub Kulfi</h3>
@@ -231,16 +247,16 @@
             <div class="category-tabs-container reveal">
                 <div class="category-tabs" id="kulfiTabs" role="tablist">
                     <button class="tab-btn active" data-format="stick" onclick="switchKulfiTab('stick')">
-                        <img src="stick.png" alt="Stick Kulfi" class="tab-inline-icon"> STICK KULFI <span class="tab-count">(20)</span>
+                        <img src="stick.png" alt="Stick Kulfi" class="tab-inline-icon" loading="lazy"> STICK KULFI <span class="tab-count">(20)</span>
                     </button>
                     <button class="tab-btn" data-format="pot" onclick="switchKulfiTab('pot')">
-                        <img src="pot.png" alt="Pot Kulfi" class="tab-inline-icon"> POT KULFI
+                        <img src="pot.png" alt="Pot Kulfi" class="tab-inline-icon" loading="lazy"> POT KULFI
                     </button>
                     <button class="tab-btn" data-format="slice" onclick="switchKulfiTab('slice')">
-                        <img src="slice.png" alt="Slice Kulfi" class="tab-inline-icon"> SLICE KULFI
+                        <img src="slice.png" alt="Slice Kulfi" class="tab-inline-icon" loading="lazy"> SLICE KULFI
                     </button>
                     <button class="tab-btn" data-format="tub" onclick="switchKulfiTab('tub')">
-                        <img src="tub.png" alt="Tub Kulfi" class="tab-inline-icon"> TUB KULFI
+                        <img src="tub.png" alt="Tub Kulfi" class="tab-inline-icon" loading="lazy"> TUB KULFI
                     </button>
                 </div>
             </div>
@@ -258,12 +274,30 @@
                     <span></span>
                 </div>
 
-                <div class="kulfi-grid">
+                <div class="flavour-filter-wrap reveal">
+                    <div class="flavour-search-bar">
+                        <svg class="flavour-search-icon" viewBox="0 0 24 24" fill="none" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2.2"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+                        <input type="text" id="flavourSearchInput" class="flavour-search-input" placeholder="Search stick flavours (e.g. Kesar, Malai, Mango, Pista, Oreo...)" aria-label="Search flavours">
+                        <button type="button" id="flavourSearchClear" class="flavour-search-clear" aria-label="Clear filter" style="display:none;">✕</button>
+                    </div>
+                    <div class="flavour-pills" role="group" aria-label="Flavour Categories">
+                        <button type="button" class="flavour-pill active" data-filter="all">All (20)</button>
+                        <button type="button" class="flavour-pill" data-filter="royal">👑 Royal & Nuts</button>
+                        <button type="button" class="flavour-pill" data-filter="classic">🥛 Classic & Heritage</button>
+                        <button type="button" class="flavour-pill" data-filter="fruit">🍓 Fruit & Exotic</button>
+                        <button type="button" class="flavour-pill" data-filter="modern">🍫 Modern Crunch</button>
+                    </div>
+                    <div id="flavourNoResults" class="flavour-no-results" style="display:none;">
+                        No flavours matching your search. <button type="button" class="flavour-reset-link" id="flavourResetLink">View all 20 flavours</button>
+                    </div>
+                </div>
+
+                <div class="kulfi-grid" id="stickKulfiGrid">
 
                     <!-- 01 DRY FRUITS & NUTS -->
                     <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="Dry Fruits & Nuts.png" alt="Dry Fruits & Nuts Kulfi">
+                            <img src="Dry Fruits & Nuts.png" alt="Dry Fruits & Nuts Kulfi" loading="lazy">
                             <span class="kulfi-tag">ROYAL CRUNCH</span>
                         </div>
                         <div class="kulfi-details">
@@ -282,7 +316,7 @@
                     <!-- 02 PAAN MASALA -->
                     <div class="kulfi-card reveal reveal-delay-2">
                         <div class="kulfi-photo">
-                            <img src="paan-masala-kulfi-50kb.png" alt="Paan Masala Kulfi">
+                            <img src="paan-masala-kulfi-50kb.png" alt="Paan Masala Kulfi" loading="lazy">
                             <span class="kulfi-tag">HERBAL REFRESH</span>
                         </div>
                         <div class="kulfi-details">
@@ -301,7 +335,7 @@
                     <!-- 03 BUTTERSCOTCH -->
                     <div class="kulfi-card reveal reveal-delay-3">
                         <div class="kulfi-photo">
-                            <img src="01-butterscotch-kulfi.png" alt="Butterscotch Kulfi">
+                            <img src="01-butterscotch-kulfi.png" alt="Butterscotch Kulfi" loading="lazy">
                             <span class="kulfi-tag">SWEET CRUNCH</span>
                         </div>
                         <div class="kulfi-details">
@@ -320,7 +354,7 @@
                     <!-- 04 ELAICHI SPECIAL -->
                     <div class="kulfi-card reveal reveal-delay-4">
                         <div class="kulfi-photo">
-                            <img src="02-elaichi-special.png" alt="Elaichi Special Kulfi">
+                            <img src="02-elaichi-special.png" alt="Elaichi Special Kulfi" loading="lazy">
                             <span class="kulfi-tag">HERITAGE CLASSIC</span>
                         </div>
                         <div class="kulfi-details">
@@ -339,7 +373,7 @@
                     <!-- 05 ALPHONSO MANGO MALAI -->
                     <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="03-alphonso-mango-malai.png" alt="Alphonso Mango Malai Kulfi">
+                            <img src="03-alphonso-mango-malai.png" alt="Alphonso Mango Malai Kulfi" loading="lazy">
                             <span class="kulfi-tag">SEASONAL FAVORITE</span>
                         </div>
                         <div class="kulfi-details">
@@ -358,7 +392,7 @@
                     <!-- 06 LITCHI -->
                     <div class="kulfi-card reveal reveal-delay-2">
                         <div class="kulfi-photo">
-                            <img src="04-litchi-kulfi.png" alt="Litchi Kulfi">
+                            <img src="04-litchi-kulfi.png" alt="Litchi Kulfi" loading="lazy">
                             <span class="kulfi-tag">GOURMET TWIST</span>
                         </div>
                         <div class="kulfi-details">
@@ -377,7 +411,7 @@
                     <!-- 07 CARAMEL COFFEE -->
                     <div class="kulfi-card reveal reveal-delay-3">
                         <div class="kulfi-photo">
-                            <img src="05-caramel-coffee.png" alt="Caramel Coffee Kulfi">
+                            <img src="05-caramel-coffee.png" alt="Caramel Coffee Kulfi" loading="lazy">
                             <span class="kulfi-tag">MODERN BLEND</span>
                         </div>
                         <div class="kulfi-details">
@@ -396,7 +430,7 @@
                     <!-- 08 STRAWBERRY -->
                     <div class="kulfi-card reveal reveal-delay-4">
                         <div class="kulfi-photo">
-                            <img src="06-strawberry-kulfi.png" alt="Strawberry Kulfi">
+                            <img src="06-strawberry-kulfi.png" alt="Strawberry Kulfi" loading="lazy">
                             <span class="kulfi-tag">FRUITY DELIGHT</span>
                         </div>
                         <div class="kulfi-details">
@@ -415,7 +449,7 @@
                     <!-- 09 TENDER COCONUT -->
                     <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="07-tender-coconut.png" alt="Tender Coconut Kulfi">
+                            <img src="07-tender-coconut.png" alt="Tender Coconut Kulfi" loading="lazy">
                             <span class="kulfi-tag">COASTAL SPECIAL</span>
                         </div>
                         <div class="kulfi-details">
@@ -434,7 +468,7 @@
                     <!-- 10 MALAI -->
                     <div class="kulfi-card reveal reveal-delay-2">
                         <div class="kulfi-photo">
-                            <img src="08-malai-kulfi.png" alt="Malai Kulfi">
+                            <img src="08-malai-kulfi.png" alt="Malai Kulfi" loading="lazy">
                             <span class="kulfi-tag">BEST SELLER</span>
                         </div>
                         <div class="kulfi-details">
@@ -453,7 +487,7 @@
                     <!-- 11 KESAR KHAJOOR -->
                     <div class="kulfi-card reveal reveal-delay-3">
                         <div class="kulfi-photo">
-                            <img src="09-kesar-khajoor.png" alt="Kesar Khajoor Kulfi">
+                            <img src="09-kesar-khajoor.png" alt="Kesar Khajoor Kulfi" loading="lazy">
                             <span class="kulfi-tag">ROYAL BLEND</span>
                         </div>
                         <div class="kulfi-details">
@@ -472,7 +506,7 @@
                     <!-- 12 SHAHI GULAB / GULKAND -->
                     <div class="kulfi-card reveal reveal-delay-4">
                         <div class="kulfi-photo">
-                            <img src="10-shahi-gulab-gulkand.png" alt="Shahi Gulab Kulfi">
+                            <img src="10-shahi-gulab-gulkand.png" alt="Shahi Gulab Kulfi" loading="lazy">
                             <span class="kulfi-tag">FLORAL ESSENCE</span>
                         </div>
                         <div class="kulfi-details">
@@ -491,7 +525,7 @@
                     <!-- 13 OREO KULFI -->
                     <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="11-oreo-kulfi.png" alt="Oreo Kulfi">
+                            <img src="11-oreo-kulfi.png" alt="Oreo Kulfi" loading="lazy">
                             <span class="kulfi-tag">COOKIE CRUNCH</span>
                         </div>
                         <div class="kulfi-details">
@@ -510,7 +544,7 @@
                     <!-- 14 BLACK CURRANT -->
                     <div class="kulfi-card reveal reveal-delay-2">
                         <div class="kulfi-photo">
-                            <img src="12-black-currant.png" alt="Black Currant Kulfi">
+                            <img src="12-black-currant.png" alt="Black Currant Kulfi" loading="lazy">
                             <span class="kulfi-tag">EXOTIC BERRY</span>
                         </div>
                         <div class="kulfi-details">
@@ -529,7 +563,7 @@
                     <!-- 15 CHOCOLATE -->
                     <div class="kulfi-card reveal reveal-delay-3">
                         <div class="kulfi-photo">
-                            <img src="13-chocolate-kulfi.png" alt="Chocolate Kulfi">
+                            <img src="13-chocolate-kulfi.png" alt="Chocolate Kulfi" loading="lazy">
                             <span class="kulfi-tag">INDULGENT COCOA</span>
                         </div>
                         <div class="kulfi-details">
@@ -548,7 +582,7 @@
                     <!-- 16 PISTA BADAM -->
                     <div class="kulfi-card reveal reveal-delay-4">
                         <div class="kulfi-photo">
-                            <img src="14-pista-badam.png" alt="Pista Badam Kulfi">
+                            <img src="14-pista-badam.png" alt="Pista Badam Kulfi" loading="lazy">
                             <span class="kulfi-tag">NUT ENRICHED</span>
                         </div>
                         <div class="kulfi-details">
@@ -567,7 +601,7 @@
                     <!-- 17 ROYAL KESAR PISTA -->
                     <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="15-royal-kesar-pista.png" alt="Royal Kesar Pista Kulfi">
+                            <img src="15-royal-kesar-pista.png" alt="Royal Kesar Pista Kulfi" loading="lazy">
                             <span class="kulfi-tag">PREMIUM SAFFRON</span>
                         </div>
                         <div class="kulfi-details">
@@ -586,7 +620,7 @@
                     <!-- 18 KESAR BADAM -->
                     <div class="kulfi-card reveal reveal-delay-2">
                         <div class="kulfi-photo">
-                            <img src="16-kesar-badam.png" alt="Kesar Badam Kulfi">
+                            <img src="16-kesar-badam.png" alt="Kesar Badam Kulfi" loading="lazy">
                             <span class="kulfi-tag">POPULAR</span>
                         </div>
                         <div class="kulfi-details">
@@ -605,7 +639,7 @@
                     <!-- 19 PINKY GUAVA -->
                     <div class="kulfi-card reveal reveal-delay-3">
                         <div class="kulfi-photo">
-                            <img src="17-pinky-guava-kulfi.png" alt="Pinky Guava Kulfi">
+                            <img src="17-pinky-guava-kulfi.png" alt="Pinky Guava Kulfi" loading="lazy">
                             <span class="kulfi-tag">TROPICAL PUNCH</span>
                         </div>
                         <div class="kulfi-details">
@@ -624,7 +658,7 @@
                     <!-- 20 KITKAT KULFI -->
                     <div class="kulfi-card reveal reveal-delay-4">
                         <div class="kulfi-photo">
-                            <img src="18-kitkat-kulfi.png" alt="KitKat Kulfi">
+                            <img src="18-kitkat-kulfi.png" alt="KitKat Kulfi" loading="lazy">
                             <span class="kulfi-tag">WAFER DELIGHT</span>
                         </div>
                         <div class="kulfi-details">
@@ -662,7 +696,7 @@
                     <!-- CONFIRMED POT KULFI PRODUCT CARD -->
                     <div class="kulfi-card">
                         <div class="kulfi-photo">
-                            <img src="pot-kulfi-card.png" alt="Authentic Matka Pot Kulfi">
+                            <img src="pot-kulfi-card.png" alt="Authentic Matka Pot Kulfi" loading="lazy">
                             <span class="kulfi-tag">CLAY MATKA</span>
                         </div>
                         <div class="kulfi-details">
@@ -687,9 +721,9 @@
                             The natural clay infuses a rustic earthy aroma that elevates the sweetness and keeps the dessert delightfully cool.
                         </p>
                         <div class="editorial-features">
-                            <div><img src="pot.png" alt="Earthen Pot" class="feat-inline-icon"> Traditional Earthen Pots</div>
-                            <div><img src="why-ingredients.png" alt="Saffron & Nuts" class="feat-inline-icon"> Infused with Saffron & Nuts</div>
-                            <div><img src="step-04-freeze.png" alt="Cool Retention" class="feat-inline-icon"> Natural Cool Retention</div>
+                            <div><img src="pot.png" alt="Earthen Pot" class="feat-inline-icon" loading="lazy"> Traditional Earthen Pots</div>
+                            <div><img src="why-ingredients.png" alt="Saffron & Nuts" class="feat-inline-icon" loading="lazy"> Infused with Saffron & Nuts</div>
+                            <div><img src="step-04-freeze.png" alt="Cool Retention" class="feat-inline-icon" loading="lazy"> Natural Cool Retention</div>
                         </div>
                         <a href="#contact" class="editorial-enquiry-btn">ENQUIRE FOR POT KULFI</a>
                     </div>
@@ -720,9 +754,9 @@
                             Crafted in traditional cylindrical moulds, our Slice Kulfis are served by slicing the chilled log into thick, velvety round discs, garnished generously with slivered pistachios, almonds, and rose syrup. Perfect for catering, dinner parties, and special dessert platters.
                         </p>
                         <div class="editorial-features">
-                            <div><img src="slice.png" alt="Roll-Cut Slices" class="feat-inline-icon"> Traditional Roll-Cut Slices</div>
-                            <div><img src="why-flavours.png" alt="Classic Flavours" class="feat-inline-icon"> Classic Malai, Pista & Dry Fruit Flavours</div>
-                            <div><img src="feat-celebration.png" alt="Events Platters" class="feat-inline-icon"> Ideal for Events & Dining Platters</div>
+                            <div><img src="slice.png" alt="Roll-Cut Slices" class="feat-inline-icon" loading="lazy"> Traditional Roll-Cut Slices</div>
+                            <div><img src="why-flavours.png" alt="Classic Flavours" class="feat-inline-icon" loading="lazy"> Classic Malai, Pista & Dry Fruit Flavours</div>
+                            <div><img src="feat-celebration.png" alt="Events Platters" class="feat-inline-icon" loading="lazy"> Ideal for Events & Dining Platters</div>
                         </div>
                         <a href="#contact" class="editorial-enquiry-btn">ENQUIRE FOR SLICE KULFI</a>
                     </div>
@@ -753,9 +787,9 @@
                             Enjoy Kulfi Corner together with family and friends. Our Tub Kulfi format brings the same dense, slow-cooked authentic taste in generous 500ml and 1000ml tubs designed for easy scooping, family celebrations, and festive dessert tables.
                         </p>
                         <div class="editorial-features">
-                            <div><img src="tub.png" alt="Party Tubs" class="feat-inline-icon"> 500ml & 1000ml Party Tubs</div>
-                            <div><img src="why-fresh.png" alt="Family Gatherings" class="feat-inline-icon"> Perfect for Home Freezers & Gatherings</div>
-                            <div><img src="mini-kulfi-events.png" alt="Banquets & Weddings" class="feat-inline-icon"> Pre-order for Weddings & Banquets</div>
+                            <div><img src="tub.png" alt="Party Tubs" class="feat-inline-icon" loading="lazy"> 500ml & 1000ml Party Tubs</div>
+                            <div><img src="why-fresh.png" alt="Family Gatherings" class="feat-inline-icon" loading="lazy"> Perfect for Home Freezers & Gatherings</div>
+                            <div><img src="mini-kulfi-events.png" alt="Banquets & Weddings" class="feat-inline-icon" loading="lazy"> Pre-order for Weddings & Banquets</div>
                         </div>
                         <a href="#contact" class="editorial-enquiry-btn">ENQUIRE FOR TUB KULFI</a>
                     </div>
@@ -790,21 +824,21 @@
 
                         <div class="events-features-list">
                             <div class="event-feat-item">
-                                <span class="event-feat-icon"><img src="feat-celebration.png" alt="Events & Celebrations"></span>
+                                <span class="event-feat-icon"><img src="feat-celebration.png" alt="Events & Celebrations" loading="lazy"></span>
                                 <div>
                                     <strong>Events & Celebrations</strong>
                                     <span>Memorable traditional dessert experience for all your guests</span>
                                 </div>
                             </div>
                             <div class="event-feat-item">
-                                <span class="event-feat-icon"><img src="feat-mini.png" alt="Mini Kulfi Format"></span>
+                                <span class="event-feat-icon"><img src="feat-mini.png" alt="Mini Kulfi Format" loading="lazy"></span>
                                 <div>
                                     <strong>Mini Kulfi Format</strong>
                                     <span>Delightful handheld mini size crafted with rich density</span>
                                 </div>
                             </div>
                             <div class="event-feat-item">
-                                <span class="event-feat-icon"><img src="feat-pure.png" alt="Pure & Authentic"></span>
+                                <span class="event-feat-icon"><img src="feat-pure.png" alt="Pure & Authentic" loading="lazy"></span>
                                 <div>
                                     <strong>Pure & Authentic</strong>
                                     <span>100% pure milk, natural dry fruits, and classic recipes</span>
@@ -821,9 +855,9 @@
 
                     <div class="events-service-visual">
                         <div class="events-img-wrap">
-                            <img src="mini-kulfi-events.png" alt="Handcrafted Mini Kulfi for Events and Celebrations — Kulfi Corner" class="events-img">
+                            <img src="mini-kulfi-events.png" alt="Handcrafted Mini Kulfi for Events and Celebrations — Kulfi Corner" class="events-img" loading="lazy">
                             <div class="events-floating-tag">
-                                <span class="tag-star">★</span>
+                                <span class="tag-star" aria-hidden="true">&#9733;</span>
                                 <div>
                                     <strong>Mini Kulfi For Events</strong>
                                     <small>Special Celebrations & Banquets</small>
@@ -908,7 +942,7 @@
                     <!-- LEFT IMAGE -->
                     <div class="story-img-col reveal">
                         <div class="story-img-box">
-                            <img src="Malai.png" alt="Kulfi Corner — Authentic Kulfi">
+                            <img src="Malai.png" alt="Kulfi Corner — Authentic Kulfi" loading="lazy">
                         </div>
                         <div class="story-img-badge">
                             <span class="story-badge-year-label">Since</span>
@@ -980,7 +1014,7 @@
 
                     <div class="why-card reveal reveal-delay-1">
                         <div class="why-card-icon-wrap">
-                            <div class="why-card-icon"><img src="why-traditional.png" alt="Traditional Taste"></div>
+                            <div class="why-card-icon"><img src="why-traditional.png" alt="Traditional Taste" loading="lazy"></div>
                         </div>
                         <h3>Traditional Taste</h3>
                         <p>Every kulfi is crafted following authentic Indian recipes — the way kulfi was always meant to taste.</p>
@@ -988,7 +1022,7 @@
 
                     <div class="why-card reveal reveal-delay-2">
                         <div class="why-card-icon-wrap">
-                            <div class="why-card-icon"><img src="why-ingredients.png" alt="Premium Ingredients"></div>
+                            <div class="why-card-icon"><img src="why-ingredients.png" alt="Premium Ingredients" loading="lazy"></div>
                         </div>
                         <h3>Premium Ingredients</h3>
                         <p>Only the finest — pure full-cream milk, real saffron, quality nuts and natural flavours. No artificial additives.</p>
@@ -996,7 +1030,7 @@
 
                     <div class="why-card reveal reveal-delay-3">
                         <div class="why-card-icon-wrap">
-                            <div class="why-card-icon"><img src="why-fresh.png" alt="Freshly Made Every Day"></div>
+                            <div class="why-card-icon"><img src="why-fresh.png" alt="Freshly Made Every Day" loading="lazy"></div>
                         </div>
                         <h3>Freshly Made</h3>
                         <p>Every batch is prepared fresh each day so you always get kulfi at its very best — never old, never stale.</p>
@@ -1004,7 +1038,7 @@
 
                     <div class="why-card reveal reveal-delay-4">
                         <div class="why-card-icon-wrap">
-                            <div class="why-card-icon"><img src="why-flavours.png" alt="Authentic Kulfi Heritage Flavours"></div>
+                            <div class="why-card-icon"><img src="why-flavours.png" alt="Authentic Kulfi Heritage Flavours" loading="lazy"></div>
                         </div>
                         <h3>Authentic Flavours</h3>
                         <p>From classic Malai to Kesar Badam to Paan Masala — every flavour is rooted in India's rich kulfi heritage.</p>
@@ -1144,7 +1178,7 @@
                         </div>
                         <div class="step-content">
                             <div class="step-icon-wrap">
-                                <span class="step-icon"><img src="step-01-ingredients.png" alt="Select Quality Ingredients"></span>
+                                <span class="step-icon"><img src="step-01-ingredients.png" alt="Select Quality Ingredients" loading="lazy"></span>
                             </div>
                             <div class="step-body">
                                 <span class="step-num-label">STEP 01</span>
@@ -1167,7 +1201,7 @@
                         </div>
                         <div class="step-content">
                             <div class="step-icon-wrap">
-                                <span class="step-icon"><img src="step-02-milk.png" alt="Prepare and Simmer Milk"></span>
+                                <span class="step-icon"><img src="step-02-milk.png" alt="Prepare and Simmer Milk" loading="lazy"></span>
                             </div>
                             <div class="step-body">
                                 <span class="step-num-label">STEP 02</span>
@@ -1190,7 +1224,7 @@
                         </div>
                         <div class="step-content">
                             <div class="step-icon-wrap">
-                                <span class="step-icon"><img src="step-03-flavours.png" alt="Blend Authentic Indian Flavours"></span>
+                                <span class="step-icon"><img src="step-03-flavours.png" alt="Blend Authentic Indian Flavours" loading="lazy"></span>
                             </div>
                             <div class="step-body">
                                 <span class="step-num-label">STEP 03</span>
@@ -1213,7 +1247,7 @@
                         </div>
                         <div class="step-content">
                             <div class="step-icon-wrap">
-                                <span class="step-icon"><img src="step-04-freeze.png" alt="Slow Traditional Freezing"></span>
+                                <span class="step-icon"><img src="step-04-freeze.png" alt="Slow Traditional Freezing" loading="lazy"></span>
                             </div>
                             <div class="step-body">
                                 <span class="step-num-label">STEP 04</span>
@@ -1235,7 +1269,7 @@
                         </div>
                         <div class="step-content">
                             <div class="step-icon-wrap">
-                                <span class="step-icon"><img src="step-05-serve.png" alt="Serve Fresh Authentic Kulfi"></span>
+                                <span class="step-icon"><img src="step-05-serve.png" alt="Serve Fresh Authentic Kulfi" loading="lazy"></span>
                             </div>
                             <div class="step-body">
                                 <span class="step-num-label">STEP 05</span>
@@ -1283,10 +1317,10 @@
 
                 <div class="promise-img-side reveal">
                     <div class="promise-img-box">
-                        <img src="Kesar.png" alt="Kesar Kulfi — Kulfi Corner">
+                        <img src="Kesar.png" alt="Kesar Kulfi — Kulfi Corner" loading="lazy">
                     </div>
                     <div class="promise-img-box promise-img-box-small">
-                        <img src="Malai.png" alt="Malai Kulfi — Kulfi Corner">
+                        <img src="Malai.png" alt="Malai Kulfi — Kulfi Corner" loading="lazy">
                     </div>
                 </div>
 
@@ -1502,28 +1536,28 @@
                                 <div class="presence-states-row">
                     <div class="state-card">
                         <div class="state-photo-wrap">
-                            <img src="state-tamil-nadu.png" alt="Tamil Nadu Cultural Heritage Architecture" class="state-photo">
+                            <img src="state-tamil-nadu.png" alt="Tamil Nadu Cultural Heritage Architecture" class="state-photo" loading="lazy">
                         </div>
                         <h4>Tamil Nadu</h4>
                         <span class="state-tag">Active State</span>
                     </div>
                     <div class="state-card">
                         <div class="state-photo-wrap">
-                            <img src="state-andhra-pradesh.png" alt="Andhra Pradesh Historic Temple Architecture" class="state-photo">
+                            <img src="state-andhra-pradesh.png" alt="Andhra Pradesh Historic Temple Architecture" class="state-photo" loading="lazy">
                         </div>
                         <h4>Andhra Pradesh</h4>
                         <span class="state-tag">Active State</span>
                     </div>
                     <div class="state-card">
                         <div class="state-photo-wrap">
-                            <img src="state-karnataka.png" alt="Karnataka Mysore Palace Royal Architecture" class="state-photo">
+                            <img src="state-karnataka.png" alt="Karnataka Mysore Palace Royal Architecture" class="state-photo" loading="lazy">
                         </div>
                         <h4>Karnataka</h4>
                         <span class="state-tag">Active State</span>
                     </div>
                     <div class="state-card">
                         <div class="state-photo-wrap">
-                            <img src="state-kerala.png" alt="Kerala Backwaters and Tropical Landscape" class="state-photo">
+                            <img src="state-kerala.png" alt="Kerala Backwaters and Tropical Landscape" class="state-photo" loading="lazy">
                         </div>
                         <h4>Kerala</h4>
                         <span class="state-tag">Active State</span>
@@ -1532,7 +1566,7 @@
                 </div>
 
                 <div class="presence-note">
-                    <span class="presence-note-icon">ℹ️</span>
+                    <span class="presence-note-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" width="18" height="18"><circle cx="12" cy="12" r="9" stroke="#D9541E" stroke-width="2"/><path d="M12 11v5M12 8v.5" stroke="#D9541E" stroke-width="2.2" stroke-linecap="round"/></svg></span>
                     <span><strong>Important Note:</strong> 120+ represents the total number of outlets across the entire business. Individual cities can have multiple outlets.</span>
                 </div>
 
@@ -1554,7 +1588,7 @@
 
                 <!-- SEARCH BAR -->
                 <div class="store-search-wrap">
-                    <span class="store-search-icon">🔍</span>
+                    <span class="store-search-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" width="18" height="18"><circle cx="11" cy="11" r="7" stroke="#D9541E" stroke-width="2.2"/><path d="M16.5 16.5L21 21" stroke="#D9541E" stroke-width="2.2" stroke-linecap="round"/></svg></span>
                     <input
                         type="text"
                         id="locSearchInput"
@@ -1562,7 +1596,7 @@
                         placeholder="Search by city (e.g. Chennai, Salem, Anna Nagar...)"
                         aria-label="Search store locations"
                     >
-                    <button type="button" id="locSearchClear" class="store-search-clear" aria-label="Clear search">✕</button>
+                    <button type="button" id="locSearchClear" class="store-search-clear" aria-label="Clear search"><svg viewBox="0 0 24 24" fill="none" width="14" height="14" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
                 </div>
 
                 <!-- NO RESULTS MESSAGE -->
@@ -1581,7 +1615,7 @@
                         <!-- 01 Chennai -->
                         <div class="loc-card" data-city="Chennai" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Chennai</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1592,7 +1626,7 @@
                         <!-- 02 Chengalpattu -->
                         <div class="loc-card" data-city="Chengalpattu" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Chengalpattu</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1603,7 +1637,7 @@
                         <!-- 03 Kancheepuram -->
                         <div class="loc-card" data-city="Kancheepuram" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Kancheepuram</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1614,7 +1648,7 @@
                         <!-- 04 Pondy -->
                         <div class="loc-card" data-city="Pondy" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Pondy</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1625,7 +1659,7 @@
                         <!-- 05 Karaikkal -->
                         <div class="loc-card" data-city="Karaikkal" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Karaikkal</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1636,7 +1670,7 @@
                         <!-- 06 Cuddalore -->
                         <div class="loc-card" data-city="Cuddalore" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Cuddalore</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1647,7 +1681,7 @@
                         <!-- 07 Ulunthurpet -->
                         <div class="loc-card" data-city="Ulunthurpet" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Ulunthurpet</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1658,7 +1692,7 @@
                         <!-- 08 Sirkali -->
                         <div class="loc-card" data-city="Sirkali" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Sirkali</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1669,7 +1703,7 @@
                         <!-- 09 Kumbakonam -->
                         <div class="loc-card" data-city="Kumbakonam" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Kumbakonam</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1680,7 +1714,7 @@
                         <!-- 10 Thanjavur -->
                         <div class="loc-card" data-city="Thanjavur" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Thanjavur</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1691,7 +1725,7 @@
                         <!-- 11 Sankarapuram -->
                         <div class="loc-card" data-city="Sankarapuram" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Sankarapuram</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1702,7 +1736,7 @@
                         <!-- 12 Thirukovilur -->
                         <div class="loc-card" data-city="Thirukovilur" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Thirukovilur</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1713,7 +1747,7 @@
                         <!-- 13 Thiruvannamalai -->
                         <div class="loc-card loc-extra is-hidden" data-city="Thiruvannamalai" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Thiruvannamalai</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1724,7 +1758,7 @@
                         <!-- 14 Salem -->
                         <div class="loc-card loc-extra is-hidden" data-city="Salem" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Salem</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1735,7 +1769,7 @@
                         <!-- 15 Namakkal -->
                         <div class="loc-card loc-extra is-hidden" data-city="Namakkal" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Namakkal</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1746,7 +1780,7 @@
                         <!-- 16 Rasipuram -->
                         <div class="loc-card loc-extra is-hidden" data-city="Rasipuram" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Rasipuram</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1757,7 +1791,7 @@
                         <!-- 17 Krishnagiri -->
                         <div class="loc-card loc-extra is-hidden" data-city="Krishnagiri" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Krishnagiri</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1768,7 +1802,7 @@
                         <!-- 18 Tiruchengodu -->
                         <div class="loc-card loc-extra is-hidden" data-city="Tiruchengodu" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Tiruchengodu</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1779,7 +1813,7 @@
                         <!-- 19 Trichy -->
                         <div class="loc-card loc-extra is-hidden" data-city="Trichy" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Trichy</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1790,7 +1824,7 @@
                         <!-- 20 Thirukkattupalli -->
                         <div class="loc-card loc-extra is-hidden" data-city="Thirukkattupalli" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Thirukkattupalli</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1801,7 +1835,7 @@
                         <!-- 21 Gandarvakkottai -->
                         <div class="loc-card loc-extra is-hidden" data-city="Gandarvakkottai" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Gandarvakkottai</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1812,7 +1846,7 @@
                         <!-- 22 Orathanadu -->
                         <div class="loc-card loc-extra is-hidden" data-city="Orathanadu" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Orathanadu</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1823,7 +1857,7 @@
                         <!-- 23 Papanadu -->
                         <div class="loc-card loc-extra is-hidden" data-city="Papanadu" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Papanadu</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1834,7 +1868,7 @@
                         <!-- 24 Mannargudi -->
                         <div class="loc-card loc-extra is-hidden" data-city="Mannargudi" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Mannargudi</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1845,7 +1879,7 @@
                         <!-- 25 Thiruvarur -->
                         <div class="loc-card loc-extra is-hidden" data-city="Thiruvarur" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Thiruvarur</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1856,7 +1890,7 @@
                         <!-- 26 Musiri -->
                         <div class="loc-card loc-extra is-hidden" data-city="Musiri" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Musiri</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1867,7 +1901,7 @@
                         <!-- 27 Bodi -->
                         <div class="loc-card loc-extra is-hidden" data-city="Bodi" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Bodi</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1878,7 +1912,7 @@
                         <!-- 28 Andipatti -->
                         <div class="loc-card loc-extra is-hidden" data-city="Andipatti" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Andipatti</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1889,7 +1923,7 @@
                         <!-- 29 Aranthangi -->
                         <div class="loc-card loc-extra is-hidden" data-city="Aranthangi" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Aranthangi</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1900,7 +1934,7 @@
                         <!-- 30 Bavani -->
                         <div class="loc-card loc-extra is-hidden" data-city="Bavani" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Bavani</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1911,7 +1945,7 @@
                         <!-- 31 Pudukkottai -->
                         <div class="loc-card loc-extra is-hidden" data-city="Pudukkottai" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Pudukkottai</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1922,7 +1956,7 @@
                         <!-- 32 Muthupettai -->
                         <div class="loc-card loc-extra is-hidden" data-city="Muthupettai" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Muthupettai</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1933,7 +1967,7 @@
                         <!-- 33 Villupuram -->
                         <div class="loc-card loc-extra is-hidden" data-city="Villupuram" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Villupuram</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1944,7 +1978,7 @@
                         <!-- 34 Velachery -->
                         <div class="loc-card loc-extra is-hidden" data-city="Velachery" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Velachery</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1955,7 +1989,7 @@
                         <!-- 35 Taramani -->
                         <div class="loc-card loc-extra is-hidden" data-city="Taramani" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Taramani</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1966,7 +2000,7 @@
                         <!-- 36 Mangadu -->
                         <div class="loc-card loc-extra is-hidden" data-city="Mangadu" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Mangadu</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1977,7 +2011,7 @@
                         <!-- 37 Puzhudivakkam -->
                         <div class="loc-card loc-extra is-hidden" data-city="Puzhudivakkam" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Puzhudivakkam</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1988,7 +2022,7 @@
                         <!-- 38 Kottivakkam -->
                         <div class="loc-card loc-extra is-hidden" data-city="Kottivakkam" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Kottivakkam</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -1999,7 +2033,7 @@
                         <!-- 39 Poonthamalli -->
                         <div class="loc-card loc-extra is-hidden" data-city="Poonthamalli" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Poonthamalli</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -2010,7 +2044,7 @@
                         <!-- 40 Royapuram -->
                         <div class="loc-card loc-extra is-hidden" data-city="Royapuram" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Royapuram</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -2021,7 +2055,7 @@
                         <!-- 41 Ennoor -->
                         <div class="loc-card loc-extra is-hidden" data-city="Ennoor" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Ennoor</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -2032,7 +2066,7 @@
                         <!-- 42 Thiruvotriyur -->
                         <div class="loc-card loc-extra is-hidden" data-city="Thiruvotriyur" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Thiruvotriyur</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -2043,7 +2077,7 @@
                         <!-- 43 Anna Nagar -->
                         <div class="loc-card loc-extra is-hidden" data-city="Anna Nagar" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Anna Nagar</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -2054,7 +2088,7 @@
                         <!-- 44 Sivaganga -->
                         <div class="loc-card loc-extra is-hidden" data-city="Sivaganga" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Sivaganga</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -2065,7 +2099,7 @@
                         <!-- 45 Tiruppur -->
                         <div class="loc-card loc-extra is-hidden" data-city="Tiruppur" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Tiruppur</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -2076,7 +2110,7 @@
                         <!-- 46 Aduthurai -->
                         <div class="loc-card loc-extra is-hidden" data-city="Aduthurai" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Aduthurai</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -2087,7 +2121,7 @@
                         <!-- 47 Thirumangalam -->
                         <div class="loc-card loc-extra is-hidden" data-city="Thirumangalam" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Thirumangalam</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -2098,7 +2132,7 @@
                         <!-- 48 Aruppukottai -->
                         <div class="loc-card loc-extra is-hidden" data-city="Aruppukottai" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Aruppukottai</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -2109,7 +2143,7 @@
                         <!-- 49 Sankagiri -->
                         <div class="loc-card loc-extra is-hidden" data-city="Sankagiri" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Sankagiri</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -2120,7 +2154,7 @@
                         <!-- 50 Erode -->
                         <div class="loc-card loc-extra is-hidden" data-city="Erode" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Erode</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -2131,7 +2165,7 @@
                         <!-- 51 Vellore -->
                         <div class="loc-card loc-extra is-hidden" data-city="Vellore" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Vellore</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -2142,7 +2176,7 @@
                         <!-- 52 T Nagar -->
                         <div class="loc-card loc-extra is-hidden" data-city="T Nagar" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">T Nagar</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -2153,7 +2187,7 @@
                         <!-- 53 Maraimalai Nagar -->
                         <div class="loc-card loc-extra is-hidden" data-city="Maraimalai Nagar" data-status="current">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Maraimalai Nagar</h4>
                                     <p class="loc-card-status"><span class="status-dot"></span> Open Now</p>
@@ -2182,7 +2216,7 @@
                         <!-- 01 Kovilpatti -->
                         <div class="loc-card upcoming" data-city="Kovilpatti" data-status="upcoming">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Kovilpatti</h4>
                                     <p class="loc-card-status upcoming-status"><span class="status-dot-amber"></span> Upcoming</p>
@@ -2193,7 +2227,7 @@
                         <!-- 02 Katpadi -->
                         <div class="loc-card upcoming" data-city="Katpadi" data-status="upcoming">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Katpadi</h4>
                                     <p class="loc-card-status upcoming-status"><span class="status-dot-amber"></span> Upcoming</p>
@@ -2204,7 +2238,7 @@
                         <!-- 03 Perambalur -->
                         <div class="loc-card upcoming" data-city="Perambalur" data-status="upcoming">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Perambalur</h4>
                                     <p class="loc-card-status upcoming-status"><span class="status-dot-amber"></span> Upcoming</p>
@@ -2215,7 +2249,7 @@
                         <!-- 04 Mahindra City -->
                         <div class="loc-card upcoming" data-city="Mahindra City" data-status="upcoming">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Mahindra City</h4>
                                     <p class="loc-card-status upcoming-status"><span class="status-dot-amber"></span> Upcoming</p>
@@ -2226,7 +2260,7 @@
                         <!-- 05 Sudhara Perumal Kovil -->
                         <div class="loc-card upcoming" data-city="Sudhara Perumal Kovil" data-status="upcoming">
                             <div class="loc-card-header">
-                                <span class="loc-pin">📍</span>
+                                <svg class="loc-pin-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="#D9541E"/></svg>
                                 <div class="loc-card-text">
                                     <h4 class="loc-card-title">Sudhara Perumal Kovil</h4>
                                     <p class="loc-card-status upcoming-status"><span class="status-dot-amber"></span> Upcoming</p>
@@ -2300,7 +2334,7 @@
                                         <div class="contact-info-items">
 
                         <div class="contact-info-item">
-                            <div class="contact-info-icon">📍</div>
+                            <div class="contact-info-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="currentColor"/></svg></div>
                             <div class="contact-info-text">
                                 <span class="info-type">Main Business Address</span>
                                 <span class="info-value">No: 779, New Housing Unit,<br>Opposite to Serfoji College,<br>Trichy Highway,<br>Thanjavur - 613005.</span>
@@ -2308,7 +2342,7 @@
                         </div>
 
                         <div class="contact-info-item">
-                            <div class="contact-info-icon">📞</div>
+                            <div class="contact-info-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.57.57a1 1 0 011 1V20a1 1 0 01-1 1C9.61 21 3 14.39 3 6a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z" fill="currentColor"/></svg></div>
                             <div class="contact-info-text">
                                 <span class="info-type">Phone</span>
                                 <div class="contact-phone-links">
@@ -2320,7 +2354,7 @@
                         </div>
 
                         <div class="contact-info-item">
-                            <div class="contact-info-icon">✉️</div>
+                            <div class="contact-info-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20 4H4C2.9 4 2 4.9 2 6v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="currentColor"/></svg></div>
                             <div class="contact-info-text">
                                 <span class="info-type">Email</span>
                                 <a href="mailto:kulficorner.official@gmail.com" class="info-value">kulficorner.official@gmail.com</a>
@@ -2328,7 +2362,7 @@
                         </div>
 
                         <div class="contact-info-item">
-                            <div class="contact-info-icon">🏪</div>
+                            <div class="contact-info-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20 4H4v2l8 5 8-5V4zM4 13.5V20h16v-6.5l-8 5-8-5z" fill="currentColor"/></svg></div>
                             <div class="contact-info-text">
                                 <span class="info-type">Locations</span>
                                 <span class="info-value">120+ Outlets Across 4 States</span>
@@ -2336,7 +2370,7 @@
                         </div>
 
                         <div class="contact-info-item">
-                            <div class="contact-info-icon">🕐</div>
+                            <div class="contact-info-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
                             <div class="contact-info-text">
                                 <span class="info-type">Store Hours</span>
                                 <span class="info-value">Daily: 7:00 AM – 12:00 PM</span>
@@ -2352,7 +2386,7 @@
                         rel="noopener"
                         class="whatsapp-btn"
                     >
-                        <span class="whatsapp-icon">💬</span>
+                        <span class="whatsapp-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" fill="currentColor"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.095.542 4.064 1.49 5.776L0 24l6.391-1.467A11.954 11.954 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.015-1.374l-.36-.214-3.73.856.882-3.63-.234-.373A9.818 9.818 0 012.182 12C2.182 6.569 6.569 2.182 12 2.182S21.818 6.569 21.818 12 17.431 21.818 12 21.818z" fill="currentColor"/></svg></span>
                         WHATSAPP US
                     </a>
 
@@ -2595,7 +2629,7 @@
                     <h4>Quick Links</h4>
                     <ul class="footer-links">
                         <li><a href="#home">Home</a></li>
-                        <li><a href="#our-kulfis">Our Kulfis</a></li>
+                        <li><a href="#our-kulfis">Our Products</a></li>
                         <li><a href="#our-story">Our Story</a></li>
                         <li><a href="#how-we-make">How We Make</a></li>
                         <li><a href="#store">Store Locations</a></li>
@@ -2636,7 +2670,7 @@
                         rel="noopener"
                         class="footer-wa-btn"
                     >
-                        💬 WhatsApp Us
+                        <svg class="footer-wa-icon" viewBox="0 0 24 24" fill="none" width="16" height="16" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" fill="currentColor"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.095.542 4.064 1.49 5.776L0 24l6.391-1.467A11.954 11.954 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.015-1.374l-.36-.214-3.73.856.882-3.63-.234-.373A9.818 9.818 0 012.182 12C2.182 6.569 6.569 2.182 12 2.182S21.818 6.569 21.818 12 17.431 21.818 12 21.818z" fill="currentColor"/></svg> WhatsApp Us
                     </a>
                 </div>
 
@@ -2662,6 +2696,39 @@
 
     <!-- Main Navigation, Tabs & Scroll Script -->
     <script src="./script.js"></script>
+
+
+
+
+    <!-- Floating Back to Top Button -->
+    <button type="button" id="backToTopBtn" class="back-to-top-btn" aria-label="Scroll back to top">
+        <svg viewBox="0 0 24 24" fill="none" width="20" height="20" aria-hidden="true">
+            <path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </button>
+
+    <!-- Mobile Quick-Action Navigation Bar -->
+    <nav class="mobile-quick-bar" aria-label="Quick Navigation">
+        <a href="#our-kulfis" class="mqb-item">
+            <span class="mqb-icon" aria-hidden="true">🍦</span>
+            <span class="mqb-label">Our Products</span>
+        </a>
+        <a href="#store" class="mqb-item">
+            <span class="mqb-icon" aria-hidden="true">📍</span>
+            <span class="mqb-label">Find Store</span>
+        </a>
+        <a href="#contact" class="mqb-item">
+            <span class="mqb-icon" aria-hidden="true">✉️</span>
+            <span class="mqb-label">Enquire</span>
+        </a>
+        <a href="https://wa.me/919942257422?text=Hi%20Kulfi%20Corner!" target="_blank" rel="noopener" class="mqb-item mqb-wa">
+            <span class="mqb-icon" aria-hidden="true">💬</span>
+            <span class="mqb-label">WhatsApp</span>
+        </a>
+    </nav>
+
+    <!-- Global Toast Notification -->
+    <div id="kcToast" class="kc-toast" role="status" aria-live="polite"></div>
 
 </body>
 
