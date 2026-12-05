@@ -250,13 +250,13 @@
                         <img src="stick.png" alt="Stick Kulfi" class="tab-inline-icon" loading="lazy"> STICK KULFI <span class="tab-count">(20)</span>
                     </button>
                     <button class="tab-btn" data-format="pot" onclick="switchKulfiTab('pot')">
-                        <img src="pot.png" alt="Pot Kulfi" class="tab-inline-icon" loading="lazy"> POT KULFI
+                        <img src="pot.png" alt="Pot Kulfi" class="tab-inline-icon" loading="lazy"> POT KULFI <span class="tab-count">(20)</span>
                     </button>
                     <button class="tab-btn" data-format="slice" onclick="switchKulfiTab('slice')">
-                        <img src="slice.png" alt="Slice Kulfi" class="tab-inline-icon" loading="lazy"> SLICE KULFI
+                        <img src="slice.png" alt="Slice Kulfi" class="tab-inline-icon" loading="lazy"> SLICE KULFI <span class="tab-count">(20)</span>
                     </button>
                     <button class="tab-btn" data-format="tub" onclick="switchKulfiTab('tub')">
-                        <img src="tub.png" alt="Tub Kulfi" class="tab-inline-icon" loading="lazy"> TUB KULFI
+                        <img src="tub.png" alt="Tub Kulfi" class="tab-inline-icon" loading="lazy"> TUB KULFI <span class="tab-count">(20)</span>
                     </button>
                 </div>
             </div>
@@ -680,52 +680,397 @@
 
 
             <!-- =================================================
-                 TAB 2: POT KULFI PANEL
+                 TAB 2: POT KULFI PANEL (20 CONFIRMED PRODUCTS)
             ================================================== -->
 
             <div id="panel-pot" class="format-panel">
 
                 <div class="top-selling-title reveal">
                     <span></span>
-                    <h3>Pot Kulfi Collection</h3>
+                    <h3>Pot Kulfi Collection (20 Flavours)</h3>
                     <span></span>
                 </div>
 
-                <div class="format-showcase-container reveal">
+                <div class="kulfi-grid" id="potKulfiGrid">
 
-                    <!-- CONFIRMED POT KULFI PRODUCT CARD -->
-                    <div class="kulfi-card">
+                    <!-- 01 DRY FRUITS & NUTS KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="pot-kulfi-card.png" alt="Authentic Matka Pot Kulfi" loading="lazy">
-                            <span class="kulfi-tag">CLAY MATKA</span>
+                            <img src="01-dry-fruits-nuts-pot-kulfi.png" alt="Dry Fruits & Nuts Kulfi - Pot Kulfi" loading="lazy">
+                            <span class="kulfi-tag">ROYAL CRUNCH</span>
                         </div>
                         <div class="kulfi-details">
                             <span class="kulfi-no">01</span>
-                            <h3>Pot Kulfi</h3>
-                            <p>Traditional slow-cooked kulfi served in an earthen clay pot (matka) for rustic aroma.</p>
+                            <h3>Dry Fruits &amp; Nuts Kulfi</h3>
+                            <p>Rich creamy kulfi loaded with roasted cashews, almonds and pistachios.</p>
                             <div class="kulfi-footer">
                                 <span class="kulfi-badge-format">Pot Kulfi</span>
-                                <a href="product.html?product=potKulfi" class="details-btn">
-                                    VIEW DETAILS <span>→</span>
+                                <a href="product.html?product=potDryFruitsNuts" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
                                 </a>
                             </div>
                         </div>
                     </div>
 
-                    <!-- SHOWCASE INFO CARD -->
-                    <div class="format-editorial-card">
-                        <span class="editorial-badge">EARTHEN MATKA DELICACY</span>
-                        <h3>Explore our Pot Kulfi collection</h3>
-                        <p>
-                            Our Pot Kulfis are slow-cooked to dense perfection and chilled inside porous terracotta pots.
-                            The natural clay infuses a rustic earthy aroma that elevates the sweetness and keeps the dessert delightfully cool.
-                        </p>
-                        <div class="editorial-features">
-                            <div><img src="pot.png" alt="Earthen Pot" class="feat-inline-icon" loading="lazy"> Traditional Earthen Pots</div>
-                            <div><img src="why-ingredients.png" alt="Saffron & Nuts" class="feat-inline-icon" loading="lazy"> Infused with Saffron & Nuts</div>
-                            <div><img src="step-04-freeze.png" alt="Cool Retention" class="feat-inline-icon" loading="lazy"> Natural Cool Retention</div>
+                    <!-- 02 PAAN MASALA KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-2">
+                        <div class="kulfi-photo">
+                            <img src="02-paan-masala-pot-kulfi.png" alt="Paan Masala Kulfi - Pot Kulfi" loading="lazy">
+                            <span class="kulfi-tag">HERBAL REFRESH</span>
                         </div>
-                        <a href="#contact" class="editorial-enquiry-btn">ENQUIRE FOR POT KULFI</a>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">02</span>
+                            <h3>Paan Masala Kulfi</h3>
+                            <p>Authentic refreshing cooling flavours of betel leaves and fragrant gulkand.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Pot Kulfi</span>
+                                <a href="product.html?product=potPaanMasala" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 03 BUTTERSCOTCH KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-3">
+                        <div class="kulfi-photo">
+                            <img src="03-butterscotch-pot-kulfi.png" alt="Butterscotch Kulfi - Pot Kulfi" loading="lazy">
+                            <span class="kulfi-tag">SWEET CRUNCH</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">03</span>
+                            <h3>Butterscotch Kulfi</h3>
+                            <p>Sweet caramelized butterscotch crunch and natural buttery aroma.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Pot Kulfi</span>
+                                <a href="product.html?product=potButterscotch" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 04 ELAICHI SPECIAL KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-4">
+                        <div class="kulfi-photo">
+                            <img src="04-elaichi-special-pot-kulfi.png" alt="Elaichi Special Kulfi - Pot Kulfi" loading="lazy">
+                            <span class="kulfi-tag">HERITAGE CLASSIC</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">04</span>
+                            <h3>Elaichi Special Kulfi</h3>
+                            <p>Infused with aromatic, hand-crushed green cardamom and simmered cream.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Pot Kulfi</span>
+                                <a href="product.html?product=potElaichiSpecial" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 05 ALPHONSO MANGO MALAI KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-1">
+                        <div class="kulfi-photo">
+                            <img src="05-alphonso-mango-malai-pot-kulfi.png" alt="Alphonso Mango Malai Kulfi - Pot Kulfi" loading="lazy">
+                            <span class="kulfi-tag">SEASONAL FAVORITE</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">05</span>
+                            <h3>Alphonso Mango Malai Kulfi</h3>
+                            <p>Ripe Ratnagiri Alphonso mango pulp blended with thick simmered malai.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Pot Kulfi</span>
+                                <a href="product.html?product=potAlphonsoMangoMalai" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 06 LITCHI KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-2">
+                        <div class="kulfi-photo">
+                            <img src="06-litchi-pot-kulfi.png" alt="Litchi Kulfi - Pot Kulfi" loading="lazy">
+                            <span class="kulfi-tag">GOURMET TWIST</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">06</span>
+                            <h3>Litchi Kulfi</h3>
+                            <p>Delicate litchi sweetness and velvety smooth kulfi texture.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Pot Kulfi</span>
+                                <a href="product.html?product=potLitchi" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 07 CARAMEL COFFEE KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-3">
+                        <div class="kulfi-photo">
+                            <img src="07-caramel-coffee-pot-kulfi.png" alt="Caramel Coffee Kulfi - Pot Kulfi" loading="lazy">
+                            <span class="kulfi-tag">MODERN BLEND</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">07</span>
+                            <h3>Caramel Coffee Kulfi</h3>
+                            <p>Bold roasted South Indian coffee with sweet golden caramel ribbons.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Pot Kulfi</span>
+                                <a href="product.html?product=potCaramelCoffee" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 08 STRAWBERRY KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-4">
+                        <div class="kulfi-photo">
+                            <img src="08-strawberry-pot-kulfi.png" alt="Strawberry Kulfi - Pot Kulfi" loading="lazy">
+                            <span class="kulfi-tag">FRUITY DELIGHT</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">08</span>
+                            <h3>Strawberry Kulfi</h3>
+                            <p>Fragrant strawberry fruit essence blended harmoniously with thick kulfi.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Pot Kulfi</span>
+                                <a href="product.html?product=potStrawberry" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 09 TENDER COCONUT KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-1">
+                        <div class="kulfi-photo">
+                            <img src="09-tender-coconut-pot-kulfi.png" alt="Tender Coconut Kulfi - Pot Kulfi" loading="lazy">
+                            <span class="kulfi-tag">COASTAL SPECIAL</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">09</span>
+                            <h3>Tender Coconut Kulfi</h3>
+                            <p>Fresh tender coconut malai bits giving a refreshing tropical bite.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Pot Kulfi</span>
+                                <a href="product.html?product=potTenderCoconut" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 10 MALAI KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-2">
+                        <div class="kulfi-photo">
+                            <img src="10-malai-pot-kulfi.png" alt="Malai Kulfi - Pot Kulfi" loading="lazy">
+                            <span class="kulfi-tag">BEST SELLER</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">10</span>
+                            <h3>Malai Kulfi</h3>
+                            <p>Rich, creamy and traditionally made with pure simmered milk.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Pot Kulfi</span>
+                                <a href="product.html?product=potMalai" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 11 KESAR KHAJOOR KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-3">
+                        <div class="kulfi-photo">
+                            <img src="11-kesar-khajoor-pot-kulfi.png" alt="Kesar Khajoor Kulfi - Pot Kulfi" loading="lazy">
+                            <span class="kulfi-tag">ROYAL BLEND</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">11</span>
+                            <h3>Kesar Khajoor Kulfi</h3>
+                            <p>Natural Arabian dates paired with fragrant saffron strands.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Pot Kulfi</span>
+                                <a href="product.html?product=potKesarKhajoor" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 12 SHAHI GULAB GULKAND KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-4">
+                        <div class="kulfi-photo">
+                            <img src="12-shahi-gulab-gulkand-pot-kulfi.png" alt="Shahi Gulab Gulkand Kulfi - Pot Kulfi" loading="lazy">
+                            <span class="kulfi-tag">FLORAL ESSENCE</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">12</span>
+                            <h3>Shahi Gulab Gulkand Kulfi</h3>
+                            <p>Sun-cooked Damascus rose petal preserve (gulkand) and floral essence.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Pot Kulfi</span>
+                                <a href="product.html?product=potShahiGulabGulkand" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 13 OREO KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-1">
+                        <div class="kulfi-photo">
+                            <img src="13-oreo-pot-kulfi.png" alt="Oreo Kulfi - Pot Kulfi" loading="lazy">
+                            <span class="kulfi-tag">COOKIE CRUNCH</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">13</span>
+                            <h3>Oreo Kulfi</h3>
+                            <p>Rich creamy kulfi loaded with crunchy Oreo cookie crumbles in every bite.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Pot Kulfi</span>
+                                <a href="product.html?product=potOreo" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 14 BLACK CURRANT KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-2">
+                        <div class="kulfi-photo">
+                            <img src="14-black-currant-pot-kulfi.png" alt="Black Currant Kulfi - Pot Kulfi" loading="lazy">
+                            <span class="kulfi-tag">EXOTIC BERRY</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">14</span>
+                            <h3>Black Currant Kulfi</h3>
+                            <p>Tangy-sweet wild black currants blended into rich traditional kulfi.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Pot Kulfi</span>
+                                <a href="product.html?product=potBlackCurrant" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 15 CHOCOLATE KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-3">
+                        <div class="kulfi-photo">
+                            <img src="15-chocolate-pot-kulfi.png" alt="Chocolate Kulfi - Pot Kulfi" loading="lazy">
+                            <span class="kulfi-tag">INDULGENT COCOA</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">15</span>
+                            <h3>Chocolate Kulfi</h3>
+                            <p>Premium rich cocoa meets dense, slow-cooked Indian kulfi cream.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Pot Kulfi</span>
+                                <a href="product.html?product=potChocolate" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 16 PISTA BADAM KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-4">
+                        <div class="kulfi-photo">
+                            <img src="16-pista-badam-pot-kulfi.png" alt="Pista Badam Kulfi - Pot Kulfi" loading="lazy">
+                            <span class="kulfi-tag">NUT ENRICHED</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">16</span>
+                            <h3>Pista Badam Kulfi</h3>
+                            <p>Creamy kulfi enriched with pistachios and premium almonds.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Pot Kulfi</span>
+                                <a href="product.html?product=potPistaBadam" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 17 ROYAL KESAR PISTA KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-1">
+                        <div class="kulfi-photo">
+                            <img src="17-royal-kesar-pista-pot-kulfi.png" alt="Royal Kesar Pista Kulfi - Pot Kulfi" loading="lazy">
+                            <span class="kulfi-tag">PREMIUM SAFFRON</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">17</span>
+                            <h3>Royal Kesar Pista Kulfi</h3>
+                            <p>Aromatic saffron and crunchy pistachios with smooth kulfi base.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Pot Kulfi</span>
+                                <a href="product.html?product=potRoyalKesarPista" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 18 KESAR BADAM KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-2">
+                        <div class="kulfi-photo">
+                            <img src="18-kesar-badam-pot-kulfi.png" alt="Kesar Badam Kulfi - Pot Kulfi" loading="lazy">
+                            <span class="kulfi-tag">POPULAR</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">18</span>
+                            <h3>Kesar Badam Kulfi</h3>
+                            <p>Fragrant saffron blended with premium crunchy almonds.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Pot Kulfi</span>
+                                <a href="product.html?product=potKesarBadam" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 19 PINKY GUAVA KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-3">
+                        <div class="kulfi-photo">
+                            <img src="19-pinky-guava-pot-kulfi.png" alt="Pinky Guava Kulfi - Pot Kulfi" loading="lazy">
+                            <span class="kulfi-tag">TROPICAL PUNCH</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">19</span>
+                            <h3>Pinky Guava Kulfi</h3>
+                            <p>Ripe pink guava pulp with a hint of mild masala saltiness.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Pot Kulfi</span>
+                                <a href="product.html?product=potPinkyGuava" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 20 KITKAT KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-4">
+                        <div class="kulfi-photo">
+                            <img src="20-kitkat-pot-kulfi.png" alt="KitKat Kulfi - Pot Kulfi" loading="lazy">
+                            <span class="kulfi-tag">WAFER DELIGHT</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">20</span>
+                            <h3>KitKat Kulfi</h3>
+                            <p>Creamy kulfi with crispy KitKat wafer bits for a chocolatey, crunchy indulgence.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Pot Kulfi</span>
+                                <a href="product.html?product=potKitkat" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
                     </div>
 
                 </div>
@@ -734,31 +1079,397 @@
 
 
             <!-- =================================================
-                 TAB 3: SLICE KULFI PANEL
+                 TAB 3: SLICE KULFI PANEL (20 CONFIRMED PRODUCTS)
             ================================================== -->
 
             <div id="panel-slice" class="format-panel">
 
                 <div class="top-selling-title reveal">
                     <span></span>
-                    <h3>Slice Kulfi Collection</h3>
+                    <h3>Slice Kulfi Collection (20 Flavours)</h3>
                     <span></span>
                 </div>
 
-                <div class="format-showcase-container reveal">
+                <div class="kulfi-grid" id="sliceKulfiGrid">
 
-                    <div class="format-editorial-card format-editorial-wide">
-                        <span class="editorial-badge">TRADITIONAL ROUND CUT</span>
-                        <h3>Explore our Slice Kulfi collection</h3>
-                        <p>
-                            Crafted in traditional cylindrical moulds, our Slice Kulfis are served by slicing the chilled log into thick, velvety round discs, garnished generously with slivered pistachios, almonds, and rose syrup. Perfect for catering, dinner parties, and special dessert platters.
-                        </p>
-                        <div class="editorial-features">
-                            <div><img src="slice.png" alt="Roll-Cut Slices" class="feat-inline-icon" loading="lazy"> Traditional Roll-Cut Slices</div>
-                            <div><img src="why-flavours.png" alt="Classic Flavours" class="feat-inline-icon" loading="lazy"> Classic Malai, Pista & Dry Fruit Flavours</div>
-                            <div><img src="feat-celebration.png" alt="Events Platters" class="feat-inline-icon" loading="lazy"> Ideal for Events & Dining Platters</div>
+                    <!-- 01 DRY FRUITS & NUTS KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-1">
+                        <div class="kulfi-photo">
+                            <img src="01-dry-fruits-nuts-slice-kulfi.png" alt="Dry Fruits & Nuts Kulfi - Slice Kulfi" loading="lazy">
+                            <span class="kulfi-tag">ROYAL CRUNCH</span>
                         </div>
-                        <a href="#contact" class="editorial-enquiry-btn">ENQUIRE FOR SLICE KULFI</a>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">01</span>
+                            <h3>Dry Fruits &amp; Nuts Kulfi</h3>
+                            <p>Rich creamy kulfi loaded with roasted cashews, almonds and pistachios.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Slice Kulfi</span>
+                                <a href="product.html?product=sliceDryFruitsNuts" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 02 PAAN MASALA KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-2">
+                        <div class="kulfi-photo">
+                            <img src="02-paan-masala-slice-kulfi.png" alt="Paan Masala Kulfi - Slice Kulfi" loading="lazy">
+                            <span class="kulfi-tag">HERBAL REFRESH</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">02</span>
+                            <h3>Paan Masala Kulfi</h3>
+                            <p>Authentic refreshing cooling flavours of betel leaves and fragrant gulkand.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Slice Kulfi</span>
+                                <a href="product.html?product=slicePaanMasala" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 03 BUTTERSCOTCH KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-3">
+                        <div class="kulfi-photo">
+                            <img src="03-butterscotch-slice-kulfi.png" alt="Butterscotch Kulfi - Slice Kulfi" loading="lazy">
+                            <span class="kulfi-tag">SWEET CRUNCH</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">03</span>
+                            <h3>Butterscotch Kulfi</h3>
+                            <p>Sweet caramelized butterscotch crunch and natural buttery aroma.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Slice Kulfi</span>
+                                <a href="product.html?product=sliceButterscotch" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 04 ELAICHI SPECIAL KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-4">
+                        <div class="kulfi-photo">
+                            <img src="04-elaichi-special-slice-kulfi.png" alt="Elaichi Special Kulfi - Slice Kulfi" loading="lazy">
+                            <span class="kulfi-tag">HERITAGE CLASSIC</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">04</span>
+                            <h3>Elaichi Special Kulfi</h3>
+                            <p>Infused with aromatic, hand-crushed green cardamom and simmered cream.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Slice Kulfi</span>
+                                <a href="product.html?product=sliceElaichiSpecial" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 05 ALPHONSO MANGO MALAI KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-1">
+                        <div class="kulfi-photo">
+                            <img src="05-alphonso-mango-malai-slice-kulfi.png" alt="Alphonso Mango Malai Kulfi - Slice Kulfi" loading="lazy">
+                            <span class="kulfi-tag">SEASONAL FAVORITE</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">05</span>
+                            <h3>Alphonso Mango Malai Kulfi</h3>
+                            <p>Ripe Ratnagiri Alphonso mango pulp blended with thick simmered malai.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Slice Kulfi</span>
+                                <a href="product.html?product=sliceAlphonsoMangoMalai" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 06 LITCHI KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-2">
+                        <div class="kulfi-photo">
+                            <img src="06-litchi-slice-kulfi.png" alt="Litchi Kulfi - Slice Kulfi" loading="lazy">
+                            <span class="kulfi-tag">GOURMET TWIST</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">06</span>
+                            <h3>Litchi Kulfi</h3>
+                            <p>Delicate litchi sweetness and velvety smooth kulfi texture.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Slice Kulfi</span>
+                                <a href="product.html?product=sliceLitchi" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 07 CARAMEL COFFEE KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-3">
+                        <div class="kulfi-photo">
+                            <img src="07-caramel-coffee-slice-kulfi.png" alt="Caramel Coffee Kulfi - Slice Kulfi" loading="lazy">
+                            <span class="kulfi-tag">MODERN BLEND</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">07</span>
+                            <h3>Caramel Coffee Kulfi</h3>
+                            <p>Bold roasted South Indian coffee with sweet golden caramel ribbons.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Slice Kulfi</span>
+                                <a href="product.html?product=sliceCaramelCoffee" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 08 STRAWBERRY KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-4">
+                        <div class="kulfi-photo">
+                            <img src="08-strawberry-slice-kulfi.png" alt="Strawberry Kulfi - Slice Kulfi" loading="lazy">
+                            <span class="kulfi-tag">FRUITY DELIGHT</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">08</span>
+                            <h3>Strawberry Kulfi</h3>
+                            <p>Fragrant strawberry fruit essence blended harmoniously with thick kulfi.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Slice Kulfi</span>
+                                <a href="product.html?product=sliceStrawberry" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 09 TENDER COCONUT KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-1">
+                        <div class="kulfi-photo">
+                            <img src="09-tender-coconut-slice-kulfi.png" alt="Tender Coconut Kulfi - Slice Kulfi" loading="lazy">
+                            <span class="kulfi-tag">COASTAL SPECIAL</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">09</span>
+                            <h3>Tender Coconut Kulfi</h3>
+                            <p>Fresh tender coconut malai bits giving a refreshing tropical bite.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Slice Kulfi</span>
+                                <a href="product.html?product=sliceTenderCoconut" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 10 MALAI KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-2">
+                        <div class="kulfi-photo">
+                            <img src="10-malai-slice-kulfi.png" alt="Malai Kulfi - Slice Kulfi" loading="lazy">
+                            <span class="kulfi-tag">BEST SELLER</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">10</span>
+                            <h3>Malai Kulfi</h3>
+                            <p>Rich, creamy and traditionally made with pure simmered milk.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Slice Kulfi</span>
+                                <a href="product.html?product=sliceMalai" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 11 KESAR KHAJOOR KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-3">
+                        <div class="kulfi-photo">
+                            <img src="11-kesar-khajoor-slice-kulfi.png" alt="Kesar Khajoor Kulfi - Slice Kulfi" loading="lazy">
+                            <span class="kulfi-tag">ROYAL BLEND</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">11</span>
+                            <h3>Kesar Khajoor Kulfi</h3>
+                            <p>Natural Arabian dates paired with fragrant saffron strands.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Slice Kulfi</span>
+                                <a href="product.html?product=sliceKesarKhajoor" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 12 SHAHI GULAB GULKAND KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-4">
+                        <div class="kulfi-photo">
+                            <img src="12-shahi-gulab-gulkand-slice-kulfi.png" alt="Shahi Gulab Gulkand Kulfi - Slice Kulfi" loading="lazy">
+                            <span class="kulfi-tag">FLORAL ESSENCE</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">12</span>
+                            <h3>Shahi Gulab Gulkand Kulfi</h3>
+                            <p>Sun-cooked Damascus rose petal preserve (gulkand) and floral essence.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Slice Kulfi</span>
+                                <a href="product.html?product=sliceShahiGulabGulkand" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 13 OREO KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-1">
+                        <div class="kulfi-photo">
+                            <img src="13-oreo-slice-kulfi.png" alt="Oreo Kulfi - Slice Kulfi" loading="lazy">
+                            <span class="kulfi-tag">COOKIE CRUNCH</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">13</span>
+                            <h3>Oreo Kulfi</h3>
+                            <p>Rich creamy kulfi loaded with crunchy Oreo cookie crumbles in every bite.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Slice Kulfi</span>
+                                <a href="product.html?product=sliceOreo" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 14 BLACK CURRANT KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-2">
+                        <div class="kulfi-photo">
+                            <img src="14-black-currant-slice-kulfi.png" alt="Black Currant Kulfi - Slice Kulfi" loading="lazy">
+                            <span class="kulfi-tag">EXOTIC BERRY</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">14</span>
+                            <h3>Black Currant Kulfi</h3>
+                            <p>Tangy-sweet wild black currants blended into rich traditional kulfi.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Slice Kulfi</span>
+                                <a href="product.html?product=sliceBlackCurrant" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 15 CHOCOLATE KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-3">
+                        <div class="kulfi-photo">
+                            <img src="15-chocolate-slice-kulfi.png" alt="Chocolate Kulfi - Slice Kulfi" loading="lazy">
+                            <span class="kulfi-tag">INDULGENT COCOA</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">15</span>
+                            <h3>Chocolate Kulfi</h3>
+                            <p>Premium rich cocoa meets dense, slow-cooked Indian kulfi cream.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Slice Kulfi</span>
+                                <a href="product.html?product=sliceChocolate" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 16 PISTA BADAM KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-4">
+                        <div class="kulfi-photo">
+                            <img src="16-pista-badam-slice-kulfi.png" alt="Pista Badam Kulfi - Slice Kulfi" loading="lazy">
+                            <span class="kulfi-tag">NUT ENRICHED</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">16</span>
+                            <h3>Pista Badam Kulfi</h3>
+                            <p>Creamy kulfi enriched with pistachios and premium almonds.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Slice Kulfi</span>
+                                <a href="product.html?product=slicePistaBadam" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 17 ROYAL KESAR PISTA KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-1">
+                        <div class="kulfi-photo">
+                            <img src="17-royal-kesar-pista-slice-kulfi.png" alt="Royal Kesar Pista Kulfi - Slice Kulfi" loading="lazy">
+                            <span class="kulfi-tag">PREMIUM SAFFRON</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">17</span>
+                            <h3>Royal Kesar Pista Kulfi</h3>
+                            <p>Aromatic saffron and crunchy pistachios with smooth kulfi base.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Slice Kulfi</span>
+                                <a href="product.html?product=sliceRoyalKesarPista" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 18 KESAR BADAM KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-2">
+                        <div class="kulfi-photo">
+                            <img src="18-kesar-badam-slice-kulfi.png" alt="Kesar Badam Kulfi - Slice Kulfi" loading="lazy">
+                            <span class="kulfi-tag">POPULAR</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">18</span>
+                            <h3>Kesar Badam Kulfi</h3>
+                            <p>Fragrant saffron blended with premium crunchy almonds.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Slice Kulfi</span>
+                                <a href="product.html?product=sliceKesarBadam" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 19 PINKY GUAVA KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-3">
+                        <div class="kulfi-photo">
+                            <img src="19-pinky-guava-slice-kulfi.png" alt="Pinky Guava Kulfi - Slice Kulfi" loading="lazy">
+                            <span class="kulfi-tag">TROPICAL PUNCH</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">19</span>
+                            <h3>Pinky Guava Kulfi</h3>
+                            <p>Ripe pink guava pulp with a hint of mild masala saltiness.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Slice Kulfi</span>
+                                <a href="product.html?product=slicePinkyGuava" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 20 KITKAT KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-4">
+                        <div class="kulfi-photo">
+                            <img src="20-kitkat-slice-kulfi.png" alt="KitKat Kulfi - Slice Kulfi" loading="lazy">
+                            <span class="kulfi-tag">WAFER DELIGHT</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">20</span>
+                            <h3>KitKat Kulfi</h3>
+                            <p>Creamy kulfi with crispy KitKat wafer bits for a chocolatey, crunchy indulgence.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Slice Kulfi</span>
+                                <a href="product.html?product=sliceKitkat" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
                     </div>
 
                 </div>
@@ -767,37 +1478,402 @@
 
 
             <!-- =================================================
-                 TAB 4: TUB KULFI PANEL
+                 TAB 4: TUB KULFI PANEL (20 CONFIRMED PRODUCTS)
             ================================================== -->
 
             <div id="panel-tub" class="format-panel">
 
                 <div class="top-selling-title reveal">
                     <span></span>
-                    <h3>Tub Kulfi Collection</h3>
+                    <h3>Tub Kulfi Collection (20 Flavours)</h3>
                     <span></span>
                 </div>
 
-                <div class="format-showcase-container reveal">
+                <div class="kulfi-grid" id="tubKulfiGrid">
 
-                    <div class="format-editorial-card format-editorial-wide">
-                        <span class="editorial-badge">FAMILY & PARTY PACKS</span>
-                        <h3>Explore our Tub Kulfi collection</h3>
-                        <p>
-                            Enjoy Kulfi Corner together with family and friends. Our Tub Kulfi format brings the same dense, slow-cooked authentic taste in generous 500ml and 1000ml tubs designed for easy scooping, family celebrations, and festive dessert tables.
-                        </p>
-                        <div class="editorial-features">
-                            <div><img src="tub.png" alt="Party Tubs" class="feat-inline-icon" loading="lazy"> 500ml & 1000ml Party Tubs</div>
-                            <div><img src="why-fresh.png" alt="Family Gatherings" class="feat-inline-icon" loading="lazy"> Perfect for Home Freezers & Gatherings</div>
-                            <div><img src="mini-kulfi-events.png" alt="Banquets & Weddings" class="feat-inline-icon" loading="lazy"> Pre-order for Weddings & Banquets</div>
+                    <!-- 01 DRY FRUITS & NUTS KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-1">
+                        <div class="kulfi-photo">
+                            <img src="01-dry-fruits-nuts-tub-kulfi.png" alt="Dry Fruits & Nuts Kulfi - Tub Kulfi" loading="lazy">
+                            <span class="kulfi-tag">ROYAL CRUNCH</span>
                         </div>
-                        <a href="#contact" class="editorial-enquiry-btn">ENQUIRE FOR TUB KULFI</a>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">01</span>
+                            <h3>Dry Fruits &amp; Nuts Kulfi</h3>
+                            <p>Rich creamy kulfi loaded with roasted cashews, almonds and pistachios.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Tub Kulfi</span>
+                                <a href="product.html?product=tubDryFruitsNuts" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 02 PAAN MASALA KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-2">
+                        <div class="kulfi-photo">
+                            <img src="02-paan-masala-tub-kulfi.png" alt="Paan Masala Kulfi - Tub Kulfi" loading="lazy">
+                            <span class="kulfi-tag">HERBAL REFRESH</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">02</span>
+                            <h3>Paan Masala Kulfi</h3>
+                            <p>Authentic refreshing cooling flavours of betel leaves and fragrant gulkand.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Tub Kulfi</span>
+                                <a href="product.html?product=tubPaanMasala" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 03 BUTTERSCOTCH KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-3">
+                        <div class="kulfi-photo">
+                            <img src="03-butterscotch-tub-kulfi.png" alt="Butterscotch Kulfi - Tub Kulfi" loading="lazy">
+                            <span class="kulfi-tag">SWEET CRUNCH</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">03</span>
+                            <h3>Butterscotch Kulfi</h3>
+                            <p>Sweet caramelized butterscotch crunch and natural buttery aroma.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Tub Kulfi</span>
+                                <a href="product.html?product=tubButterscotch" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 04 ELAICHI SPECIAL KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-4">
+                        <div class="kulfi-photo">
+                            <img src="04-elaichi-special-tub-kulfi.png" alt="Elaichi Special Kulfi - Tub Kulfi" loading="lazy">
+                            <span class="kulfi-tag">HERITAGE CLASSIC</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">04</span>
+                            <h3>Elaichi Special Kulfi</h3>
+                            <p>Infused with aromatic, hand-crushed green cardamom and simmered cream.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Tub Kulfi</span>
+                                <a href="product.html?product=tubElaichiSpecial" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 05 ALPHONSO MANGO MALAI KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-1">
+                        <div class="kulfi-photo">
+                            <img src="05-alphonso-mango-malai-tub-kulfi.png" alt="Alphonso Mango Malai Kulfi - Tub Kulfi" loading="lazy">
+                            <span class="kulfi-tag">SEASONAL FAVORITE</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">05</span>
+                            <h3>Alphonso Mango Malai Kulfi</h3>
+                            <p>Ripe Ratnagiri Alphonso mango pulp blended with thick simmered malai.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Tub Kulfi</span>
+                                <a href="product.html?product=tubAlphonsoMangoMalai" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 06 LITCHI KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-2">
+                        <div class="kulfi-photo">
+                            <img src="06-litchi-tub-kulfi.png" alt="Litchi Kulfi - Tub Kulfi" loading="lazy">
+                            <span class="kulfi-tag">GOURMET TWIST</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">06</span>
+                            <h3>Litchi Kulfi</h3>
+                            <p>Delicate litchi sweetness and velvety smooth kulfi texture.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Tub Kulfi</span>
+                                <a href="product.html?product=tubLitchi" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 07 CARAMEL COFFEE KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-3">
+                        <div class="kulfi-photo">
+                            <img src="07-caramel-coffee-tub-kulfi.png" alt="Caramel Coffee Kulfi - Tub Kulfi" loading="lazy">
+                            <span class="kulfi-tag">MODERN BLEND</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">07</span>
+                            <h3>Caramel Coffee Kulfi</h3>
+                            <p>Bold roasted South Indian coffee with sweet golden caramel ribbons.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Tub Kulfi</span>
+                                <a href="product.html?product=tubCaramelCoffee" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 08 STRAWBERRY KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-4">
+                        <div class="kulfi-photo">
+                            <img src="08-strawberry-tub-kulfi.png" alt="Strawberry Kulfi - Tub Kulfi" loading="lazy">
+                            <span class="kulfi-tag">FRUITY DELIGHT</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">08</span>
+                            <h3>Strawberry Kulfi</h3>
+                            <p>Fragrant strawberry fruit essence blended harmoniously with thick kulfi.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Tub Kulfi</span>
+                                <a href="product.html?product=tubStrawberry" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 09 TENDER COCONUT KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-1">
+                        <div class="kulfi-photo">
+                            <img src="09-tender-coconut-tub-kulfi.png" alt="Tender Coconut Kulfi - Tub Kulfi" loading="lazy">
+                            <span class="kulfi-tag">COASTAL SPECIAL</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">09</span>
+                            <h3>Tender Coconut Kulfi</h3>
+                            <p>Fresh tender coconut malai bits giving a refreshing tropical bite.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Tub Kulfi</span>
+                                <a href="product.html?product=tubTenderCoconut" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 10 MALAI KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-2">
+                        <div class="kulfi-photo">
+                            <img src="10-malai-tub-kulfi.png" alt="Malai Kulfi - Tub Kulfi" loading="lazy">
+                            <span class="kulfi-tag">BEST SELLER</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">10</span>
+                            <h3>Malai Kulfi</h3>
+                            <p>Rich, creamy and traditionally made with pure simmered milk.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Tub Kulfi</span>
+                                <a href="product.html?product=tubMalai" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 11 KESAR KHAJOOR KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-3">
+                        <div class="kulfi-photo">
+                            <img src="11-kesar-khajoor-tub-kulfi.png" alt="Kesar Khajoor Kulfi - Tub Kulfi" loading="lazy">
+                            <span class="kulfi-tag">ROYAL BLEND</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">11</span>
+                            <h3>Kesar Khajoor Kulfi</h3>
+                            <p>Natural Arabian dates paired with fragrant saffron strands.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Tub Kulfi</span>
+                                <a href="product.html?product=tubKesarKhajoor" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 12 SHAHI GULAB GULKAND KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-4">
+                        <div class="kulfi-photo">
+                            <img src="12-shahi-gulab-gulkand-tub-kulfi.png" alt="Shahi Gulab Gulkand Kulfi - Tub Kulfi" loading="lazy">
+                            <span class="kulfi-tag">FLORAL ESSENCE</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">12</span>
+                            <h3>Shahi Gulab Gulkand Kulfi</h3>
+                            <p>Sun-cooked Damascus rose petal preserve (gulkand) and floral essence.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Tub Kulfi</span>
+                                <a href="product.html?product=tubShahiGulabGulkand" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 13 OREO KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-1">
+                        <div class="kulfi-photo">
+                            <img src="13-oreo-tub-kulfi.png" alt="Oreo Kulfi - Tub Kulfi" loading="lazy">
+                            <span class="kulfi-tag">COOKIE CRUNCH</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">13</span>
+                            <h3>Oreo Kulfi</h3>
+                            <p>Rich creamy kulfi loaded with crunchy Oreo cookie crumbles in every bite.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Tub Kulfi</span>
+                                <a href="product.html?product=tubOreo" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 14 BLACK CURRANT KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-2">
+                        <div class="kulfi-photo">
+                            <img src="14-black-currant-tub-kulfi.png" alt="Black Currant Kulfi - Tub Kulfi" loading="lazy">
+                            <span class="kulfi-tag">EXOTIC BERRY</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">14</span>
+                            <h3>Black Currant Kulfi</h3>
+                            <p>Tangy-sweet wild black currants blended into rich traditional kulfi.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Tub Kulfi</span>
+                                <a href="product.html?product=tubBlackCurrant" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 15 CHOCOLATE KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-3">
+                        <div class="kulfi-photo">
+                            <img src="15-chocolate-tub-kulfi.png" alt="Chocolate Kulfi - Tub Kulfi" loading="lazy">
+                            <span class="kulfi-tag">INDULGENT COCOA</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">15</span>
+                            <h3>Chocolate Kulfi</h3>
+                            <p>Premium rich cocoa meets dense, slow-cooked Indian kulfi cream.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Tub Kulfi</span>
+                                <a href="product.html?product=tubChocolate" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 16 PISTA BADAM KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-4">
+                        <div class="kulfi-photo">
+                            <img src="16-pista-badam-tub-kulfi.png" alt="Pista Badam Kulfi - Tub Kulfi" loading="lazy">
+                            <span class="kulfi-tag">NUT ENRICHED</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">16</span>
+                            <h3>Pista Badam Kulfi</h3>
+                            <p>Creamy kulfi enriched with pistachios and premium almonds.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Tub Kulfi</span>
+                                <a href="product.html?product=tubPistaBadam" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 17 ROYAL KESAR PISTA KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-1">
+                        <div class="kulfi-photo">
+                            <img src="17-royal-kesar-pista-tub-kulfi.png" alt="Royal Kesar Pista Kulfi - Tub Kulfi" loading="lazy">
+                            <span class="kulfi-tag">PREMIUM SAFFRON</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">17</span>
+                            <h3>Royal Kesar Pista Kulfi</h3>
+                            <p>Aromatic saffron and crunchy pistachios with smooth kulfi base.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Tub Kulfi</span>
+                                <a href="product.html?product=tubRoyalKesarPista" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 18 KESAR BADAM KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-2">
+                        <div class="kulfi-photo">
+                            <img src="18-kesar-badam-tub-kulfi.png" alt="Kesar Badam Kulfi - Tub Kulfi" loading="lazy">
+                            <span class="kulfi-tag">POPULAR</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">18</span>
+                            <h3>Kesar Badam Kulfi</h3>
+                            <p>Fragrant saffron blended with premium crunchy almonds.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Tub Kulfi</span>
+                                <a href="product.html?product=tubKesarBadam" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 19 PINKY GUAVA KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-3">
+                        <div class="kulfi-photo">
+                            <img src="19-pinky-guava-tub-kulfi.png" alt="Pinky Guava Kulfi - Tub Kulfi" loading="lazy">
+                            <span class="kulfi-tag">TROPICAL PUNCH</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">19</span>
+                            <h3>Pinky Guava Kulfi</h3>
+                            <p>Ripe pink guava pulp with a hint of mild masala saltiness.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Tub Kulfi</span>
+                                <a href="product.html?product=tubPinkyGuava" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 20 KITKAT KULFI -->
+                    <div class="kulfi-card reveal reveal-delay-4">
+                        <div class="kulfi-photo">
+                            <img src="20-kitkat-tub-kulfi.png" alt="KitKat Kulfi - Tub Kulfi" loading="lazy">
+                            <span class="kulfi-tag">WAFER DELIGHT</span>
+                        </div>
+                        <div class="kulfi-details">
+                            <span class="kulfi-no">20</span>
+                            <h3>KitKat Kulfi</h3>
+                            <p>Creamy kulfi with crispy KitKat wafer bits for a chocolatey, crunchy indulgence.</p>
+                            <div class="kulfi-footer">
+                                <span class="kulfi-badge-format">Tub Kulfi</span>
+                                <a href="product.html?product=tubKitkat" class="details-btn">
+                                    VIEW DETAILS <span>&rarr;</span>
+                                </a>
+                            </div>
+                        </div>
                     </div>
 
                 </div>
 
             </div>
-
         </section>
 
 

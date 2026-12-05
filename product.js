@@ -246,6 +246,254 @@ const kulfis = {
 
 };
 
+// Populate Pot Kulfi, Tub Kulfi and Slice Kulfi (20 flavours each)
+(function () {
+    const baseFlavours = [
+        {
+            slug: "dry-fruits-nuts",
+            keySuffix: "DryFruitsNuts",
+            number: "01",
+            name: "Dry Fruits & Nuts Kulfi",
+            tag: "ROYAL CRUNCH",
+            shortDesc: "Rich creamy kulfi loaded with roasted cashews, almonds and pistachios.",
+            description: "A royal blend of rich creamy kulfi loaded with handpicked dry fruits and crunchy roasted nuts.",
+            ingredients: "Pure full-cream milk, cashew nuts, almonds, pistachios, cardamom, sugar and natural extracts.",
+            speciality: "Generously studded with crunchy roasted nuts in every bite for a truly rich, royal texture."
+        },
+        {
+            slug: "paan-masala",
+            keySuffix: "PaanMasala",
+            number: "02",
+            name: "Paan Masala Kulfi",
+            tag: "HERBAL REFRESH",
+            shortDesc: "Authentic refreshing cooling flavours of betel leaves and fragrant gulkand.",
+            description: "A refreshing after-meal dessert infused with authentic cooling flavours of traditional betel leaves and aromatic spices.",
+            ingredients: "Pure full-cream milk, fresh paan extract, gulkand, fennel, cardamom and natural sweetness.",
+            speciality: "Authentic refreshing paan flavour perfectly balancing sweetness with a cooling herbal finish."
+        },
+        {
+            slug: "butterscotch",
+            keySuffix: "Butterscotch",
+            number: "03",
+            name: "Butterscotch Kulfi",
+            tag: "SWEET CRUNCH",
+            shortDesc: "Sweet caramelized butterscotch crunch and natural buttery aroma.",
+            description: "Rich traditional kulfi loaded with sweet caramelized butterscotch crunch and natural buttery aroma.",
+            ingredients: "Pure full-cream milk, butterscotch pralines, brown sugar, cardamom and natural flavours.",
+            speciality: "Irresistible contrast of velvety frozen kulfi and crispy golden butterscotch pralines."
+        },
+        {
+            slug: "elaichi-special",
+            keySuffix: "ElaichiSpecial",
+            number: "04",
+            name: "Elaichi Special Kulfi",
+            tag: "HERITAGE CLASSIC",
+            shortDesc: "Infused with aromatic, hand-crushed green cardamom and simmered cream.",
+            description: "The timeless Indian classic infused with aromatic, hand-crushed green cardamom seeds and simmered cream.",
+            ingredients: "Pure full-cream milk, freshly ground green cardamom, saffron strands, cream and sugar.",
+            speciality: "Pure fragrant cardamom aroma that defines authentic royal Indian dessert heritage."
+        },
+        {
+            slug: "alphonso-mango-malai",
+            keySuffix: "AlphonsoMangoMalai",
+            number: "05",
+            name: "Alphonso Mango Malai Kulfi",
+            tag: "SEASONAL FAVORITE",
+            shortDesc: "Ripe Ratnagiri Alphonso mango pulp blended with thick simmered malai.",
+            description: "Crafted with the king of mangoes, combining luscious Alphonso mango pulp with thick slow-simmered malai.",
+            ingredients: "Pure full-cream milk, Alphonso mango pulp, fresh milk, cardamom and sugar.",
+            speciality: "Naturally sweet tropical richness of ripe Alphonso mangoes blended into slow-cooked malai."
+        },
+        {
+            slug: "litchi",
+            keySuffix: "Litchi",
+            number: "06",
+            name: "Litchi Kulfi",
+            tag: "GOURMET TWIST",
+            shortDesc: "Delicate litchi sweetness and velvety smooth kulfi texture.",
+            description: "A delightful, refreshing fusion of delicate litchi fruit sweetness and traditional creamy kulfi texture.",
+            ingredients: "Pure full-cream milk, natural litchi pulp, cardamom, sugar and thick cream.",
+            speciality: "Subtle fruity aroma and light natural sweetness for a refreshing gourmet experience."
+        },
+        {
+            slug: "caramel-coffee",
+            keySuffix: "CaramelCoffee",
+            number: "07",
+            name: "Caramel Coffee Kulfi",
+            tag: "MODERN BLEND",
+            shortDesc: "Bold roasted South Indian coffee with sweet golden caramel ribbons.",
+            description: "A modern favourite pairing bold roasted South Indian coffee with sweet golden caramel ribbons.",
+            ingredients: "Pure full-cream milk, premium roasted coffee extract, golden caramel, sugar and cream.",
+            speciality: "Bold roasted coffee depth softened by sweet, velvety slow-cooked milk."
+        },
+        {
+            slug: "strawberry",
+            keySuffix: "Strawberry",
+            number: "08",
+            name: "Strawberry Kulfi",
+            tag: "FRUITY DELIGHT",
+            shortDesc: "Fragrant strawberry fruit essence blended harmoniously with thick kulfi.",
+            description: "Ripe, fragrant strawberry essence blended harmoniously with thick slow-simmered Indian kulfi.",
+            ingredients: "Pure full-cream milk, natural strawberry fruit blend, cream, cardamom and sugar.",
+            speciality: "Vibrant fruit flavour with a wonderfully smooth, velvety pink kulfi finish."
+        },
+        {
+            slug: "tender-coconut",
+            keySuffix: "TenderCoconut",
+            number: "09",
+            name: "Tender Coconut Kulfi",
+            tag: "COASTAL SPECIAL",
+            shortDesc: "Fresh tender coconut malai bits giving a refreshing tropical bite.",
+            description: "Inspired by coastal South India, made with freshly grated tender coconut malai and natural coconut essence.",
+            ingredients: "Pure full-cream milk, fresh tender coconut malai, natural coconut extract and sugar.",
+            speciality: "Naturally refreshing tender coconut bits giving a soothing, light texture in every bite."
+        },
+        {
+            slug: "malai",
+            keySuffix: "Malai",
+            number: "10",
+            name: "Malai Kulfi",
+            tag: "BEST SELLER",
+            shortDesc: "Rich, creamy and traditionally made with pure simmered milk.",
+            description: "A rich and creamy traditional kulfi made with pure milk. Slow preparation gives it a smooth texture and authentic Indian taste.",
+            ingredients: "Pure milk, sugar, cardamom, cream and selected natural ingredients.",
+            speciality: "Our classic signature flavour. Simple, creamy and made for people who love traditional kulfi."
+        },
+        {
+            slug: "kesar-khajoor",
+            keySuffix: "KesarKhajoor",
+            number: "11",
+            name: "Kesar Khajoor Kulfi",
+            tag: "ROYAL BLEND",
+            shortDesc: "Natural Arabian dates paired with fragrant saffron strands.",
+            description: "Rich natural dates (khajoor) paired with fragrant royal saffron and thick slow-boiled milk.",
+            ingredients: "Pure full-cream milk, premium Arabian dates, Kashmiri saffron, cardamom and sugar.",
+            speciality: "Deep earthy date sweetness combined with the regal aroma of pure saffron strands."
+        },
+        {
+            slug: "shahi-gulab-gulkand",
+            keySuffix: "ShahiGulabGulkand",
+            number: "12",
+            name: "Shahi Gulab Gulkand Kulfi",
+            tag: "FLORAL ESSENCE",
+            shortDesc: "Sun-cooked Damascus rose petal preserve (gulkand) and floral essence.",
+            description: "A royal blend infused with sun-cooked Damascus rose petal preserve (gulkand) and pure floral essence.",
+            ingredients: "Pure full-cream milk, organic gulkand, rose water, cardamom and sugar.",
+            speciality: "A fragrant, naturally cooling delicacy inspired by classic royal Indian banquets."
+        },
+        {
+            slug: "oreo",
+            keySuffix: "Oreo",
+            number: "13",
+            name: "Oreo Kulfi",
+            tag: "COOKIE CRUNCH",
+            shortDesc: "Rich creamy kulfi loaded with crunchy Oreo cookie crumbles in every bite.",
+            description: "A delightful fusion of rich creamy kulfi with crunchy Oreo cookie crumbles blended in every bite.",
+            ingredients: "Pure full-cream milk, Oreo cookie crumbles, cream, sugar and natural flavours.",
+            speciality: "Irresistible crunch of Oreo cookies perfectly paired with our dense, slow-cooked kulfi base."
+        },
+        {
+            slug: "black-currant",
+            keySuffix: "BlackCurrant",
+            number: "14",
+            name: "Black Currant Kulfi",
+            tag: "EXOTIC BERRY",
+            shortDesc: "Tangy-sweet wild black currants blended into rich traditional kulfi.",
+            description: "Tangy-sweet wild black currants blended seamlessly into rich, creamy traditional kulfi.",
+            ingredients: "Pure full-cream milk, wild black currant fruit crush, cream and sugar.",
+            speciality: "Zesty berry notes perfectly balancing the rich density of slow-reduced milk."
+        },
+        {
+            slug: "chocolate",
+            keySuffix: "Chocolate",
+            number: "15",
+            name: "Chocolate Kulfi",
+            tag: "INDULGENT COCOA",
+            shortDesc: "Premium rich cocoa meets dense, slow-cooked Indian kulfi cream.",
+            description: "A decadent fusion of premium rich cocoa and dense, slow-cooked Indian kulfi cream.",
+            ingredients: "Pure full-cream milk, rich cocoa solids, dark chocolate blend, sugar and cream.",
+            speciality: "Deep chocolate indulgence meeting traditional dense rabri-style texture."
+        },
+        {
+            slug: "pista-badam",
+            keySuffix: "PistaBadam",
+            number: "16",
+            name: "Pista Badam Kulfi",
+            tag: "NUT ENRICHED",
+            shortDesc: "Creamy kulfi enriched with pistachios and premium almonds.",
+            description: "Creamy kulfi enriched with premium pistachios and almonds for a delicious nutty flavour.",
+            ingredients: "Pure milk, pistachios, almonds, sugar, cardamom and natural ingredients.",
+            speciality: "A rich nut-filled kulfi combining the flavour of pistachios and almonds."
+        },
+        {
+            slug: "royal-kesar-pista",
+            keySuffix: "RoyalKesarPista",
+            number: "17",
+            name: "Royal Kesar Pista Kulfi",
+            tag: "PREMIUM SAFFRON",
+            shortDesc: "Aromatic saffron and crunchy pistachios with smooth kulfi base.",
+            description: "A delicious blend of aromatic saffron and crunchy pistachios with a smooth traditional kulfi base.",
+            ingredients: "Pure milk, saffron, pistachios, sugar, cardamom and natural ingredients.",
+            speciality: "The perfect balance of saffron aroma and pistachio richness in every bite."
+        },
+        {
+            slug: "kesar-badam",
+            keySuffix: "KesarBadam",
+            number: "18",
+            name: "Kesar Badam Kulfi",
+            tag: "POPULAR",
+            shortDesc: "Fragrant saffron blended with premium crunchy almonds.",
+            description: "A luxurious combination of fragrant saffron and premium almonds blended into rich and creamy kulfi.",
+            ingredients: "Pure milk, saffron, almonds, sugar, cardamom and natural ingredients.",
+            speciality: "Premium saffron and crunchy almonds give this kulfi its rich aroma and distinctive taste."
+        },
+        {
+            slug: "pinky-guava",
+            keySuffix: "PinkyGuava",
+            number: "19",
+            name: "Pinky Guava Kulfi",
+            tag: "TROPICAL PUNCH",
+            shortDesc: "Ripe pink guava pulp with a hint of mild masala saltiness.",
+            description: "A tropical sensation made from ripe pink guava pulp with a hint of mild masala sweetness.",
+            ingredients: "Pure full-cream milk, ripe pink guava pulp, cream, subtle spice salt and sugar.",
+            speciality: "Authentic tropical pink guava punch with a creamy frozen kulfi twist."
+        },
+        {
+            slug: "kitkat",
+            keySuffix: "Kitkat",
+            number: "20",
+            name: "KitKat Kulfi",
+            tag: "WAFER DELIGHT",
+            shortDesc: "Creamy kulfi with crispy KitKat wafer bits for a chocolatey, crunchy indulgence.",
+            description: "Creamy traditional kulfi meets the iconic crispy wafer layers of KitKat in this indulgent frozen treat.",
+            ingredients: "Pure full-cream milk, KitKat wafer pieces, chocolate, cream and sugar.",
+            speciality: "Crispy KitKat wafer bits hidden inside dense, creamy kulfi for a satisfying chocolatey crunch."
+        }
+    ];
+
+    const formats = [
+        { prefix: "pot", category: "Pot Kulfi", fileSuffix: "pot-kulfi.png" },
+        { prefix: "tub", category: "Tub Kulfi", fileSuffix: "tub-kulfi.png" },
+        { prefix: "slice", category: "Slice Kulfi", fileSuffix: "slice-kulfi.png" }
+    ];
+
+    formats.forEach(function (fmt) {
+        baseFlavours.forEach(function (item) {
+            const key = fmt.prefix + item.keySuffix;
+            kulfis[key] = {
+                number: item.number,
+                category: fmt.category,
+                format: fmt.prefix,
+                name: item.name,
+                image: item.number + "-" + item.slug + "-" + fmt.fileSuffix,
+                description: item.description,
+                ingredients: item.ingredients,
+                speciality: item.speciality
+            };
+        });
+    });
+})();
+
 
 /* =========================================================
    EXPORT / RUNTIME LOGIC FOR PRODUCT DETAIL PAGE
