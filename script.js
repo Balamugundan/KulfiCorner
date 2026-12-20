@@ -89,7 +89,7 @@ document.addEventListener("DOMContentLoaded", function () {
        2. SMOOTH SCROLLING WITH PRECISE NAVBAR OFFSET
        ========================================================================== */
 
-    const scrollLinks = document.querySelectorAll('.nav-link, .hero-btn, .details-btn, .story-cta-btn, .cta-banner-primary, .cta-banner-secondary, .promise-btn, .coming-btn, .view-all-btn, .footer-links a');
+    const scrollLinks = document.querySelectorAll('.nav-link, .hero-btn, .details-btn, .story-cta-btn, .cta-banner-primary, .cta-banner-secondary, .promise-btn, .coming-btn, .view-all-btn, .category-back-btn, .footer-links a');
 
     scrollLinks.forEach(function (link) {
         link.addEventListener("click", function (e) {
@@ -420,18 +420,22 @@ document.addEventListener("DOMContentLoaded", function () {
 
             const nameInput = document.getElementById("contactName");
             const phoneInput = document.getElementById("contactPhone");
+            const cityInput = document.getElementById("contactCity");
+            const areaInput = document.getElementById("contactArea");
             const emailInput = document.getElementById("contactEmail");
             const messageInput = document.getElementById("contactMessage");
             const submitBtn = contactForm.querySelector(".form-submit-btn") || contactForm.querySelector("button[type='submit']");
 
             const name = nameInput ? nameInput.value.trim() : "";
             const phone = phoneInput ? phoneInput.value.trim() : "";
+            const city = cityInput ? cityInput.value.trim() : "";
+            const area = areaInput ? areaInput.value.trim() : "";
             const email = emailInput ? emailInput.value.trim() : "";
             const message = messageInput ? messageInput.value.trim() : "";
 
-            if (!name || !message) {
+            if (!name || !city || !area || !message) {
                 if (formError) {
-                    formError.textContent = "Please fill in your name and message.";
+                    formError.textContent = "Please fill in all required fields (Name, City, Area, and Message).";
                     formError.style.display = "block";
                 }
                 if (formSuccess) formSuccess.style.display = "none";
@@ -476,9 +480,11 @@ document.addEventListener("DOMContentLoaded", function () {
                 name: name,
                 "Customer Name": name,
                 "Phone Number": phone || "Not provided",
+                "City Name": city,
+                "Area Name": area,
                 "Email Address": email || "Not provided",
                 "Submission Date & Time": submittedAt,
-                message: `KULFI CORNER — NEW ENQUIRY\n\nCustomer Name: ${name}\nPhone Number: ${phone || "Not provided"}\nEmail Address: ${email || "Not provided"}\nSubmission Date & Time: ${submittedAt}\n\nMessage:\n${message}`
+                message: `KULFI CORNER — NEW ENQUIRY\n\nCustomer Name: ${name}\nPhone Number: ${phone || "Not provided"}\nCity Name: ${city}\nArea Name: ${area}\nEmail Address: ${email || "Not provided"}\nSubmission Date & Time: ${submittedAt}\n\nMessage:\n${message}`
             };
 
             if (email) {
