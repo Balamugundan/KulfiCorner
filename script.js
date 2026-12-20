@@ -546,9 +546,22 @@ document.addEventListener("DOMContentLoaded", function () {
     const stars = document.querySelectorAll(".exp-star");
     let selectedRating = 0;
 
+    function selectStarRating(val) {
+        selectedRating = val;
+        stars.forEach(function (s, i) {
+            const isActive = i < selectedRating;
+            s.classList.toggle("star-active", isActive);
+            s.setAttribute("aria-checked", i + 1 === selectedRating ? "true" : "false");
+        });
+        const expErrorEl = document.getElementById("expError");
+        if (expErrorEl && expErrorEl.textContent.includes("rating")) {
+            expErrorEl.style.display = "none";
+        }
+    }
+
     stars.forEach(function (star) {
         star.addEventListener("mouseover", function () {
-            const val = parseInt(star.dataset.val);
+            const val = parseInt(star.dataset.val, 10);
             stars.forEach(function (s, i) {
                 s.classList.toggle("star-active", i < val);
             });
@@ -561,13 +574,13 @@ document.addEventListener("DOMContentLoaded", function () {
         });
 
         star.addEventListener("click", function () {
-            selectedRating = parseInt(star.dataset.val);
-            stars.forEach(function (s, i) {
-                s.classList.toggle("star-active", i < selectedRating);
-            });
-            const expErrorEl = document.getElementById("expError");
-            if (expErrorEl && expErrorEl.textContent.includes("rating")) {
-                expErrorEl.style.display = "none";
+            selectStarRating(parseInt(star.dataset.val, 10));
+        });
+
+        star.addEventListener("keydown", function (e) {
+            if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                selectStarRating(parseInt(star.dataset.val, 10));
             }
         });
     });
@@ -655,7 +668,10 @@ document.addEventListener("DOMContentLoaded", function () {
                     if (nameInput) nameInput.value = "";
                     if (messageInput) messageInput.value = "";
                     selectedRating = 0;
-                    stars.forEach(function (s) { s.classList.remove("star-active"); });
+                    stars.forEach(function (s) {
+                        s.classList.remove("star-active");
+                        s.setAttribute("aria-checked", "false");
+                    });
 
                     setTimeout(function () {
                         if (expSuccess) expSuccess.style.display = "none";

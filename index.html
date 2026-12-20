@@ -3695,19 +3695,20 @@
                     </div>
 
                     <div class="share-exp-form" id="shareExpForm">
-                        <div class="exp-form-row">
-                            <input
-                                type="text"
-                                placeholder="Your name"
-                                class="exp-input"
-                                id="expName"
-                            >
-                            <div class="exp-stars-pick">
-                                <span class="exp-star" data-val="1">★</span>
-                                <span class="exp-star" data-val="2">★</span>
-                                <span class="exp-star" data-val="3">★</span>
-                                <span class="exp-star" data-val="4">★</span>
-                                <span class="exp-star" data-val="5">★</span>
+                        <input
+                            type="text"
+                            placeholder="Your name"
+                            class="exp-input"
+                            id="expName"
+                        >
+                        <div class="exp-rating-row">
+                            <span class="exp-rating-label">Rate Your Experience</span>
+                            <div class="exp-stars-pick" role="radiogroup" aria-label="Rate Your Experience">
+                                <span class="exp-star" data-val="1" role="radio" aria-checked="false" aria-label="1 star" tabindex="0">★</span>
+                                <span class="exp-star" data-val="2" role="radio" aria-checked="false" aria-label="2 stars" tabindex="0">★</span>
+                                <span class="exp-star" data-val="3" role="radio" aria-checked="false" aria-label="3 stars" tabindex="0">★</span>
+                                <span class="exp-star" data-val="4" role="radio" aria-checked="false" aria-label="4 stars" tabindex="0">★</span>
+                                <span class="exp-star" data-val="5" role="radio" aria-checked="false" aria-label="5 stars" tabindex="0">★</span>
                             </div>
                         </div>
                         <textarea
