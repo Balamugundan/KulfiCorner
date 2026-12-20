@@ -410,10 +410,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const contactForm = document.getElementById("contactForm");
     const formSuccess = document.getElementById("formSuccess");
     const formError = document.getElementById("formError");
+    let isEnquirySubmitting = false;
 
     if (contactForm) {
         contactForm.addEventListener("submit", async function (e) {
             e.preventDefault();
+
+            if (isEnquirySubmitting) return;
 
             const nameInput = document.getElementById("contactName");
             const phoneInput = document.getElementById("contactPhone");
@@ -428,7 +431,16 @@ document.addEventListener("DOMContentLoaded", function () {
 
             if (!name || !message) {
                 if (formError) {
-                    formError.textContent = "Please fill in all required fields.";
+                    formError.textContent = "Please fill in your name and message.";
+                    formError.style.display = "block";
+                }
+                if (formSuccess) formSuccess.style.display = "none";
+                return;
+            }
+
+            if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                if (formError) {
+                    formError.textContent = "Please enter a valid email address.";
                     formError.style.display = "block";
                 }
                 if (formSuccess) formSuccess.style.display = "none";
@@ -439,6 +451,8 @@ document.addEventListener("DOMContentLoaded", function () {
             if (formSuccess) formSuccess.style.display = "none";
             if (formError) formError.style.display = "none";
 
+            isEnquirySubmitting = true;
+
             // Button loading state
             let originalBtnHtml = "";
             if (submitBtn) {
@@ -447,15 +461,30 @@ document.addEventListener("DOMContentLoaded", function () {
                 submitBtn.innerHTML = 'SENDING... <span style="display:inline-block;animation:spin 1s infinite linear;">⌛</span>';
             }
 
+            const submittedAt = new Date().toLocaleString("en-IN", {
+                timeZone: "Asia/Kolkata",
+                dateStyle: "medium",
+                timeStyle: "medium"
+            });
+
             const payload = {
                 access_key: WEB3FORMS_ACCESS_KEY,
+                to: "kulficorner.official@gmail.com",
+                recipient: "kulficorner.official@gmail.com",
                 subject: "New Enquiry - Kulfi Corner",
                 from_name: "Kulfi Corner Website",
                 name: name,
-                phone: phone || "Not provided",
-                email: email || "Not provided",
-                message: message
+                "Customer Name": name,
+                "Phone Number": phone || "Not provided",
+                "Email Address": email || "Not provided",
+                "Submission Date & Time": submittedAt,
+                message: `KULFI CORNER — NEW ENQUIRY\n\nCustomer Name: ${name}\nPhone Number: ${phone || "Not provided"}\nEmail Address: ${email || "Not provided"}\nSubmission Date & Time: ${submittedAt}\n\nMessage:\n${message}`
             };
+
+            if (email) {
+                payload.email = email;
+                payload.replyto = email;
+            }
 
             try {
                 const response = await fetch("https://api.web3forms.com/submit", {
@@ -469,7 +498,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
                 const data = await response.json();
 
-                if (response.status === 200 || data.success) {
+                if (response.ok && data && data.success === true) {
                     if (formSuccess) {
                         formSuccess.textContent = "✓ Thank you! Your enquiry has been sent successfully.";
                         formSuccess.style.display = "block";
@@ -481,16 +510,19 @@ document.addEventListener("DOMContentLoaded", function () {
                         if (formSuccess) formSuccess.style.display = "none";
                     }, 8000);
                 } else {
-                    throw new Error(data.message || "Form submission failed");
+                    throw new Error((data && data.message) ? data.message : "Form submission failed");
                 }
             } catch (err) {
                 console.error("Web3Forms Enquiry Error:", err);
                 if (formError) {
-                    formError.textContent = "Something went wrong. Please try again.";
+                    formError.textContent = (err && err.message && err.message !== "Failed to fetch")
+                        ? "Unable to send enquiry: " + err.message
+                        : "Something went wrong while sending your enquiry. Please try again.";
                     formError.style.display = "block";
                 }
                 if (formSuccess) formSuccess.style.display = "none";
             } finally {
+                isEnquirySubmitting = false;
                 if (submitBtn) {
                     submitBtn.disabled = false;
                     submitBtn.innerHTML = originalBtnHtml;

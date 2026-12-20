@@ -8295,6 +8295,26 @@ html {
 .events-service-inner {
     max-width: 1200px;
     margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.events-icecream-visual {
+    background: linear-gradient(135deg, #FFFDF8 0%, #FFEED1 100%);
+    min-height: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 22px;
+    border: 1px solid rgba(244, 185, 66, 0.35);
+}
+
+.events-icecream-art {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 24px 56px;
 }
 
 .events-service-card {
@@ -8682,7 +8702,7 @@ html {
 
 .presence-states-row {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(5, 1fr);
     gap: 16px;
     margin-bottom: 20px;
 }

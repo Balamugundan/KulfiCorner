@@ -1,6 +1,6 @@
 /**
  * KULFI CORNER - LOCATIONS DATA (SINGLE SOURCE OF TRUTH)
- * Total Locations: 58 (53 Current + 5 Upcoming)
+ * Total Locations: 60 (55 Current + 5 Upcoming)
  */
 (function (root) {
     const locations = {
@@ -57,7 +57,9 @@
             { name: "Erode",               city: "Erode",               lat: 11.3410, lng: 77.7172, status: "current" },
             { name: "Vellore",             city: "Vellore",             lat: 12.9165, lng: 79.1325, status: "current" },
             { name: "T Nagar",             city: "T Nagar",             lat: 13.0418, lng: 80.2341, status: "current" },
-            { name: "Maraimalai Nagar",    city: "Maraimalai Nagar",    lat: 12.7940, lng: 80.0210, status: "current" }
+            { name: "Maraimalai Nagar",    city: "Maraimalai Nagar",    lat: 12.7940, lng: 80.0210, status: "current" },
+            { name: "Madhuranthagam",      city: "Madhuranthagam",      lat: 12.5096, lng: 79.8842, status: "current" },
+            { name: "Mylapore, Chennai",   city: "Mylapore, Chennai",   lat: 13.0336, lng: 80.2683, status: "current" }
         ],
         upcoming: [
             { name: "Kovilpatti",                city: "Kovilpatti",                lat:  9.1737, lng: 77.8697, status: "upcoming" },

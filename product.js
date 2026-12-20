@@ -15,8 +15,8 @@ const kulfis = {
         format: "stick",
         name: "Dry Fruits & Nuts Kulfi",
         image: "Dry Fruits & Nuts.png",
-        description: "A royal blend of rich creamy kulfi loaded with handpicked dry fruits and crunchy roasted nuts.",
-        ingredients: "Pure full-cream milk, cashew nuts, almonds, pistachios, cardamom, sugar and natural extracts.",
+        description: "A royal blend of rich creamy kulfi loaded with handpicked dry fruits, sweet dry grapes (raisins), and crunchy roasted nuts.",
+        ingredients: "Pure full-cream milk, cashew nuts, almonds, pistachios, dry grapes (raisins), cardamom, sugar and natural extracts.",
         speciality: "Generously studded with crunchy roasted nuts in every bite for a truly rich, royal texture."
     },
 
@@ -255,9 +255,9 @@ const kulfis = {
             number: "01",
             name: "Dry Fruits & Nuts Kulfi",
             tag: "ROYAL CRUNCH",
-            shortDesc: "Rich creamy kulfi loaded with roasted cashews, almonds and pistachios.",
-            description: "A royal blend of rich creamy kulfi loaded with handpicked dry fruits and crunchy roasted nuts.",
-            ingredients: "Pure full-cream milk, cashew nuts, almonds, pistachios, cardamom, sugar and natural extracts.",
+            shortDesc: "Rich creamy kulfi loaded with roasted cashews, almonds, pistachios and dry grapes.",
+            description: "A royal blend of rich creamy kulfi loaded with handpicked dry fruits, sweet dry grapes (raisins), and crunchy roasted nuts.",
+            ingredients: "Pure full-cream milk, cashew nuts, almonds, pistachios, dry grapes (raisins), cardamom, sugar and natural extracts.",
             speciality: "Generously studded with crunchy roasted nuts in every bite for a truly rich, royal texture."
         },
         {
