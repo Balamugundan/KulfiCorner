@@ -8930,3 +8930,22 @@ html {
 .state-card:hover .state-photo {
     transform: scale(1.06);
 }
+
+/* =========================================================
+   IMAGE RENDERING & SCROLL PERFORMANCE OPTIMISATIONS
+========================================================= */
+
+.kulfi-card {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 430px;
+}
+
+.kulfi-photo {
+    aspect-ratio: 1 / 1;
+}
+
+.kulfi-photo img,
+.state-photo,
+.events-img {
+    backface-visibility: hidden;
+}

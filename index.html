@@ -18,8 +18,8 @@
     <link rel="canonical" href="https://kulfi-corner.vercel.app/">
 
     <!-- Preload critical assets -->
-    <link rel="preload" as="image" href="KULF CORNER.png">
-    <link rel="preload" as="image" href="Hero section.png">
+    <link rel="preload" as="image" href="KULF CORNER.png" fetchpriority="high">
+    <link rel="preload" as="image" href="Hero section.png" fetchpriority="high">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -56,7 +56,7 @@
                     src="KULF CORNER.png"
                     alt="Kulfi Corner Logo"
                     class="logo-image"
-                >
+                 loading="eager" fetchpriority="high" decoding="async" width="500" height="500">
             </a>
 
             <!-- DESKTOP NAVIGATION -->
@@ -143,6 +143,11 @@
                     src="Hero section.png"
                     alt="Traditional Kulfi"
                     class="hero-image"
+                    loading="eager"
+                    fetchpriority="high"
+                    decoding="sync"
+                    width="600"
+                    height="600"
                 >
 
                 <div class="fresh-badge">
@@ -191,7 +196,7 @@
                 <!-- FORMAT 1: STICK KULFI -->
                 <div class="format-card" data-target-tab="stick">
                     <div class="format-card-icon-wrap">
-                        <span class="format-icon"><img src="stick.png" alt="Stick Kulfi" loading="lazy"></span>
+                        <span class="format-icon"><img src="stick.png" alt="Stick Kulfi" loading="lazy" decoding="async" width="500" height="500"></span>
                         <span class="format-count-badge">20 Flavours</span>
                     </div>
                     <h3>Stick Kulfi</h3>
@@ -204,7 +209,7 @@
                 <!-- FORMAT 2: POT KULFI -->
                 <div class="format-card" data-target-tab="pot">
                     <div class="format-card-icon-wrap">
-                        <span class="format-icon"><img src="pot.png" alt="Pot Kulfi" loading="lazy"></span>
+                        <span class="format-icon"><img src="pot.png" alt="Pot Kulfi" loading="lazy" decoding="async" width="500" height="500"></span>
                         <span class="format-count-badge">Earthen Matka</span>
                     </div>
                     <h3>Pot Kulfi</h3>
@@ -217,7 +222,7 @@
                 <!-- FORMAT 3: SLICE KULFI -->
                 <div class="format-card" data-target-tab="slice">
                     <div class="format-card-icon-wrap">
-                        <span class="format-icon"><img src="slice.png" alt="Slice Kulfi" loading="lazy"></span>
+                        <span class="format-icon"><img src="slice.png" alt="Slice Kulfi" loading="lazy" decoding="async" width="500" height="500"></span>
                         <span class="format-count-badge">Classic Roll</span>
                     </div>
                     <h3>Slice Kulfi</h3>
@@ -230,7 +235,7 @@
                 <!-- FORMAT 4: TUB KULFI -->
                 <div class="format-card" data-target-tab="tub">
                     <div class="format-card-icon-wrap">
-                        <span class="format-icon"><img src="tub.png" alt="Tub Kulfi" loading="lazy"></span>
+                        <span class="format-icon"><img src="tub.png" alt="Tub Kulfi" loading="lazy" decoding="async" width="500" height="500"></span>
                         <span class="format-count-badge">Family Pack</span>
                     </div>
                     <h3>Tub Kulfi</h3>
@@ -247,16 +252,16 @@
             <div class="category-tabs-container reveal">
                 <div class="category-tabs" id="kulfiTabs" role="tablist">
                     <button class="tab-btn active" data-format="stick" onclick="switchKulfiTab('stick')">
-                        <img src="stick.png" alt="Stick Kulfi" class="tab-inline-icon" loading="lazy"> STICK KULFI <span class="tab-count">(20)</span>
+                        <img src="stick.png" alt="Stick Kulfi" class="tab-inline-icon" loading="lazy" decoding="async" width="500" height="500"> STICK KULFI <span class="tab-count">(20)</span>
                     </button>
                     <button class="tab-btn" data-format="pot" onclick="switchKulfiTab('pot')">
-                        <img src="pot.png" alt="Pot Kulfi" class="tab-inline-icon" loading="lazy"> POT KULFI <span class="tab-count">(20)</span>
+                        <img src="pot.png" alt="Pot Kulfi" class="tab-inline-icon" loading="lazy" decoding="async" width="500" height="500"> POT KULFI <span class="tab-count">(20)</span>
                     </button>
                     <button class="tab-btn" data-format="slice" onclick="switchKulfiTab('slice')">
-                        <img src="slice.png" alt="Slice Kulfi" class="tab-inline-icon" loading="lazy"> SLICE KULFI <span class="tab-count">(20)</span>
+                        <img src="slice.png" alt="Slice Kulfi" class="tab-inline-icon" loading="lazy" decoding="async" width="500" height="500"> SLICE KULFI <span class="tab-count">(20)</span>
                     </button>
                     <button class="tab-btn" data-format="tub" onclick="switchKulfiTab('tub')">
-                        <img src="tub.png" alt="Tub Kulfi" class="tab-inline-icon" loading="lazy"> TUB KULFI <span class="tab-count">(20)</span>
+                        <img src="tub.png" alt="Tub Kulfi" class="tab-inline-icon" loading="lazy" decoding="async" width="500" height="500"> TUB KULFI <span class="tab-count">(20)</span>
                     </button>
                 </div>
             </div>
@@ -297,7 +302,7 @@
                     <!-- 01 DRY FRUITS & NUTS -->
                     <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="Dry Fruits & Nuts.png" alt="Dry Fruits & Nuts Kulfi" loading="lazy">
+                            <img src="Dry Fruits & Nuts.png" alt="Dry Fruits & Nuts Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">ROYAL CRUNCH</span>
                         </div>
                         <div class="kulfi-details">
@@ -315,7 +320,7 @@
                     <!-- 02 PAAN MASALA -->
                     <div class="kulfi-card reveal reveal-delay-2">
                         <div class="kulfi-photo">
-                            <img src="paan-masala-kulfi-50kb.png" alt="Paan Masala Kulfi" loading="lazy">
+                            <img src="paan-masala-kulfi-50kb.png" alt="Paan Masala Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">HERBAL REFRESH</span>
                         </div>
                         <div class="kulfi-details">
@@ -333,7 +338,7 @@
                     <!-- 03 BUTTERSCOTCH -->
                     <div class="kulfi-card reveal reveal-delay-3">
                         <div class="kulfi-photo">
-                            <img src="01-butterscotch-kulfi.png" alt="Butterscotch Kulfi" loading="lazy">
+                            <img src="01-butterscotch-kulfi.png" alt="Butterscotch Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">SWEET CRUNCH</span>
                         </div>
                         <div class="kulfi-details">
@@ -351,7 +356,7 @@
                     <!-- 04 ELAICHI SPECIAL -->
                     <div class="kulfi-card reveal reveal-delay-4">
                         <div class="kulfi-photo">
-                            <img src="02-elaichi-special.png" alt="Elaichi Special Kulfi" loading="lazy">
+                            <img src="02-elaichi-special.png" alt="Elaichi Special Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">HERITAGE CLASSIC</span>
                         </div>
                         <div class="kulfi-details">
@@ -369,7 +374,7 @@
                     <!-- 05 ALPHONSO MANGO MALAI -->
                     <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="03-alphonso-mango-malai.png" alt="Alphonso Mango Malai Kulfi" loading="lazy">
+                            <img src="03-alphonso-mango-malai.png" alt="Alphonso Mango Malai Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">SEASONAL FAVORITE</span>
                         </div>
                         <div class="kulfi-details">
@@ -387,7 +392,7 @@
                     <!-- 06 LITCHI -->
                     <div class="kulfi-card reveal reveal-delay-2">
                         <div class="kulfi-photo">
-                            <img src="04-litchi-kulfi.png" alt="Litchi Kulfi" loading="lazy">
+                            <img src="04-litchi-kulfi.png" alt="Litchi Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">GOURMET TWIST</span>
                         </div>
                         <div class="kulfi-details">
@@ -405,7 +410,7 @@
                     <!-- 07 CARAMEL COFFEE -->
                     <div class="kulfi-card reveal reveal-delay-3">
                         <div class="kulfi-photo">
-                            <img src="05-caramel-coffee.png" alt="Caramel Coffee Kulfi" loading="lazy">
+                            <img src="05-caramel-coffee.png" alt="Caramel Coffee Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">MODERN BLEND</span>
                         </div>
                         <div class="kulfi-details">
@@ -423,7 +428,7 @@
                     <!-- 08 STRAWBERRY -->
                     <div class="kulfi-card reveal reveal-delay-4">
                         <div class="kulfi-photo">
-                            <img src="06-strawberry-kulfi.png" alt="Strawberry Kulfi" loading="lazy">
+                            <img src="06-strawberry-kulfi.png" alt="Strawberry Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">FRUITY DELIGHT</span>
                         </div>
                         <div class="kulfi-details">
@@ -441,7 +446,7 @@
                     <!-- 09 TENDER COCONUT -->
                     <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="07-tender-coconut.png" alt="Tender Coconut Kulfi" loading="lazy">
+                            <img src="07-tender-coconut.png" alt="Tender Coconut Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">COASTAL SPECIAL</span>
                         </div>
                         <div class="kulfi-details">
@@ -459,7 +464,7 @@
                     <!-- 10 MALAI -->
                     <div class="kulfi-card reveal reveal-delay-2">
                         <div class="kulfi-photo">
-                            <img src="08-malai-kulfi.png" alt="Malai Kulfi" loading="lazy">
+                            <img src="08-malai-kulfi.png" alt="Malai Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">BEST SELLER</span>
                         </div>
                         <div class="kulfi-details">
@@ -477,7 +482,7 @@
                     <!-- 11 KESAR KHAJOOR -->
                     <div class="kulfi-card reveal reveal-delay-3">
                         <div class="kulfi-photo">
-                            <img src="09-kesar-khajoor.png" alt="Kesar Khajoor Kulfi" loading="lazy">
+                            <img src="09-kesar-khajoor.png" alt="Kesar Khajoor Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">ROYAL BLEND</span>
                         </div>
                         <div class="kulfi-details">
@@ -495,7 +500,7 @@
                     <!-- 12 SHAHI GULAB / GULKAND -->
                     <div class="kulfi-card reveal reveal-delay-4">
                         <div class="kulfi-photo">
-                            <img src="10-shahi-gulab-gulkand.png" alt="Shahi Gulab Kulfi" loading="lazy">
+                            <img src="10-shahi-gulab-gulkand.png" alt="Shahi Gulab Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">FLORAL ESSENCE</span>
                         </div>
                         <div class="kulfi-details">
@@ -513,7 +518,7 @@
                     <!-- 13 OREO KULFI -->
                     <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="11-oreo-kulfi.png" alt="Oreo Kulfi" loading="lazy">
+                            <img src="11-oreo-kulfi.png" alt="Oreo Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">COOKIE CRUNCH</span>
                         </div>
                         <div class="kulfi-details">
@@ -531,7 +536,7 @@
                     <!-- 14 BLACK CURRANT -->
                     <div class="kulfi-card reveal reveal-delay-2">
                         <div class="kulfi-photo">
-                            <img src="12-black-currant.png" alt="Black Currant Kulfi" loading="lazy">
+                            <img src="12-black-currant.png" alt="Black Currant Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">EXOTIC BERRY</span>
                         </div>
                         <div class="kulfi-details">
@@ -549,7 +554,7 @@
                     <!-- 15 CHOCOLATE -->
                     <div class="kulfi-card reveal reveal-delay-3">
                         <div class="kulfi-photo">
-                            <img src="13-chocolate-kulfi.png" alt="Chocolate Kulfi" loading="lazy">
+                            <img src="13-chocolate-kulfi.png" alt="Chocolate Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">INDULGENT COCOA</span>
                         </div>
                         <div class="kulfi-details">
@@ -567,7 +572,7 @@
                     <!-- 16 PISTA BADAM -->
                     <div class="kulfi-card reveal reveal-delay-4">
                         <div class="kulfi-photo">
-                            <img src="14-pista-badam.png" alt="Pista Badam Kulfi" loading="lazy">
+                            <img src="14-pista-badam.png" alt="Pista Badam Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">NUT ENRICHED</span>
                         </div>
                         <div class="kulfi-details">
@@ -585,7 +590,7 @@
                     <!-- 17 ROYAL KESAR PISTA -->
                     <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="15-royal-kesar-pista.png" alt="Royal Kesar Pista Kulfi" loading="lazy">
+                            <img src="15-royal-kesar-pista.png" alt="Royal Kesar Pista Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">PREMIUM SAFFRON</span>
                         </div>
                         <div class="kulfi-details">
@@ -603,7 +608,7 @@
                     <!-- 18 KESAR BADAM -->
                     <div class="kulfi-card reveal reveal-delay-2">
                         <div class="kulfi-photo">
-                            <img src="16-kesar-badam.png" alt="Kesar Badam Kulfi" loading="lazy">
+                            <img src="16-kesar-badam.png" alt="Kesar Badam Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">POPULAR</span>
                         </div>
                         <div class="kulfi-details">
@@ -621,7 +626,7 @@
                     <!-- 19 PINKY GUAVA -->
                     <div class="kulfi-card reveal reveal-delay-3">
                         <div class="kulfi-photo">
-                            <img src="17-pinky-guava-kulfi.png" alt="Pinky Guava Kulfi" loading="lazy">
+                            <img src="17-pinky-guava-kulfi.png" alt="Pinky Guava Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">TROPICAL PUNCH</span>
                         </div>
                         <div class="kulfi-details">
@@ -639,7 +644,7 @@
                     <!-- 20 KITKAT KULFI -->
                     <div class="kulfi-card reveal reveal-delay-4">
                         <div class="kulfi-photo">
-                            <img src="18-kitkat-kulfi.png" alt="KitKat Kulfi" loading="lazy">
+                            <img src="18-kitkat-kulfi.png" alt="KitKat Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">WAFER DELIGHT</span>
                         </div>
                         <div class="kulfi-details">
@@ -682,7 +687,7 @@
                     <!-- 01 DRY FRUITS & NUTS KULFI -->
                     <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="01-dry-fruits-nuts-pot-kulfi.png" alt="Dry Fruits & Nuts Kulfi - Pot Kulfi" loading="lazy">
+                            <img src="01-dry-fruits-nuts-pot-kulfi.png" alt="Dry Fruits & Nuts Kulfi - Pot Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">ROYAL CRUNCH</span>
                         </div>
                         <div class="kulfi-details">
@@ -700,7 +705,7 @@
                     <!-- 02 PAAN MASALA KULFI -->
                     <div class="kulfi-card reveal reveal-delay-2">
                         <div class="kulfi-photo">
-                            <img src="02-paan-masala-pot-kulfi.png" alt="Paan Masala Kulfi - Pot Kulfi" loading="lazy">
+                            <img src="02-paan-masala-pot-kulfi.png" alt="Paan Masala Kulfi - Pot Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">HERBAL REFRESH</span>
                         </div>
                         <div class="kulfi-details">
@@ -718,7 +723,7 @@
                     <!-- 03 BUTTERSCOTCH KULFI -->
                     <div class="kulfi-card reveal reveal-delay-3">
                         <div class="kulfi-photo">
-                            <img src="03-butterscotch-pot-kulfi.png" alt="Butterscotch Kulfi - Pot Kulfi" loading="lazy">
+                            <img src="03-butterscotch-pot-kulfi.png" alt="Butterscotch Kulfi - Pot Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">SWEET CRUNCH</span>
                         </div>
                         <div class="kulfi-details">
@@ -736,7 +741,7 @@
                     <!-- 04 ELAICHI SPECIAL KULFI -->
                     <div class="kulfi-card reveal reveal-delay-4">
                         <div class="kulfi-photo">
-                            <img src="04-elaichi-special-pot-kulfi.png" alt="Elaichi Special Kulfi - Pot Kulfi" loading="lazy">
+                            <img src="04-elaichi-special-pot-kulfi.png" alt="Elaichi Special Kulfi - Pot Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">HERITAGE CLASSIC</span>
                         </div>
                         <div class="kulfi-details">
@@ -754,7 +759,7 @@
                     <!-- 05 ALPHONSO MANGO MALAI KULFI -->
                     <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="05-alphonso-mango-malai-pot-kulfi.png" alt="Alphonso Mango Malai Kulfi - Pot Kulfi" loading="lazy">
+                            <img src="05-alphonso-mango-malai-pot-kulfi.png" alt="Alphonso Mango Malai Kulfi - Pot Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">SEASONAL FAVORITE</span>
                         </div>
                         <div class="kulfi-details">
@@ -772,7 +777,7 @@
                     <!-- 06 LITCHI KULFI -->
                     <div class="kulfi-card reveal reveal-delay-2">
                         <div class="kulfi-photo">
-                            <img src="06-litchi-pot-kulfi.png" alt="Litchi Kulfi - Pot Kulfi" loading="lazy">
+                            <img src="06-litchi-pot-kulfi.png" alt="Litchi Kulfi - Pot Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">GOURMET TWIST</span>
                         </div>
                         <div class="kulfi-details">
@@ -790,7 +795,7 @@
                     <!-- 07 CARAMEL COFFEE KULFI -->
                     <div class="kulfi-card reveal reveal-delay-3">
                         <div class="kulfi-photo">
-                            <img src="07-caramel-coffee-pot-kulfi.png" alt="Caramel Coffee Kulfi - Pot Kulfi" loading="lazy">
+                            <img src="07-caramel-coffee-pot-kulfi.png" alt="Caramel Coffee Kulfi - Pot Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">MODERN BLEND</span>
                         </div>
                         <div class="kulfi-details">
@@ -808,7 +813,7 @@
                     <!-- 08 STRAWBERRY KULFI -->
                     <div class="kulfi-card reveal reveal-delay-4">
                         <div class="kulfi-photo">
-                            <img src="08-strawberry-pot-kulfi.png" alt="Strawberry Kulfi - Pot Kulfi" loading="lazy">
+                            <img src="08-strawberry-pot-kulfi.png" alt="Strawberry Kulfi - Pot Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">FRUITY DELIGHT</span>
                         </div>
                         <div class="kulfi-details">
@@ -826,7 +831,7 @@
                     <!-- 09 TENDER COCONUT KULFI -->
                     <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="09-tender-coconut-pot-kulfi.png" alt="Tender Coconut Kulfi - Pot Kulfi" loading="lazy">
+                            <img src="09-tender-coconut-pot-kulfi.png" alt="Tender Coconut Kulfi - Pot Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">COASTAL SPECIAL</span>
                         </div>
                         <div class="kulfi-details">
@@ -844,7 +849,7 @@
                     <!-- 10 MALAI KULFI -->
                     <div class="kulfi-card reveal reveal-delay-2">
                         <div class="kulfi-photo">
-                            <img src="10-malai-pot-kulfi.png" alt="Malai Kulfi - Pot Kulfi" loading="lazy">
+                            <img src="10-malai-pot-kulfi.png" alt="Malai Kulfi - Pot Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">BEST SELLER</span>
                         </div>
                         <div class="kulfi-details">
@@ -862,7 +867,7 @@
                     <!-- 11 KESAR KHAJOOR KULFI -->
                     <div class="kulfi-card reveal reveal-delay-3">
                         <div class="kulfi-photo">
-                            <img src="11-kesar-khajoor-pot-kulfi.png" alt="Kesar Khajoor Kulfi - Pot Kulfi" loading="lazy">
+                            <img src="11-kesar-khajoor-pot-kulfi.png" alt="Kesar Khajoor Kulfi - Pot Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">ROYAL BLEND</span>
                         </div>
                         <div class="kulfi-details">
@@ -880,7 +885,7 @@
                     <!-- 12 SHAHI GULAB GULKAND KULFI -->
                     <div class="kulfi-card reveal reveal-delay-4">
                         <div class="kulfi-photo">
-                            <img src="12-shahi-gulab-gulkand-pot-kulfi.png" alt="Shahi Gulab Gulkand Kulfi - Pot Kulfi" loading="lazy">
+                            <img src="12-shahi-gulab-gulkand-pot-kulfi.png" alt="Shahi Gulab Gulkand Kulfi - Pot Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">FLORAL ESSENCE</span>
                         </div>
                         <div class="kulfi-details">
@@ -898,7 +903,7 @@
                     <!-- 13 OREO KULFI -->
                     <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="13-oreo-pot-kulfi.png" alt="Oreo Kulfi - Pot Kulfi" loading="lazy">
+                            <img src="13-oreo-pot-kulfi.png" alt="Oreo Kulfi - Pot Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">COOKIE CRUNCH</span>
                         </div>
                         <div class="kulfi-details">
@@ -916,7 +921,7 @@
                     <!-- 14 BLACK CURRANT KULFI -->
                     <div class="kulfi-card reveal reveal-delay-2">
                         <div class="kulfi-photo">
-                            <img src="14-black-currant-pot-kulfi.png" alt="Black Currant Kulfi - Pot Kulfi" loading="lazy">
+                            <img src="14-black-currant-pot-kulfi.png" alt="Black Currant Kulfi - Pot Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">EXOTIC BERRY</span>
                         </div>
                         <div class="kulfi-details">
@@ -934,7 +939,7 @@
                     <!-- 15 CHOCOLATE KULFI -->
                     <div class="kulfi-card reveal reveal-delay-3">
                         <div class="kulfi-photo">
-                            <img src="15-chocolate-pot-kulfi.png" alt="Chocolate Kulfi - Pot Kulfi" loading="lazy">
+                            <img src="15-chocolate-pot-kulfi.png" alt="Chocolate Kulfi - Pot Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">INDULGENT COCOA</span>
                         </div>
                         <div class="kulfi-details">
@@ -952,7 +957,7 @@
                     <!-- 16 PISTA BADAM KULFI -->
                     <div class="kulfi-card reveal reveal-delay-4">
                         <div class="kulfi-photo">
-                            <img src="16-pista-badam-pot-kulfi.png" alt="Pista Badam Kulfi - Pot Kulfi" loading="lazy">
+                            <img src="16-pista-badam-pot-kulfi.png" alt="Pista Badam Kulfi - Pot Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">NUT ENRICHED</span>
                         </div>
                         <div class="kulfi-details">
@@ -970,7 +975,7 @@
                     <!-- 17 ROYAL KESAR PISTA KULFI -->
                     <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="17-royal-kesar-pista-pot-kulfi.png" alt="Royal Kesar Pista Kulfi - Pot Kulfi" loading="lazy">
+                            <img src="17-royal-kesar-pista-pot-kulfi.png" alt="Royal Kesar Pista Kulfi - Pot Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">PREMIUM SAFFRON</span>
                         </div>
                         <div class="kulfi-details">
@@ -988,7 +993,7 @@
                     <!-- 18 KESAR BADAM KULFI -->
                     <div class="kulfi-card reveal reveal-delay-2">
                         <div class="kulfi-photo">
-                            <img src="18-kesar-badam-pot-kulfi.png" alt="Kesar Badam Kulfi - Pot Kulfi" loading="lazy">
+                            <img src="18-kesar-badam-pot-kulfi.png" alt="Kesar Badam Kulfi - Pot Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">POPULAR</span>
                         </div>
                         <div class="kulfi-details">
@@ -1006,7 +1011,7 @@
                     <!-- 19 PINKY GUAVA KULFI -->
                     <div class="kulfi-card reveal reveal-delay-3">
                         <div class="kulfi-photo">
-                            <img src="19-pinky-guava-pot-kulfi.png" alt="Pinky Guava Kulfi - Pot Kulfi" loading="lazy">
+                            <img src="19-pinky-guava-pot-kulfi.png" alt="Pinky Guava Kulfi - Pot Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">TROPICAL PUNCH</span>
                         </div>
                         <div class="kulfi-details">
@@ -1024,7 +1029,7 @@
                     <!-- 20 KITKAT KULFI -->
                     <div class="kulfi-card reveal reveal-delay-4">
                         <div class="kulfi-photo">
-                            <img src="20-kitkat-pot-kulfi.png" alt="KitKat Kulfi - Pot Kulfi" loading="lazy">
+                            <img src="20-kitkat-pot-kulfi.png" alt="KitKat Kulfi - Pot Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">WAFER DELIGHT</span>
                         </div>
                         <div class="kulfi-details">
@@ -1067,7 +1072,7 @@
                     <!-- 01 DRY FRUITS & NUTS KULFI -->
                     <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="01-dry-fruits-nuts-slice-kulfi.png" alt="Dry Fruits & Nuts Kulfi - Slice Kulfi" loading="lazy">
+                            <img src="01-dry-fruits-nuts-slice-kulfi.png" alt="Dry Fruits & Nuts Kulfi - Slice Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">ROYAL CRUNCH</span>
                         </div>
                         <div class="kulfi-details">
@@ -1085,7 +1090,7 @@
                     <!-- 02 PAAN MASALA KULFI -->
                     <div class="kulfi-card reveal reveal-delay-2">
                         <div class="kulfi-photo">
-                            <img src="02-paan-masala-slice-kulfi.png" alt="Paan Masala Kulfi - Slice Kulfi" loading="lazy">
+                            <img src="02-paan-masala-slice-kulfi.png" alt="Paan Masala Kulfi - Slice Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">HERBAL REFRESH</span>
                         </div>
                         <div class="kulfi-details">
@@ -1103,7 +1108,7 @@
                     <!-- 03 BUTTERSCOTCH KULFI -->
                     <div class="kulfi-card reveal reveal-delay-3">
                         <div class="kulfi-photo">
-                            <img src="03-butterscotch-slice-kulfi.png" alt="Butterscotch Kulfi - Slice Kulfi" loading="lazy">
+                            <img src="03-butterscotch-slice-kulfi.png" alt="Butterscotch Kulfi - Slice Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">SWEET CRUNCH</span>
                         </div>
                         <div class="kulfi-details">
@@ -1121,7 +1126,7 @@
                     <!-- 04 ELAICHI SPECIAL KULFI -->
                     <div class="kulfi-card reveal reveal-delay-4">
                         <div class="kulfi-photo">
-                            <img src="04-elaichi-special-slice-kulfi.png" alt="Elaichi Special Kulfi - Slice Kulfi" loading="lazy">
+                            <img src="04-elaichi-special-slice-kulfi.png" alt="Elaichi Special Kulfi - Slice Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">HERITAGE CLASSIC</span>
                         </div>
                         <div class="kulfi-details">
@@ -1139,7 +1144,7 @@
                     <!-- 05 ALPHONSO MANGO MALAI KULFI -->
                     <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="05-alphonso-mango-malai-slice-kulfi.png" alt="Alphonso Mango Malai Kulfi - Slice Kulfi" loading="lazy">
+                            <img src="05-alphonso-mango-malai-slice-kulfi.png" alt="Alphonso Mango Malai Kulfi - Slice Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">SEASONAL FAVORITE</span>
                         </div>
                         <div class="kulfi-details">
@@ -1157,7 +1162,7 @@
                     <!-- 06 LITCHI KULFI -->
                     <div class="kulfi-card reveal reveal-delay-2">
                         <div class="kulfi-photo">
-                            <img src="06-litchi-slice-kulfi.png" alt="Litchi Kulfi - Slice Kulfi" loading="lazy">
+                            <img src="06-litchi-slice-kulfi.png" alt="Litchi Kulfi - Slice Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">GOURMET TWIST</span>
                         </div>
                         <div class="kulfi-details">
@@ -1175,7 +1180,7 @@
                     <!-- 07 CARAMEL COFFEE KULFI -->
                     <div class="kulfi-card reveal reveal-delay-3">
                         <div class="kulfi-photo">
-                            <img src="07-caramel-coffee-slice-kulfi.png" alt="Caramel Coffee Kulfi - Slice Kulfi" loading="lazy">
+                            <img src="07-caramel-coffee-slice-kulfi.png" alt="Caramel Coffee Kulfi - Slice Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">MODERN BLEND</span>
                         </div>
                         <div class="kulfi-details">
@@ -1193,7 +1198,7 @@
                     <!-- 08 STRAWBERRY KULFI -->
                     <div class="kulfi-card reveal reveal-delay-4">
                         <div class="kulfi-photo">
-                            <img src="08-strawberry-slice-kulfi.png" alt="Strawberry Kulfi - Slice Kulfi" loading="lazy">
+                            <img src="08-strawberry-slice-kulfi.png" alt="Strawberry Kulfi - Slice Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">FRUITY DELIGHT</span>
                         </div>
                         <div class="kulfi-details">
@@ -1211,7 +1216,7 @@
                     <!-- 09 TENDER COCONUT KULFI -->
                     <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="09-tender-coconut-slice-kulfi.png" alt="Tender Coconut Kulfi - Slice Kulfi" loading="lazy">
+                            <img src="09-tender-coconut-slice-kulfi.png" alt="Tender Coconut Kulfi - Slice Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">COASTAL SPECIAL</span>
                         </div>
                         <div class="kulfi-details">
@@ -1229,7 +1234,7 @@
                     <!-- 10 MALAI KULFI -->
                     <div class="kulfi-card reveal reveal-delay-2">
                         <div class="kulfi-photo">
-                            <img src="10-malai-slice-kulfi.png" alt="Malai Kulfi - Slice Kulfi" loading="lazy">
+                            <img src="10-malai-slice-kulfi.png" alt="Malai Kulfi - Slice Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">BEST SELLER</span>
                         </div>
                         <div class="kulfi-details">
@@ -1247,7 +1252,7 @@
                     <!-- 11 KESAR KHAJOOR KULFI -->
                     <div class="kulfi-card reveal reveal-delay-3">
                         <div class="kulfi-photo">
-                            <img src="11-kesar-khajoor-slice-kulfi.png" alt="Kesar Khajoor Kulfi - Slice Kulfi" loading="lazy">
+                            <img src="11-kesar-khajoor-slice-kulfi.png" alt="Kesar Khajoor Kulfi - Slice Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">ROYAL BLEND</span>
                         </div>
                         <div class="kulfi-details">
@@ -1265,7 +1270,7 @@
                     <!-- 12 SHAHI GULAB GULKAND KULFI -->
                     <div class="kulfi-card reveal reveal-delay-4">
                         <div class="kulfi-photo">
-                            <img src="12-shahi-gulab-gulkand-slice-kulfi.png" alt="Shahi Gulab Gulkand Kulfi - Slice Kulfi" loading="lazy">
+                            <img src="12-shahi-gulab-gulkand-slice-kulfi.png" alt="Shahi Gulab Gulkand Kulfi - Slice Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">FLORAL ESSENCE</span>
                         </div>
                         <div class="kulfi-details">
@@ -1283,7 +1288,7 @@
                     <!-- 13 OREO KULFI -->
                     <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="13-oreo-slice-kulfi.png" alt="Oreo Kulfi - Slice Kulfi" loading="lazy">
+                            <img src="13-oreo-slice-kulfi.png" alt="Oreo Kulfi - Slice Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">COOKIE CRUNCH</span>
                         </div>
                         <div class="kulfi-details">
@@ -1301,7 +1306,7 @@
                     <!-- 14 BLACK CURRANT KULFI -->
                     <div class="kulfi-card reveal reveal-delay-2">
                         <div class="kulfi-photo">
-                            <img src="14-black-currant-slice-kulfi.png" alt="Black Currant Kulfi - Slice Kulfi" loading="lazy">
+                            <img src="14-black-currant-slice-kulfi.png" alt="Black Currant Kulfi - Slice Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">EXOTIC BERRY</span>
                         </div>
                         <div class="kulfi-details">
@@ -1319,7 +1324,7 @@
                     <!-- 15 CHOCOLATE KULFI -->
                     <div class="kulfi-card reveal reveal-delay-3">
                         <div class="kulfi-photo">
-                            <img src="15-chocolate-slice-kulfi.png" alt="Chocolate Kulfi - Slice Kulfi" loading="lazy">
+                            <img src="15-chocolate-slice-kulfi.png" alt="Chocolate Kulfi - Slice Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">INDULGENT COCOA</span>
                         </div>
                         <div class="kulfi-details">
@@ -1337,7 +1342,7 @@
                     <!-- 16 PISTA BADAM KULFI -->
                     <div class="kulfi-card reveal reveal-delay-4">
                         <div class="kulfi-photo">
-                            <img src="16-pista-badam-slice-kulfi.png" alt="Pista Badam Kulfi - Slice Kulfi" loading="lazy">
+                            <img src="16-pista-badam-slice-kulfi.png" alt="Pista Badam Kulfi - Slice Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">NUT ENRICHED</span>
                         </div>
                         <div class="kulfi-details">
@@ -1355,7 +1360,7 @@
                     <!-- 17 ROYAL KESAR PISTA KULFI -->
                     <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="17-royal-kesar-pista-slice-kulfi.png" alt="Royal Kesar Pista Kulfi - Slice Kulfi" loading="lazy">
+                            <img src="17-royal-kesar-pista-slice-kulfi.png" alt="Royal Kesar Pista Kulfi - Slice Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">PREMIUM SAFFRON</span>
                         </div>
                         <div class="kulfi-details">
@@ -1373,7 +1378,7 @@
                     <!-- 18 KESAR BADAM KULFI -->
                     <div class="kulfi-card reveal reveal-delay-2">
                         <div class="kulfi-photo">
-                            <img src="18-kesar-badam-slice-kulfi.png" alt="Kesar Badam Kulfi - Slice Kulfi" loading="lazy">
+                            <img src="18-kesar-badam-slice-kulfi.png" alt="Kesar Badam Kulfi - Slice Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">POPULAR</span>
                         </div>
                         <div class="kulfi-details">
@@ -1391,7 +1396,7 @@
                     <!-- 19 PINKY GUAVA KULFI -->
                     <div class="kulfi-card reveal reveal-delay-3">
                         <div class="kulfi-photo">
-                            <img src="19-pinky-guava-slice-kulfi.png" alt="Pinky Guava Kulfi - Slice Kulfi" loading="lazy">
+                            <img src="19-pinky-guava-slice-kulfi.png" alt="Pinky Guava Kulfi - Slice Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">TROPICAL PUNCH</span>
                         </div>
                         <div class="kulfi-details">
@@ -1409,7 +1414,7 @@
                     <!-- 20 KITKAT KULFI -->
                     <div class="kulfi-card reveal reveal-delay-4">
                         <div class="kulfi-photo">
-                            <img src="20-kitkat-slice-kulfi.png" alt="KitKat Kulfi - Slice Kulfi" loading="lazy">
+                            <img src="20-kitkat-slice-kulfi.png" alt="KitKat Kulfi - Slice Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">WAFER DELIGHT</span>
                         </div>
                         <div class="kulfi-details">
@@ -1452,7 +1457,7 @@
                     <!-- 01 DRY FRUITS & NUTS KULFI -->
                     <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="01-dry-fruits-nuts-tub-kulfi.png" alt="Dry Fruits & Nuts Kulfi - Tub Kulfi" loading="lazy">
+                            <img src="01-dry-fruits-nuts-tub-kulfi.png" alt="Dry Fruits & Nuts Kulfi - Tub Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">ROYAL CRUNCH</span>
                         </div>
                         <div class="kulfi-details">
@@ -1470,7 +1475,7 @@
                     <!-- 02 PAAN MASALA KULFI -->
                     <div class="kulfi-card reveal reveal-delay-2">
                         <div class="kulfi-photo">
-                            <img src="02-paan-masala-tub-kulfi.png" alt="Paan Masala Kulfi - Tub Kulfi" loading="lazy">
+                            <img src="02-paan-masala-tub-kulfi.png" alt="Paan Masala Kulfi - Tub Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">HERBAL REFRESH</span>
                         </div>
                         <div class="kulfi-details">
@@ -1488,7 +1493,7 @@
                     <!-- 03 BUTTERSCOTCH KULFI -->
                     <div class="kulfi-card reveal reveal-delay-3">
                         <div class="kulfi-photo">
-                            <img src="03-butterscotch-tub-kulfi.png" alt="Butterscotch Kulfi - Tub Kulfi" loading="lazy">
+                            <img src="03-butterscotch-tub-kulfi.png" alt="Butterscotch Kulfi - Tub Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">SWEET CRUNCH</span>
                         </div>
                         <div class="kulfi-details">
@@ -1506,7 +1511,7 @@
                     <!-- 04 ELAICHI SPECIAL KULFI -->
                     <div class="kulfi-card reveal reveal-delay-4">
                         <div class="kulfi-photo">
-                            <img src="04-elaichi-special-tub-kulfi.png" alt="Elaichi Special Kulfi - Tub Kulfi" loading="lazy">
+                            <img src="04-elaichi-special-tub-kulfi.png" alt="Elaichi Special Kulfi - Tub Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">HERITAGE CLASSIC</span>
                         </div>
                         <div class="kulfi-details">
@@ -1524,7 +1529,7 @@
                     <!-- 05 ALPHONSO MANGO MALAI KULFI -->
                     <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="05-alphonso-mango-malai-tub-kulfi.png" alt="Alphonso Mango Malai Kulfi - Tub Kulfi" loading="lazy">
+                            <img src="05-alphonso-mango-malai-tub-kulfi.png" alt="Alphonso Mango Malai Kulfi - Tub Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">SEASONAL FAVORITE</span>
                         </div>
                         <div class="kulfi-details">
@@ -1542,7 +1547,7 @@
                     <!-- 06 LITCHI KULFI -->
                     <div class="kulfi-card reveal reveal-delay-2">
                         <div class="kulfi-photo">
-                            <img src="06-litchi-tub-kulfi.png" alt="Litchi Kulfi - Tub Kulfi" loading="lazy">
+                            <img src="06-litchi-tub-kulfi.png" alt="Litchi Kulfi - Tub Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">GOURMET TWIST</span>
                         </div>
                         <div class="kulfi-details">
@@ -1560,7 +1565,7 @@
                     <!-- 07 CARAMEL COFFEE KULFI -->
                     <div class="kulfi-card reveal reveal-delay-3">
                         <div class="kulfi-photo">
-                            <img src="07-caramel-coffee-tub-kulfi.png" alt="Caramel Coffee Kulfi - Tub Kulfi" loading="lazy">
+                            <img src="07-caramel-coffee-tub-kulfi.png" alt="Caramel Coffee Kulfi - Tub Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">MODERN BLEND</span>
                         </div>
                         <div class="kulfi-details">
@@ -1578,7 +1583,7 @@
                     <!-- 08 STRAWBERRY KULFI -->
                     <div class="kulfi-card reveal reveal-delay-4">
                         <div class="kulfi-photo">
-                            <img src="08-strawberry-tub-kulfi.png" alt="Strawberry Kulfi - Tub Kulfi" loading="lazy">
+                            <img src="08-strawberry-tub-kulfi.png" alt="Strawberry Kulfi - Tub Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">FRUITY DELIGHT</span>
                         </div>
                         <div class="kulfi-details">
@@ -1596,7 +1601,7 @@
                     <!-- 09 TENDER COCONUT KULFI -->
                     <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="09-tender-coconut-tub-kulfi.png" alt="Tender Coconut Kulfi - Tub Kulfi" loading="lazy">
+                            <img src="09-tender-coconut-tub-kulfi.png" alt="Tender Coconut Kulfi - Tub Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">COASTAL SPECIAL</span>
                         </div>
                         <div class="kulfi-details">
@@ -1614,7 +1619,7 @@
                     <!-- 10 MALAI KULFI -->
                     <div class="kulfi-card reveal reveal-delay-2">
                         <div class="kulfi-photo">
-                            <img src="10-malai-tub-kulfi.png" alt="Malai Kulfi - Tub Kulfi" loading="lazy">
+                            <img src="10-malai-tub-kulfi.png" alt="Malai Kulfi - Tub Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">BEST SELLER</span>
                         </div>
                         <div class="kulfi-details">
@@ -1632,7 +1637,7 @@
                     <!-- 11 KESAR KHAJOOR KULFI -->
                     <div class="kulfi-card reveal reveal-delay-3">
                         <div class="kulfi-photo">
-                            <img src="11-kesar-khajoor-tub-kulfi.png" alt="Kesar Khajoor Kulfi - Tub Kulfi" loading="lazy">
+                            <img src="11-kesar-khajoor-tub-kulfi.png" alt="Kesar Khajoor Kulfi - Tub Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">ROYAL BLEND</span>
                         </div>
                         <div class="kulfi-details">
@@ -1650,7 +1655,7 @@
                     <!-- 12 SHAHI GULAB GULKAND KULFI -->
                     <div class="kulfi-card reveal reveal-delay-4">
                         <div class="kulfi-photo">
-                            <img src="12-shahi-gulab-gulkand-tub-kulfi.png" alt="Shahi Gulab Gulkand Kulfi - Tub Kulfi" loading="lazy">
+                            <img src="12-shahi-gulab-gulkand-tub-kulfi.png" alt="Shahi Gulab Gulkand Kulfi - Tub Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">FLORAL ESSENCE</span>
                         </div>
                         <div class="kulfi-details">
@@ -1668,7 +1673,7 @@
                     <!-- 13 OREO KULFI -->
                     <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="13-oreo-tub-kulfi.png" alt="Oreo Kulfi - Tub Kulfi" loading="lazy">
+                            <img src="13-oreo-tub-kulfi.png" alt="Oreo Kulfi - Tub Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">COOKIE CRUNCH</span>
                         </div>
                         <div class="kulfi-details">
@@ -1686,7 +1691,7 @@
                     <!-- 14 BLACK CURRANT KULFI -->
                     <div class="kulfi-card reveal reveal-delay-2">
                         <div class="kulfi-photo">
-                            <img src="14-black-currant-tub-kulfi.png" alt="Black Currant Kulfi - Tub Kulfi" loading="lazy">
+                            <img src="14-black-currant-tub-kulfi.png" alt="Black Currant Kulfi - Tub Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">EXOTIC BERRY</span>
                         </div>
                         <div class="kulfi-details">
@@ -1704,7 +1709,7 @@
                     <!-- 15 CHOCOLATE KULFI -->
                     <div class="kulfi-card reveal reveal-delay-3">
                         <div class="kulfi-photo">
-                            <img src="15-chocolate-tub-kulfi.png" alt="Chocolate Kulfi - Tub Kulfi" loading="lazy">
+                            <img src="15-chocolate-tub-kulfi.png" alt="Chocolate Kulfi - Tub Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">INDULGENT COCOA</span>
                         </div>
                         <div class="kulfi-details">
@@ -1722,7 +1727,7 @@
                     <!-- 16 PISTA BADAM KULFI -->
                     <div class="kulfi-card reveal reveal-delay-4">
                         <div class="kulfi-photo">
-                            <img src="16-pista-badam-tub-kulfi.png" alt="Pista Badam Kulfi - Tub Kulfi" loading="lazy">
+                            <img src="16-pista-badam-tub-kulfi.png" alt="Pista Badam Kulfi - Tub Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">NUT ENRICHED</span>
                         </div>
                         <div class="kulfi-details">
@@ -1740,7 +1745,7 @@
                     <!-- 17 ROYAL KESAR PISTA KULFI -->
                     <div class="kulfi-card reveal reveal-delay-1">
                         <div class="kulfi-photo">
-                            <img src="17-royal-kesar-pista-tub-kulfi.png" alt="Royal Kesar Pista Kulfi - Tub Kulfi" loading="lazy">
+                            <img src="17-royal-kesar-pista-tub-kulfi.png" alt="Royal Kesar Pista Kulfi - Tub Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">PREMIUM SAFFRON</span>
                         </div>
                         <div class="kulfi-details">
@@ -1758,7 +1763,7 @@
                     <!-- 18 KESAR BADAM KULFI -->
                     <div class="kulfi-card reveal reveal-delay-2">
                         <div class="kulfi-photo">
-                            <img src="18-kesar-badam-tub-kulfi.png" alt="Kesar Badam Kulfi - Tub Kulfi" loading="lazy">
+                            <img src="18-kesar-badam-tub-kulfi.png" alt="Kesar Badam Kulfi - Tub Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">POPULAR</span>
                         </div>
                         <div class="kulfi-details">
@@ -1776,7 +1781,7 @@
                     <!-- 19 PINKY GUAVA KULFI -->
                     <div class="kulfi-card reveal reveal-delay-3">
                         <div class="kulfi-photo">
-                            <img src="19-pinky-guava-tub-kulfi.png" alt="Pinky Guava Kulfi - Tub Kulfi" loading="lazy">
+                            <img src="19-pinky-guava-tub-kulfi.png" alt="Pinky Guava Kulfi - Tub Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">TROPICAL PUNCH</span>
                         </div>
                         <div class="kulfi-details">
@@ -1794,7 +1799,7 @@
                     <!-- 20 KITKAT KULFI -->
                     <div class="kulfi-card reveal reveal-delay-4">
                         <div class="kulfi-photo">
-                            <img src="20-kitkat-tub-kulfi.png" alt="KitKat Kulfi - Tub Kulfi" loading="lazy">
+                            <img src="20-kitkat-tub-kulfi.png" alt="KitKat Kulfi - Tub Kulfi" loading="lazy" decoding="async" width="500" height="500">
                             <span class="kulfi-tag">WAFER DELIGHT</span>
                         </div>
                         <div class="kulfi-details">
@@ -1844,21 +1849,21 @@
 
                         <div class="events-features-list">
                             <div class="event-feat-item">
-                                <span class="event-feat-icon"><img src="feat-celebration.png" alt="Events & Celebrations" loading="lazy"></span>
+                                <span class="event-feat-icon"><img src="feat-celebration.png" alt="Events & Celebrations" loading="lazy" decoding="async"></span>
                                 <div>
                                     <strong>Events & Celebrations</strong>
                                     <span>Memorable traditional dessert experience for all your guests</span>
                                 </div>
                             </div>
                             <div class="event-feat-item">
-                                <span class="event-feat-icon"><img src="feat-mini.png" alt="Mini Kulfi Format" loading="lazy"></span>
+                                <span class="event-feat-icon"><img src="feat-mini.png" alt="Mini Kulfi Format" loading="lazy" decoding="async" width="500" height="500"></span>
                                 <div>
                                     <strong>Mini Kulfi Format</strong>
                                     <span>Delightful handheld mini size crafted with rich density</span>
                                 </div>
                             </div>
                             <div class="event-feat-item">
-                                <span class="event-feat-icon"><img src="feat-pure.png" alt="Pure & Authentic" loading="lazy"></span>
+                                <span class="event-feat-icon"><img src="feat-pure.png" alt="Pure & Authentic" loading="lazy" decoding="async"></span>
                                 <div>
                                     <strong>Pure & Authentic</strong>
                                     <span>100% pure milk, natural dry fruits, and classic recipes</span>
@@ -1875,7 +1880,7 @@
 
                     <div class="events-service-visual">
                         <div class="events-img-wrap">
-                            <img src="mini-kulfi-events.png" alt="Handcrafted Mini Kulfi for Events and Celebrations — Kulfi Corner" class="events-img" loading="lazy">
+                            <img src="mini-kulfi-events.png" alt="Handcrafted Mini Kulfi for Events and Celebrations — Kulfi Corner" class="events-img" loading="lazy" decoding="async" width="500" height="500">
                             <div class="events-floating-tag">
                                 <span class="tag-star" aria-hidden="true">&#9733;</span>
                                 <div>
@@ -1903,21 +1908,21 @@
 
                         <div class="events-features-list">
                             <div class="event-feat-item">
-                                <span class="event-feat-icon"><img src="feat-celebration.png" alt="Weddings & Parties" loading="lazy"></span>
+                                <span class="event-feat-icon"><img src="feat-celebration.png" alt="Weddings & Parties" loading="lazy" decoding="async"></span>
                                 <div>
                                     <strong>Weddings &amp; Parties</strong>
                                     <span>Crowd-pleasing ice cream service for memorable occasions</span>
                                 </div>
                             </div>
                             <div class="event-feat-item">
-                                <span class="event-feat-icon"><img src="feat-pure.png" alt="Creamy & Fresh" loading="lazy"></span>
+                                <span class="event-feat-icon"><img src="feat-pure.png" alt="Creamy & Fresh" loading="lazy" decoding="async"></span>
                                 <div>
                                     <strong>Creamy &amp; Fresh</strong>
                                     <span>Crafted with quality dairy and authentic flavours for every guest</span>
                                 </div>
                             </div>
                             <div class="event-feat-item">
-                                <span class="event-feat-icon"><img src="feat-mini.png" alt="All Celebrations" loading="lazy"></span>
+                                <span class="event-feat-icon"><img src="feat-mini.png" alt="All Celebrations" loading="lazy" decoding="async"></span>
                                 <div>
                                     <strong>All Celebrations</strong>
                                     <span>Suitable for birthdays, family functions, and corporate events</span>
@@ -2000,7 +2005,7 @@
                         <img
                             src="Hero section.png"
                             alt="Traditional Kulfi — Kulfi Corner"
-                        >
+                         loading="lazy" decoding="async" width="500" height="500">
                     </div>
                     <div class="page-hero-img-accent"></div>
                 </div>
@@ -2031,7 +2036,7 @@
                     <!-- LEFT IMAGE -->
                     <div class="story-img-col reveal">
                         <div class="story-img-box">
-                            <img src="Malai.png" alt="Kulfi Corner — Authentic Kulfi" loading="lazy">
+                            <img src="Malai.png" alt="Kulfi Corner — Authentic Kulfi" loading="lazy" decoding="async" width="500" height="500">
                         </div>
                         <div class="story-img-badge">
                             <span class="story-badge-year-label">Since</span>
@@ -2103,7 +2108,7 @@
 
                     <div class="why-card reveal reveal-delay-1">
                         <div class="why-card-icon-wrap">
-                            <div class="why-card-icon"><img src="why-traditional.png" alt="Traditional Taste" loading="lazy"></div>
+                            <div class="why-card-icon"><img src="why-traditional.png" alt="Traditional Taste" loading="lazy" decoding="async"></div>
                         </div>
                         <h3>Traditional Taste</h3>
                         <p>Every kulfi is crafted following authentic Indian recipes — the way kulfi was always meant to taste.</p>
@@ -2111,7 +2116,7 @@
 
                     <div class="why-card reveal reveal-delay-2">
                         <div class="why-card-icon-wrap">
-                            <div class="why-card-icon"><img src="why-ingredients.png" alt="Premium Ingredients" loading="lazy"></div>
+                            <div class="why-card-icon"><img src="why-ingredients.png" alt="Premium Ingredients" loading="lazy" decoding="async"></div>
                         </div>
                         <h3>Premium Ingredients</h3>
                         <p>Only the finest — pure full-cream milk, real saffron, quality nuts and natural flavours. No artificial additives.</p>
@@ -2119,7 +2124,7 @@
 
                     <div class="why-card reveal reveal-delay-3">
                         <div class="why-card-icon-wrap">
-                            <div class="why-card-icon"><img src="why-fresh.png" alt="Freshly Made Every Day" loading="lazy"></div>
+                            <div class="why-card-icon"><img src="why-fresh.png" alt="Freshly Made Every Day" loading="lazy" decoding="async"></div>
                         </div>
                         <h3>Freshly Made</h3>
                         <p>Every batch is prepared fresh each day so you always get kulfi at its very best — never old, never stale.</p>
@@ -2127,7 +2132,7 @@
 
                     <div class="why-card reveal reveal-delay-4">
                         <div class="why-card-icon-wrap">
-                            <div class="why-card-icon"><img src="why-flavours.png" alt="Authentic Kulfi Heritage Flavours" loading="lazy"></div>
+                            <div class="why-card-icon"><img src="why-flavours.png" alt="Authentic Kulfi Heritage Flavours" loading="lazy" decoding="async" width="500" height="500"></div>
                         </div>
                         <h3>Authentic Flavours</h3>
                         <p>From classic Malai to Kesar Badam to Paan Masala — every flavour is rooted in India's rich kulfi heritage.</p>
@@ -2267,7 +2272,7 @@
                         </div>
                         <div class="step-content">
                             <div class="step-icon-wrap">
-                                <span class="step-icon"><img src="step-01-ingredients.png" alt="Select Quality Ingredients" loading="lazy"></span>
+                                <span class="step-icon"><img src="step-01-ingredients.png" alt="Select Quality Ingredients" loading="lazy" decoding="async"></span>
                             </div>
                             <div class="step-body">
                                 <span class="step-num-label">STEP 01</span>
@@ -2290,7 +2295,7 @@
                         </div>
                         <div class="step-content">
                             <div class="step-icon-wrap">
-                                <span class="step-icon"><img src="step-02-milk.png" alt="Prepare and Simmer Milk" loading="lazy"></span>
+                                <span class="step-icon"><img src="step-02-milk.png" alt="Prepare and Simmer Milk" loading="lazy" decoding="async"></span>
                             </div>
                             <div class="step-body">
                                 <span class="step-num-label">STEP 02</span>
@@ -2313,7 +2318,7 @@
                         </div>
                         <div class="step-content">
                             <div class="step-icon-wrap">
-                                <span class="step-icon"><img src="step-03-flavours.png" alt="Blend Authentic Indian Flavours" loading="lazy"></span>
+                                <span class="step-icon"><img src="step-03-flavours.png" alt="Blend Authentic Indian Flavours" loading="lazy" decoding="async"></span>
                             </div>
                             <div class="step-body">
                                 <span class="step-num-label">STEP 03</span>
@@ -2336,7 +2341,7 @@
                         </div>
                         <div class="step-content">
                             <div class="step-icon-wrap">
-                                <span class="step-icon"><img src="step-04-freeze.png" alt="Slow Traditional Freezing" loading="lazy"></span>
+                                <span class="step-icon"><img src="step-04-freeze.png" alt="Slow Traditional Freezing" loading="lazy" decoding="async"></span>
                             </div>
                             <div class="step-body">
                                 <span class="step-num-label">STEP 04</span>
@@ -2358,7 +2363,7 @@
                         </div>
                         <div class="step-content">
                             <div class="step-icon-wrap">
-                                <span class="step-icon"><img src="step-05-serve.png" alt="Serve Fresh Authentic Kulfi" loading="lazy"></span>
+                                <span class="step-icon"><img src="step-05-serve.png" alt="Serve Fresh Authentic Kulfi" loading="lazy" decoding="async" width="500" height="500"></span>
                             </div>
                             <div class="step-body">
                                 <span class="step-num-label">STEP 05</span>
@@ -2406,10 +2411,10 @@
 
                 <div class="promise-img-side reveal">
                     <div class="promise-img-box">
-                        <img src="Kesar.png" alt="Kesar Kulfi — Kulfi Corner" loading="lazy">
+                        <img src="Kesar.png" alt="Kesar Kulfi — Kulfi Corner" loading="lazy" decoding="async" width="500" height="500">
                     </div>
                     <div class="promise-img-box promise-img-box-small">
-                        <img src="Malai.png" alt="Malai Kulfi — Kulfi Corner" loading="lazy">
+                        <img src="Malai.png" alt="Malai Kulfi — Kulfi Corner" loading="lazy" decoding="async" width="500" height="500">
                     </div>
                 </div>
 
@@ -2625,35 +2630,35 @@
                                 <div class="presence-states-row">
                     <div class="state-card">
                         <div class="state-photo-wrap">
-                            <img src="state-tamil-nadu.png" alt="Tamil Nadu Cultural Heritage Architecture" class="state-photo" loading="lazy">
+                            <img src="state-tamil-nadu.png" alt="Tamil Nadu Cultural Heritage Architecture" class="state-photo" loading="lazy" decoding="async" width="300" height="200">
                         </div>
                         <h4>Tamil Nadu</h4>
                         <span class="state-tag">Active State</span>
                     </div>
                     <div class="state-card">
                         <div class="state-photo-wrap">
-                            <img src="state-andhra-pradesh.png" alt="Andhra Pradesh Historic Temple Architecture" class="state-photo" loading="lazy">
+                            <img src="state-andhra-pradesh.png" alt="Andhra Pradesh Historic Temple Architecture" class="state-photo" loading="lazy" decoding="async" width="300" height="200">
                         </div>
                         <h4>Andhra Pradesh</h4>
                         <span class="state-tag">Active State</span>
                     </div>
                     <div class="state-card">
                         <div class="state-photo-wrap">
-                            <img src="state-karnataka.png" alt="Karnataka Mysore Palace Royal Architecture" class="state-photo" loading="lazy">
+                            <img src="state-karnataka.png" alt="Karnataka Mysore Palace Royal Architecture" class="state-photo" loading="lazy" decoding="async" width="300" height="200">
                         </div>
                         <h4>Karnataka</h4>
                         <span class="state-tag">Active State</span>
                     </div>
                     <div class="state-card">
                         <div class="state-photo-wrap">
-                            <img src="state-kerala.png" alt="Kerala Backwaters and Tropical Landscape" class="state-photo" loading="lazy">
+                            <img src="state-kerala.png" alt="Kerala Backwaters and Tropical Landscape" class="state-photo" loading="lazy" decoding="async" width="300" height="200">
                         </div>
                         <h4>Kerala</h4>
                         <span class="state-tag">Active State</span>
                     </div>
                     <div class="state-card">
                         <div class="state-photo-wrap">
-                            <img src="state-telangana.png" alt="Telangana Charminar Heritage Architecture" class="state-photo" loading="lazy">
+                            <img src="state-telangana.png" alt="Telangana Charminar Heritage Architecture" class="state-photo" loading="lazy" decoding="async" width="300" height="200">
                         </div>
                         <h4>Telangana</h4>
                         <span class="state-tag">Active State</span>
@@ -3755,7 +3760,7 @@
                         src="KULF CORNER.png"
                         alt="Kulfi Corner Logo"
                         class="footer-logo"
-                    >
+                     loading="lazy" decoding="async" width="500" height="500">
                     <p class="footer-tagline">
                         Authentic Indian Kulfi crafted with pure milk,
                         natural ingredients and traditional recipes across 4 classic formats.

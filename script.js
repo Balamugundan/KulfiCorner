@@ -36,6 +36,17 @@ window.switchKulfiTab = function (format, shouldScroll) {
     if (targetPanel) {
         targetPanel.classList.add('active-panel');
 
+        // Promote first visible product images in the selected category for smooth, immediate display
+        const panelImages = targetPanel.querySelectorAll('.kulfi-photo img');
+        panelImages.forEach(function (img, idx) {
+            if (idx < 8) {
+                img.loading = 'eager';
+                if (typeof img.decode === 'function') {
+                    img.decode().catch(function () {});
+                }
+            }
+        });
+
         // Trigger reveal animations on any cards inside target panel with subtle stagger
         const panelReveals = targetPanel.querySelectorAll('.reveal');
         panelReveals.forEach(function (el, index) {
